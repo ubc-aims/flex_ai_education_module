@@ -4228,7 +4228,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "NNT and NNH are 1 divided by the absolute difference between two groups. Read them with the outcome, the comparison and the time period they describe.",
+                  "text": "NNT and NNH are 1 divided by the absolute difference between two groups; Cochrane writes them as NNTB (benefit) and NNTH (harm) [8]. Read them with the outcome, the comparison and the time period they describe.",
                   "heading": false
                 }
               ]
@@ -5179,6 +5179,11 @@ window.COURSE = {
         {
           "title": "Ontario Health. Teleophthalmology. Example of a Canadian community-based retinal screening and specialist referral pathway.",
           "url": "https://www.ontariohealth.ca/digital/programs-services/econsult/teleophthalmology"
+        },
+        {
+          "title": "Schünemann HJ, Vist GE, Higgins JPT, et al. Chapter 15: Interpreting results and drawing conclusions. Cochrane Handbook for Systematic Reviews of Interventions.",
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15",
+          "abstract": "Section 15.4.2: the number needed to treat is the expected number of people who need to receive the experimental rather than the comparator intervention for one additional person to either incur or avoid an event."
         }
       ],
       "background": [
