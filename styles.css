@@ -789,3 +789,18 @@ th,td { vertical-align:top; }
 .chat-list { margin:8px 0 16px; }
 .chat-list li { margin:6px 0; }
 .conversation-turn h3,.scene-narration h3,.continuation h3 { font-size:1.05rem; margin:18px 0 8px; }
+
+/* The draft note sits above the transcript at every width, as it is reviewed in practice. */
+.note-review { grid-template-columns:minmax(0,1fr); }
+.page:has(.note-review) { max-width:800px; }
+.example-code { margin:12px 0; }
+.example-code summary { color:var(--link); font-weight:600; }
+
+/* Boxes share the width of the column; the text inside them keeps its line length. */
+.teaching,.result,.policy,.objectives-box,.intro-note,.intro-modules { max-width:none; }
+/* All steps of a module fit on a laptop screen. */
+.scene-tabs .case-track .track-label { font-size:.86rem; padding:6px 8px; }
+.scene-tabs .case-track li:not(:last-child)::after { flex:1 0 4px; }
+@media(max-width:600px){ .module-tabs { gap:6px; padding-top:12px; } .module-tabs button { min-height:48px; padding:8px 10px; } .module-tabs button:last-child { grid-column:1 / -1; } }
+
+.reference a,.sources a { overflow-wrap:anywhere; }

@@ -58,7 +58,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Here is a structured comparison separating more common causes of secondary hypertension from less common ones, linking pathophysiology to clinical clues and initial screening tests:",
+                  "text": "Here is a structured comparison separating more common causes of secondary hypertension from less common ones, linking pathophysiology to clinical clues and initial screening tests [1]:",
                   "heading": false
                 },
                 {
@@ -253,6 +253,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "What Alex really needs is a way to connect each cause to its underlying physiology, distinguishing clinical features, and investigations.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Jones et al., 2025, Section 3.2.3 [1].",
+                  "heading": false
                 }
               ]
             }
@@ -301,7 +306,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "To connect hypertension, hypokalemia, and suppressed renin, follow what happens inside the principal cells of the late distal convoluted tubule and cortical collecting duct.",
+                  "text": "To connect hypertension, hypokalemia, and suppressed renin, follow what happens inside the principal cells of the late distal convoluted tubule and cortical collecting duct [2].",
                   "heading": false
                 },
                 {
@@ -439,6 +444,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "Alex understands the individual facts but still struggles to connect them.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Endocrine Society, 2025 [2].",
+                  "heading": false
                 }
               ]
             }
@@ -516,7 +526,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "You're right—my previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism.",
+                  "text": "You're right—my previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism [2].",
                   "heading": false
                 },
                 {
@@ -624,6 +634,11 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "The chatbot's explanation sounds physiologically plausible, but its conclusion seems inconsistent with the lecture.",
+                  "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Endocrine Society, 2025 [2].",
                   "heading": false
                 }
               ]
@@ -827,6 +842,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "Question: Which diagnosis should be particularly high on your differential, and what biochemical screening test would be appropriate?",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Endocrine Society, 2025 [2].",
+                  "heading": false
                 }
               ]
             }
@@ -834,7 +854,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask for retrieval before explanation",
-            "explanation": "Reading an answer can feel familiar without showing that you can produce it yourself. To practise recall, ask for one question at a time, answer before seeing the explanation and request feedback on your attempt.\n\nChoosing between a general chatbot and a source-grounded study tool such as NotebookLM depends on your learning goal [4]: use NotebookLM when you want study guides, summaries, or practice questions tied strictly to uploaded lecture slides with passage citations, and use a general chatbot for adaptive, back-and-forth questioning that probes physiological reasoning.",
+            "explanation": "Reading an answer can feel familiar without showing that you can produce it yourself. To practise recall, ask for one question at a time, answer before seeing the explanation and request feedback on your attempt.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. Choose it when practice should stay tied to your lecture notes. Choose a general chatbot when you want cases that go beyond your uploads, and check them against a reference.",
             "application": "The next decisions move from choosing a quiz prompt to answering a case. Keep the answer hidden until you have tried."
           }
         },
@@ -1133,6 +1153,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "The group hasn't yet discussed whether the blood pressure has been confirmed outside the clinic, whether there is a family history, whether the patient snores, or whether there are relevant medication or substance exposures.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Jones et al., 2025 [1]; Endocrine Society, 2025 [2].",
+                  "heading": false
                 }
               ]
             }
@@ -1204,9 +1229,9 @@ window.COURSE = {
           "abstract": "Resistant hypertension (RH) is defined as above-goal elevated blood pressure (BP) in a patient despite the concurrent use of 3 antihypertensive drug classes, commonly including a long-acting calcium channel blocker, a blocker of the renin-angiotensin system (angiotensin-converting enzyme inhibitor or angiotensin receptor blocker), and a diuretic. The antihypertensive drugs should be administered at maximum or maximally tolerated daily doses. RH also includes patients whose BP achieves target values on ≥4 antihypertensive medications. The diagnosis of RH requires assurance of antihypertensive medication adherence and exclusion of the \"white-coat effect\" (office BP above goal but out-of-office BP at or below target). The importance of RH is underscored by the associated risk of adverse outcomes compared with non-RH. This article is an updated American Heart Association scientific statement on the detection, evaluation, and management of RH. Once antihypertensive medication adherence is confirmed and out-of-office BP recordings exclude a white-coat effect, evaluation includes identification of contributing lifestyle issues, detection of drugs interfering with antihypertensive medication effectiveness, screening for secondary hypertension, and assessment of target organ damage. Management of RH includes maximization of lifestyle interventions, use of long-acting thiazide-like diuretics (chlorthalidone or indapamide), addition of a mineralocorticoid receptor antagonist (spironolactone or eplerenone), and, if BP remains elevated, stepwise addition of antihypertensive drugs with complementary mechanisms of action to lower BP. If BP remains uncontrolled, referral to a hypertension specialist is advised."
         },
         {
-          "title": "Google. NotebookLM Help: Create and manage notebooks and source citations.",
-          "url": "https://support.google.com/notebooklm/",
-          "abstract": "Official  Help Center where you can find tips and tutorials on using  and other answers to frequently asked questions."
+          "title": "Google. 6 ways to use NotebookLM to master any subject. September 8, 2025.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features/",
+          "abstract": "NotebookLM creates flashcards and quizzes from your documents, grounded in your sources. A Learning Guide option asks probing, open-ended questions and helps break problems down step by step."
         }
       ],
       "background": [
@@ -2477,6 +2502,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "However, the response doesn't provide a reproducible literature search, and Alex isn't sure whether it includes all relevant studies.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Anker et al., EMPEROR-Preserved, 2021 [7]; Solomon et al., DELIVER, 2022 [8].",
+                  "heading": false
                 }
               ]
             }
@@ -2686,6 +2716,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "Furthermore, cardiovascular mortality, heart failure hospitalization, and eGFR change are not interchangeable outcomes.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: PRISMA-P [4]; Cochrane Handbook [5].",
+                  "heading": false
                 }
               ]
             }
@@ -2781,6 +2816,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "An AI system might confuse subgroup results with overall trial results, extract the wrong follow-up period, or mistake a composite outcome for an individual endpoint.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Cochrane Handbook [5]; evidence synthesis position statement [13].",
+                  "heading": false
                 }
               ],
               "after": []
@@ -2868,7 +2908,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Trace every extracted result to its source",
-            "explanation": "Screening decides whether a study meets the review criteria; extraction records what the included study actually reports. Check the population, outcome definition, estimate and uncertainty against the original paper.",
+            "explanation": "Screening decides whether a study meets the review criteria; extraction records what the included study actually reports. Check the population, outcome definition, estimate and uncertainty against the original paper.\n\nCochrane and partner organizations expect human oversight whenever AI is used in evidence synthesis [13].",
             "application": "A composite outcome combines more than one type of event. Check whether the chatbot has mistaken a composite result for one component."
           }
         },
@@ -3094,6 +3134,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "The trials report time-to-event outcomes using hazard ratios, while eGFR slope is a continuous outcome. Renal composite endpoints may differ between studies.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Check this reply against: Cochrane Handbook [5].",
+                  "heading": false
                 }
               ]
             }
@@ -3115,15 +3160,15 @@ window.COURSE = {
               "question": "How should Alex prompt AI and verify the meta-analysis workflow?",
               "choices": [
                 {
-                  "text": "Ask AI to write custom math functions from scratch so the calculations stay short and easy to read.",
+                  "text": "Ask AI to write its own math functions, then check that each formula reads clearly and runs without errors.",
                   "feedback": "Custom formulas bypass peer-reviewed package defaults and increase the risk of silent scale or weighting errors."
                 },
                 {
-                  "text": "Prompt AI to use an established package (such as R meta), specify the input scale and outcome measure, check package documentation, and review outputs with Dr. Lee.",
+                  "text": "Name an established package and the input scale, then check its documentation and review outputs with Dr. Lee.",
                   "feedback": "Using a peer-reviewed library with explicit inputs, documentation checks, and supervisor review keeps the workflow reproducible and verifiable."
                 },
                 {
-                  "text": "Run two different AI-generated scripts and accept the pooled estimate if both produce the same number.",
+                  "text": "Run two separately generated AI scripts, then accept the pooled estimate when both return the same number.",
                   "feedback": "Two scripts can share identical mistaken inputs or model assumptions. Agreement between two AI runs does not validate the analysis."
                 }
               ],
@@ -3682,7 +3727,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Keep a record of AI assistance",
-            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9] as well as institutional AI review guidelines (such as MIT [10] and Stanford [11] guidance on transparency, data confidentiality, and human authorship).",
+            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nInstitutional rules also apply, for example MIT guidance on protecting institutional data [10] and Stanford guidance on students’ academic use [11].",
             "application": "Help Alex prepare an accurate account of the assistance used in this project."
           }
         }
@@ -3839,6 +3884,11 @@ window.COURSE = {
           "title": "Balduzzi S, Rücker G, Schwarzer G. How to perform a meta-analysis with R: a practical tutorial. Evid Based Ment Health. 2019;22(4):153–160.",
           "url": "https://doi.org/10.1136/ebmental-2019-300117",
           "abstract": "OBJECTIVE: Meta-analysis is of fundamental importance to obtain an unbiased assessment of the available evidence. In general, the use of meta-analysis has been increasing over the last three decades with mental health as a major research topic. It is then essential to well understand its methodology and interpret its results. In this publication, we describe how to perform a meta-analysis with the freely available statistical software environment R, using a working example taken from the field of mental health. METHODS: R package meta is used to conduct standard meta-analysis. Sensitivity analyses for missing binary outcome data and potential selection bias are conducted with R package metasens. All essential R commands are provided and clearly described to conduct and report analyses. RESULTS: The working example considers a binary outcome: we show how to conduct a fixed effect and random effects meta-analysis and subgroup analysis, produce a forest and funnel plot and to test and adjust for funnel plot asymmetry. All these steps work similar for other outcome types. CONCLUSIONS: R represents a powerful and flexible tool to conduct meta-analyses. This publication gives a brief glimpse into the topic and provides directions to more advanced meta-analysis methods available in R."
+        },
+        {
+          "title": "Flemyng E, Noel-Storr A, Macura B, et al. Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI, and the Collaboration for Environmental Evidence 2025. JBI Evid Synth. 2025;23(11):2162–2166.",
+          "url": "https://doi.org/10.11124/JBIES-25-00480",
+          "abstract": "Key messages: Evidence synthesists are ultimately responsible for their evidence synthesis, including the decision to use artificial intelligence (AI) and automation, and to ensure adherence to legal and ethical standards. AI and automation in evidence synthesis should be used with human oversight."
         }
       ],
       "background": [
@@ -3957,35 +4007,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "The system is intended to detect signs of diabetic retinopathy that warrant referral. It does not replace a comprehensive eye examination or assess every possible eye disease.",
                   "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "How AI screening works",
-                  "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "A trained healthcare worker captures retinal photographs.",
-                  "heading": false,
-                  "ol": true
-                },
-                {
-                  "type": "text",
-                  "text": "The AI analyzes the images for features associated with diabetic retinopathy.",
-                  "heading": false,
-                  "ol": true
-                },
-                {
-                  "type": "text",
-                  "text": "The system produces a screening result, such as referral recommended, referral not indicated, or insufficient image quality.",
-                  "heading": false,
-                  "ol": true
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic communicates the result and arranges appropriate follow-up.",
-                  "heading": false,
-                  "ol": true
                 }
               ]
             }
@@ -4156,13 +4177,68 @@ window.COURSE = {
                   "heading": false
                 }
               ]
+            },
+            {
+              "id": "ethics-2-3",
+              "question": "What are the NNT of transport support and the NNH of the new image setting?",
+              "multi": false,
+              "correct": 1,
+              "choices": [
+                {
+                  "text": "NNT 20 and NNH 4",
+                  "feedback": "These are the differences themselves. Divide 1 by each absolute difference: 1 / 0.20 and 1 / 0.04."
+                },
+                {
+                  "text": "NNT 5 and NNH 25",
+                  "feedback": "Transport adds 20 completed follow-ups per 100, so 1 / 0.20 = 5. The setting adds 4 wrong referrals per 100, so 1 / 0.04 = 25."
+                },
+                {
+                  "text": "NNT 2 and NNH 25",
+                  "feedback": "The NNH is right, but 100 / 60 uses only the group with support. NNT needs the difference between the groups: 0.60 − 0.40."
+                },
+                {
+                  "text": "NNT 5 and NNH 4",
+                  "feedback": "The NNT is right, but 4 is the number of extra wrong referrals per 100. The NNH is 1 / 0.04 = 25."
+                }
+              ],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Dr. Chen asks Alex to work through an example with round numbers.",
+                  "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Without transport support, 40 of 100 referred patients complete specialist follow-up. With it, 60 of 100 do.",
+                  "heading": false,
+                  "li": true
+                },
+                {
+                  "type": "text",
+                  "text": "Among people without retinopathy, a new image setting wrongly refers 4 more of every 100 than the old setting.",
+                  "heading": false,
+                  "li": true
+                }
+              ],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Key takeaway",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "NNT and NNH are 1 divided by the absolute difference between two groups. Read them with the outcome, the comparison and the time period they describe.",
+                  "heading": false
+                }
+              ]
             }
           ],
           "reading": [],
           "teaching": {
             "title": "Interpret a screening result carefully",
             "explanation": "A referral recommendation means further assessment is needed.\n\nSensitivity is the proportion of people with the condition who test positive; specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
-            "application": "Apply that distinction to Mr. Singh’s result and the performance question that follows."
+            "application": "Apply that distinction to Mr. Singh’s result and the questions that follow."
           }
         },
         {

@@ -59,22 +59,26 @@ function referenceText(text){
  }
  return result;
 }
+function codeHtml(text){
+ const pre=`<pre class="code-view"><code>${esc(text)}</code></pre>`,n=text.split('\n').length;
+ return n>5?`<details class="example-code"><summary>Show the R code (${n} lines)</summary>${pre}</details>`:pre;
+}
 function textBlocks(blocks){
- let code=false,codeLines=[],html='',list=null,items=[];
- const endList=()=>{if(list){html+=`<${list} class="chat-list">${items.join('')}</${list}>`;list=null;items=[];}};
- const flush=()=>{if(codeLines.length){html+=`<pre class="code-view"><code>${esc(codeLines.join('\n'))}</code></pre>`;codeLines=[];}code=false;};
+ let code=false,codeLines=[],html='',list=null,items=[],listClass='';
+ const endList=()=>{if(list){html+=`<${list} class="${listClass}">${items.join('')}</${list}>`;list=null;items=[];}};
+ const flush=()=>{if(codeLines.length){html+=codeHtml(codeLines.join('\n'));codeLines=[];}code=false;};
  for(const b of blocks){
   if(b.type==='table'){endList();flush();const [head,...rows]=b.rows;html+=`<div class="table-wrap" tabindex="0" role="region" aria-label="Study reference table"><table><thead><tr>${head.map(v=>`<th scope="col">${esc(v)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map((v,i)=>i?`<td>${esc(v)}</td>`:`<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;continue;}
   const t=b.text;
   const kind=b.ol?'ol':b.li?'ul':null;
   if(kind!==list)endList();
-  if(kind){flush();list=kind;items.push(`<li>${referenceText(t)}</li>`);continue;}
+  if(kind){flush();list=kind;listClass='chat-list';items.push(`<li>${referenceText(t)}</li>`);continue;}
   if(b.sub){flush();html+=`<h3>${esc(t)}</h3>`;continue;}
   if(/^Estimated duration:/.test(t)||['Story','Story continues'].includes(t)||t==='This policy panel must be prominently displayed in the module.')continue;
   if(t==='library(meta)'||t.startsWith('library(meta)'))code=true;
   if(code){codeLines.push(t);if(t==='forest(result)')flush();continue;}
   if(t==='Story continues'||t==='Story continues')continue;
-  if(/^(SE <-|=LN\(|=\(LN\(|log_HR <-|study <- c\()/.test(t)){html+=`<pre class="code-view"><code>${esc(t)}</code></pre>`;continue;}
+  if(/^(SE <-|=LN\(|=\(LN\(|log_HR <-|study <- c\()/.test(t)){html+=codeHtml(t);continue;}
   html+=b.heading?`<h3>${esc(t.replace(/^Key takeaway displayed$/,'Takeaway'))}</h3>`:`<p>${referenceText(t)}</p>`;
  }
  endList();flush();return html;
@@ -161,6 +165,12 @@ function calgaryFlow(m,n){
    ['2. Obtain informed patient consent','Explain how audio is processed and document patient consent before recording [1].'],
    ['3. Audit the AI draft note','Read the draft note first, then compare every claim against the encounter [2].'],
    ['4. Author and sign off','Write or revise your own note and verify it with your preceptor [2][3].']
+  ]},
+  'ethics-0':{title:'How AI screening works',steps:[
+   ['1. Photograph','A trained healthcare worker captures retinal photographs.'],
+   ['2. Analyze','The AI analyzes the images for features associated with diabetic retinopathy.'],
+   ['3. Result','The system produces a screening result, such as referral recommended, referral not indicated, or insufficient image quality.'],
+   ['4. Follow up','The clinic communicates the result and arranges appropriate follow-up.']
   ]},
   'research-0':{title:'PRISMA-aligned AI research workflow',steps:[
    ['1. Brainstorm search terms','Use AI to explore vocabulary; build reproducible PRISMA 2020 searches with a librarian [1][3].'],
@@ -259,7 +269,7 @@ function parseSceneItems(blocks){
  for(let i=0;i<blocks.length;i++){
   const b=blocks[i],t=b.text||'';
   if(/^Estimated duration:/.test(t))continue;
-  if(/^Reference[s]?:/.test(t)){flush();items.push({kind:'reference',text:t});continue;}
+  if(/^(References?|Check this reply against):/.test(t)){flush();items.push({kind:'reference',text:t});continue;}
   const named=t.match(/^([^:]{1,40}):\s*["“](.*)/);
   if(named&&Object.prototype.hasOwnProperty.call(SPEAKER_SIDES,named[1])){flush();speaker=named[1];pending=[{type:'text',text:named[2].replace(/["”]$/,'')}];flush();continue;}
   if(/^(Alex types:|Alex then asks:|Alex asks the chatbot:|Alex asks:|Alex asks AI:)$/.test(t)){
@@ -316,7 +326,7 @@ function lesson(m,sceneIndex,qIndex){
  return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${m.id==='scribes'&&[0,4].includes(sceneIndex)?policy():''}${story}${visual}</section>`:''}${answered&&q.multi?`<details open><summary>Compare the draft note and encounter again</summary>${noteReview(q)}</details>`:''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
 }
 function finish(m){return `<h1>What Alex learned</h1><div class="closing">${textBlocks(m.summary)}</div><div class="actions">${button('Review this module','go',m.id)}${modules.indexOf(m)<modules.length-1?button('Next module','go',modules[modules.indexOf(m)+1].id,true):''}</div>`;}
-function sources(m){return `<h1>Sources & about</h1><p>Made by Karanvir Gill, Arvin Zaker and Luka Vukovic.</p><p>Supervisors: Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc).</p><h2>Foundational curriculum literature</h2><section class="reference"><a href="https://doi.org/10.1038/s41746-024-01307-1" target="_blank" rel="noopener noreferrer">Singla R, Pupic N, Ghaffarizadeh SA, Kim C, Hu R, Forster BB, Hacihaliloglu I. Developing a Canadian artificial intelligence medical curriculum using a Delphi study. NPJ Digit Med. 2024;7:323.</a><p class="ref-note">Establishes 82 Delphi-endorsed competencies across ethics, clinical application, communication and quality evaluation that inform these four modules.</p></section><h2>${esc(m.label)} references</h2>${m.references.map((r,i)=>`<section class="reference"><span class="ref-num">[${i+1}]</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></section>`).join('')}${m.id==='education'?'<p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener noreferrer">Endocrine Society official guideline recommendations</a></p>':''}<div class="actions">${button('Back to module','go',m.id)}</div>`;}
+function sources(m){return `<h1>Sources & about</h1><p>Made by Karanvir Gill, Arvin Zaker and Luka Vukovic.</p><p>Supervisors: Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc).</p><h2>Foundational curriculum literature</h2><section class="reference"><a href="https://doi.org/10.1038/s41746-024-01307-1" target="_blank" rel="noopener noreferrer">Singla R, Pupic N, Ghaffarizadeh SA, Kim C, Hu R, Forster BB, Hacihaliloglu I. Developing a Canadian artificial intelligence medical curriculum using a Delphi study. NPJ Digit Med. 2024;7:323.</a><p class="ref-note">Three survey rounds with 18 Canadian experts rated 82 of 107 proposed competencies essential, across ethics, law, theory, application, communication, collaboration and quality improvement.</p></section><h2>${esc(m.label)} references</h2>${m.references.map((r,i)=>`<section class="reference"><span class="ref-num">[${i+1}]</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></section>`).join('')}${m.id==='education'?'<p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener noreferrer">Endocrine Society official guideline recommendations</a></p>':''}<div class="actions">${button('Back to module','go',m.id)}</div>`;}
 function render(focusFeedback=false){
  current=null;const [id,step,qraw='0']=location.hash.slice(1).split('/');const isIntro=!id||id==='intro';const m=modules.find(m=>m.id===id)||modules[0];activeModule=m;let html;
  if(isIntro)html=courseIntro();
