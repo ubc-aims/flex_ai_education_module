@@ -10,7 +10,7 @@ window.COURSE = {
       "id": "education",
       "label": "AI in Education",
       "title": "From lecture notes to clinical reasoning",
-      "description": "Alex has just finished a hypertension lecture. Help them organize the causes, understand the physiology, check a misleading answer and practise clinical reasoning.",
+      "description": "Alex has just finished a hypertension lecture.",
       "duration": "Estimated 10–15 minutes",
       "sourceTab": "t.0",
       "objectives": [
@@ -110,17 +110,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The table is an educational overview, not a universal testing algorithm. Investigations should be selected based on clinical context.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
                 {
                   "type": "text",
-                  "text": "AI is often more useful when you ask it to reorganize information around relationships and clinical reasoning, rather than simply generate more information.",
+                  "text": "Ask AI to organize information around relationships and clinical reasoning.",
                   "heading": false
                 },
                 {
@@ -172,7 +167,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Secondary hypertension is elevated blood pressure caused by an identifiable, potentially treatable underlying condition, accounting for roughly 5–10% of hypertension cases overall. Unlike primary (essential) hypertension, which develops gradually from multifactorial genetic and environmental factors, secondary hypertension often presents with specific clinical clues such as severe or resistant hypertension, abrupt onset, onset at a young age, or suggestive laboratory abnormalities.",
+                  "text": "Secondary hypertension is elevated blood pressure caused by an identifiable, potentially treatable underlying condition, accounting for 5–10% of hypertension cases overall. Unlike primary (essential) hypertension, which develops gradually from multifactorial genetic and environmental factors, secondary hypertension often presents with specific clinical clues such as severe or resistant hypertension, abrupt onset, onset at a young age, or suggestive laboratory abnormalities.",
                   "heading": false
                 },
                 {
@@ -246,12 +241,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The answer is accurate as a general overview, but Alex already recognizes most of these terms from the lecture.",
+                  "text": "Alex already recognizes most of these terms.",
                   "heading": false
                 },
                 {
                   "type": "text",
-                  "text": "What Alex really needs is a way to connect each cause to its underlying physiology, distinguishing clinical features, and investigations.",
+                  "text": "The missing link is from each cause to its physiology, clinical features and tests.",
                   "heading": false
                 },
                 {
@@ -266,7 +261,7 @@ window.COURSE = {
           "teaching": {
             "title": "Give the model a useful task",
             "explanation": "Start with the learning problem: do you need to organize facts, understand a mechanism or practise applying it? Specify the topic, your level and the output you need. For a comparison, name the columns that would help you connect ideas.",
-            "application": "Choose the follow-up that would help Alex turn a list of causes into an organized explanation."
+            "application": ""
           }
         },
         {
@@ -355,23 +350,8 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex now understands the mechanism.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Instead of memorizing that primary aldosteronism causes hypertension and hypokalemia, Alex can explain why these findings occur.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "Use AI to explore mechanisms, not just memorize associations.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -456,8 +436,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask about the missing link",
-            "explanation": "When an explanation skips a step, name the step you cannot explain. Ask the model to connect cause, mechanism and effect at your level, rather than simply requesting more detail.",
-            "application": "Here, aldosterone is the hormone and the kidney is the site of action. Alex needs the connection between sodium handling, potassium loss and blood pressure."
+            "explanation": "When an explanation skips a step, name the step you cannot explain. Ask the model to connect cause, mechanism and effect at your level.",
+            "application": ""
           }
         },
         {
@@ -526,7 +506,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "You're right—my previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism [2].",
+                  "text": "You're right. My previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism [2].",
                   "heading": false
                 },
                 {
@@ -546,17 +526,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "An AI-generated citation is not the same as a verified citation.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Even when an AI provides a convincing-looking article title, author list, or quotation, students should confirm that the source exists and actually supports the claim.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "For important medical information, verify directly using textbooks, guidelines, or original publications.",
                   "heading": false
                 },
                 {
@@ -566,12 +536,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Confidence is not evidence.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "AI can produce explanations that sound convincing but contain important clinical inaccuracies. Verification is especially important when a statement is absolute, surprising, or inconsistent with other reliable information.",
+                  "text": "Verify statements that are absolute, surprising or inconsistent with reliable sources.",
                   "heading": false
                 },
                 {
@@ -623,17 +588,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex notices something strange.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "During the lecture, the professor mentioned that many patients with primary aldosteronism have normal potassium levels.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The chatbot's explanation sounds physiologically plausible, but its conclusion seems inconsistent with the lecture.",
                   "heading": false
                 },
                 {
@@ -647,8 +602,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check a claim that sounds certain",
-            "explanation": "A fluent answer can contain an incorrect conclusion. Identify the exact claim, compare it with a reliable source and ask for a correction that explains what changed. Asking the model to reconsider is useful, but the revised answer still needs verification.",
-            "application": "Watch how the chatbot uses a normal laboratory result to make a strong claim. Decide whether that conclusion is supported."
+            "explanation": "A fluent answer can contain an incorrect conclusion. Identify the exact claim, compare it with a reliable source and ask for a correction that explains what changed. Verify the revised answer too.",
+            "application": ""
           }
         },
         {
@@ -688,22 +643,17 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex now feels more comfortable with secondary hypertension.",
+                  "text": "The material now seems familiar.",
                   "heading": false
                 },
                 {
                   "type": "text",
-                  "text": "After reading the AI-generated table and physiology explanations, the material seems familiar.",
+                  "text": "Recognizing it differs from recalling and applying it.",
                   "heading": false
                 },
                 {
                   "type": "text",
-                  "text": "However, Alex remembers that recognizing information while reading is not the same as being able to retrieve or apply it independently.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Rather than asking AI for another summary, Alex decides to test their understanding.",
+                  "text": "Alex decides to test their understanding.",
                   "heading": false
                 }
               ],
@@ -760,23 +710,8 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex realizes that the most useful part of the interaction wasn't simply getting the correct answer.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "It was having to retrieve the relevant physiology, apply it to a clinical scenario, and identify gaps in understanding before seeing the explanation.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "Use AI as a tutor, not just a textbook.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -854,13 +789,13 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask for retrieval before explanation",
-            "explanation": "Reading an answer can feel familiar without showing that you can produce it yourself. To practise recall, ask for one question at a time, answer before seeing the explanation and request feedback on your attempt.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. Choose it when practice should stay tied to your lecture notes. Choose a general chatbot when you want cases that go beyond your uploads, and check them against a reference.",
-            "application": "The next decisions move from choosing a quiz prompt to answering a case. Keep the answer hidden until you have tried."
+            "explanation": "To practise recall, ask for one question at a time, answer before seeing the explanation and request feedback on your attempt.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. Choose it when practice should stay tied to your lecture notes. Choose a general chatbot when you want cases that go beyond your uploads, and check them against a reference.",
+            "application": ""
           }
         },
         {
           "id": "education-scene-5",
-          "title": "AI as a Clinical Reasoning Partner — Not a Decision-Maker",
+          "title": "AI as a Clinical Reasoning Partner",
           "intro": "A 32-year-old man has repeated clinic blood pressures around 165/100 mmHg, potassium 4.2 mmol/L and creatinine 85 µmol/L. He takes no medications and reports no significant symptoms. The chatbot jumps to primary aldosteronism and adrenal imaging.",
           "questions": [
             {
@@ -1009,27 +944,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Additional clinical information and appropriate testing are necessary.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
                 {
                   "type": "text",
-                  "text": "AI should support your thinking, not replace it.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "In medical education, AI can help students explore uncertainty, compare possibilities, and identify knowledge gaps. However, the learner remains responsible for evaluating the information and using appropriate clinical resources.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "For clinical environments, students must also follow institutional policies on AI use, patient confidentiality, and supervision. Identifiable patient information should not be entered into unapproved AI systems.",
+                  "text": "In clinical settings, follow institutional policies on AI use, confidentiality and supervision, and keep identifiable patient information out of unapproved AI systems.",
                   "heading": false
                 },
                 {
@@ -1126,7 +1046,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Based on the patient's young age and markedly elevated blood pressure, primary aldosteronism is the most likely diagnosis—remember that many patients with primary aldosteronism present with normal serum potassium.",
+                  "text": "Based on the patient's young age and markedly elevated blood pressure, primary aldosteronism is the most likely diagnosis. Remember that many patients with primary aldosteronism present with normal serum potassium.",
                   "heading": false
                 },
                 {
@@ -1138,16 +1058,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Story continues",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "Alex notices that the chatbot has jumped directly to a diagnosis and imaging recommendation despite having limited information.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Although primary aldosteronism is worth considering, other explanations remain possible.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -1165,8 +1075,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Separate a possibility from a conclusion",
-            "explanation": "A reasoning conversation should identify relevant findings, missing information and alternatives. Ask what supports a possibility and what evidence would change it. A model’s confident diagnosis does not supply the missing evidence.",
-            "application": "Consider whether the reply uses the available findings carefully or jumps ahead to a diagnosis and investigation."
+            "explanation": "A reasoning conversation should identify relevant findings, missing information and alternatives. Ask what supports a possibility and what evidence would change it.",
+            "application": ""
           }
         }
       ],
@@ -1235,16 +1145,14 @@ window.COURSE = {
         }
       ],
       "background": [
-        "A chatbot generates a response to the instructions and context you provide. A useful learning request says what you already understand, where you are stuck and what you want to do next.",
-        "Here you will practise organizing information, asking about mechanisms, checking claims and testing your own understanding.",
-        "The hypertension examples give you a concrete topic to work with. The skill is deciding how to direct and evaluate the conversation."
+        "A useful learning request says what you already understand, where you are stuck and what you want to do next."
       ]
     },
     {
       "id": "scribes",
       "label": "AI Scribes",
       "title": "From patient encounter to clinical note",
-      "description": "Join Alex on a fourth-year rural elective. Check the rules, discuss consent and compare a consultation with an AI-generated draft note.",
+      "description": "Alex is on a fourth-year rural elective.",
       "duration": "Estimated 12–15 minutes",
       "sourceTab": "t.ldpzup5a7j34",
       "objectives": [
@@ -1291,58 +1199,25 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "This policy panel must be prominently displayed in the module.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Years 1–3: Students must not independently use ambient AI scribing.",
+                  "text": "Years 1–3: Students must not independently use ambient AI scribing [1].",
                   "heading": false,
                   "li": true
                 },
                 {
                   "type": "text",
-                  "text": "Year 4 electives: Ambient AI scribing may be used only in exceptional circumstances, with approval from the Departmental Educational Lead, agreement from the preceptor, and informed patient consent.",
+                  "text": "Year 4 electives: Ambient AI scribing may be used only in exceptional circumstances, with approval from the Departmental Educational Lead, agreement from the preceptor, and informed patient consent [1].",
                   "heading": false,
                   "li": true
                 },
                 {
                   "type": "text",
-                  "text": "All years: Students must independently generate their written clinical documentation. General-purpose LLMs must not be used to draft, edit, summarize, or rewrite their clinical notes or proposed management plans.",
+                  "text": "All years: Students must independently generate their written clinical documentation. General-purpose LLMs must not be used to draft, edit, summarize, or rewrite their clinical notes or proposed management plans [2].",
                   "heading": false,
                   "li": true
                 },
                 {
                   "type": "text",
                   "text": "All clinical settings: The AI scribe platform must comply with applicable College of Physicians and Surgeons of BC requirements, health authority requirements, and BC privacy legislation.",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "The exceptional Year 4 pathway is not blanket permission to use general-purpose chatbots for documentation.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Official UBC documents:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "MDUP Use of Generative Artificial Intelligence (Gen AI) Guideline, January 19, 2026 [1].",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Use of Large Language Models (LLMs) in Clinical Documentation Guideline, January 19, 2026 [2].",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Expectations of Medical Students in Supervised Clinical Settings Policy, May 11, 2026 [3].",
                   "heading": false,
                   "li": true
                 },
@@ -1363,7 +1238,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex will observe the physician's workflow and practise reviewing an AI-generated note. Alex will continue to develop independent documentation skills and will not use a general-purpose LLM to write or edit student notes.",
+                  "text": "Alex will observe Dr. Chen's workflow and practise reviewing an AI-generated note.",
                   "heading": false
                 },
                 {
@@ -1407,16 +1282,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Alex: \"That sounds useful. Could I try it for my patient encounters? I'm in fourth year now.\"",
                   "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Chen explains that UBC has specific restrictions on AI use in clinical education.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Before proceeding, Alex needs to understand those restrictions.",
-                  "heading": false
                 }
               ]
             }
@@ -1425,7 +1290,7 @@ window.COURSE = {
           "teaching": {
             "title": "Understand the tool before using it",
             "explanation": "An ambient scribe listens to an encounter and produces a draft. Before use, establish whether that particular system and your role are permitted in the setting, who supervises it and how consent will be obtained.",
-            "application": "Alex is a fourth-year student on an elective. Apply the stated rules to this placement."
+            "application": ""
           }
         },
         {
@@ -1469,7 +1334,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "She explains the platform's actual data-handling practices rather than making assumptions about whether audio is retained or how long information is stored.",
+                  "text": "She explains how the platform handles and keeps the audio and data.",
                   "heading": false
                 },
                 {
@@ -1486,11 +1351,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Important teaching point",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "An AI scribe is not simply a voice recorder.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -1525,11 +1385,6 @@ window.COURSE = {
                   "text": "Entering information into the medical record",
                   "heading": false,
                   "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "These steps may involve different privacy, accuracy, and professional considerations.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -1584,8 +1439,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Explain consent in concrete terms",
-            "explanation": "A patient needs to understand what the tool does, how information is processed, who may access it and whether audio is retained. Describe the actual system. Do not replace those answers with a general promise that it is secure.",
-            "application": "Read Mr. Patel’s questions, then choose a response that answers them and preserves his choice."
+            "explanation": "A patient needs to understand what the tool does, how information is processed, who may access it and whether audio is retained.",
+            "application": ""
           }
         },
         {
@@ -1793,7 +1648,7 @@ window.COURSE = {
           "teaching": {
             "title": "Review against what actually happened",
             "explanation": "Read the encounter before judging the draft. Track symptoms, medication use, examinations and the agreed plan. A statement belongs in the note only if it accurately reflects the encounter.",
-            "application": "This scene gives you both the consultation and the draft. Compare them now. The next scene asks you to identify the discrepancies."
+            "application": ""
           }
         },
         {
@@ -1815,15 +1670,15 @@ window.COURSE = {
                 },
                 {
                   "text": "It includes a normal neurological examination that was not performed.",
-                  "feedback": "No neurological examination was performed. The AI nevertheless documented normal cranial nerves, gait, and neurological findings. This is a serious documentation error. A clinically plausible finding must never be presented as observed if it was not assessed."
+                  "feedback": "No neurological examination was performed. The AI nevertheless documented normal cranial nerves, gait, and neurological findings. A clinically plausible finding must never be presented as observed if it was not assessed."
                 },
                 {
                   "text": "It recommends increasing ramipril to 10 mg despite no such decision being made during the encounter.",
-                  "feedback": "Dr. Chen did not decide to increase ramipril to 10 mg. The AI generated a treatment recommendation and inserted it into the clinical plan. This illustrates how an AI-generated note may go beyond summarizing what occurred and introduce new clinical decisions."
+                  "feedback": "Dr. Chen did not decide to increase ramipril to 10 mg. The AI generated a treatment recommendation and inserted it into the clinical plan."
                 },
                 {
                   "text": "It describes home blood pressure readings around 135/85 mmHg.",
-                  "feedback": "The patient did report home blood pressure readings around 135/85 mmHg. Not every detail in the AI-generated note is incorrect. The challenge is distinguishing accurate content from subtle inaccuracies and fabricated details."
+                  "feedback": "The patient did report home blood pressure readings around 135/85 mmHg."
                 }
               ],
               "correct": [
@@ -1836,7 +1691,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "Additional teaching point: Not all errors are equally serious",
+                  "text": "Some errors are more serious than others",
                   "heading": true
                 },
                 {
@@ -1884,16 +1739,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Students should prioritize errors according to their potential impact on patient safety and continuity of care.",
                   "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Key takeaway",
-                  "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "AI-generated notes can appear polished and authoritative while containing clinically important inaccuracies.",
-                  "heading": false
                 }
               ],
               "before": [
@@ -1911,11 +1756,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "The draft note looks polished. It uses appropriate headings, medical terminology, and a familiar SOAP structure.",
                   "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "But Alex notices several discrepancies.",
-                  "heading": false
                 }
               ]
             }
@@ -1923,8 +1763,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Look for additions, omissions and changed meaning",
-            "explanation": "A documentation error can be a missing symptom, a softened description of missed doses, an examination that was not performed or a plan that was not agreed. An accurate statement should remain in the note.",
-            "application": "Highlight the inaccurate sentences in the draft note, using the encounter transcript as your reference."
+            "explanation": "A documentation error can be a missing symptom, a softened description of missed doses, an examination that was not performed or a plan that was not agreed.",
+            "application": ""
           }
         },
         {
@@ -2075,8 +1915,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Review before authenticating",
-            "explanation": "Finding errors is only the start: they must be corrected before the note is authenticated. Using a scribe also does not automatically authorize other uses of a general-purpose chatbot.",
-            "application": "Apply the responsibilities and student-documentation rules stated in this story."
+            "explanation": "Correct errors before authenticating the note.",
+            "application": ""
           }
         },
         {
@@ -2135,22 +1975,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Final reflection",
+                  "text": "Key takeaway",
                   "heading": true
                 },
                 {
                   "type": "text",
-                  "text": "Which statement best captures the role of AI scribes in clinical practice?",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "AI scribes may improve documentation workflows, but they require appropriate authorization, informed consent, careful human review, and ongoing attention to patient safety.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "They should support clinical work rather than replace professional judgment or foundational training.",
                   "heading": false
                 }
               ],
@@ -2191,8 +2021,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Respect a patient’s decision",
-            "explanation": "Consent includes the option to decline. If the patient does not want the tool used, the team needs another way to document the encounter. A busy clinic does not answer the patient’s concern.",
-            "application": "Choose how the team should respond when a second patient says no."
+            "explanation": "Consent includes the option to decline. If the patient does not want the tool used, the team needs another way to document the encounter.",
+            "application": ""
           }
         }
       ],
@@ -2214,7 +2044,7 @@ window.COURSE = {
         },
         {
           "type": "text",
-          "text": "2. Consent and privacy come first",
+          "text": "2. Consent and privacy",
           "heading": true
         },
         {
@@ -2244,11 +2074,6 @@ window.COURSE = {
         },
         {
           "type": "text",
-          "text": "A polished note is not necessarily an accurate note.",
-          "heading": false
-        },
-        {
-          "type": "text",
           "text": "Clinicians must verify documentation against the actual encounter and their clinical judgment.",
           "heading": false
         },
@@ -2260,36 +2085,6 @@ window.COURSE = {
         {
           "type": "text",
           "text": "Medical students need to develop independent history-taking, clinical reasoning, and documentation skills.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "AI should not replace the foundational competencies that students are expected to demonstrate independently.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "Closing message",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "AI scribes have the potential to change how clinical documentation is completed.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "Understanding their benefits and limitations is becoming increasingly important for future physicians.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "But knowing how to use an AI scribe begins with knowing when its use is permitted, when it is appropriate, and when it should not be used.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "The goal isn't simply to document faster. It's to document accurately, safely, and responsibly.",
           "heading": false
         }
       ],
@@ -2319,15 +2114,14 @@ window.COURSE = {
         }
       ],
       "background": [
-        "An ambient AI scribe processes a clinical conversation into a draft note. A draft can sound fluent while changing what was said, omitting important details or documenting an examination that never happened.",
-        "You will follow a consultation from permission and consent to reviewing the note. Compare each statement with the encounter, then decide what needs correcting and who must review it."
+        "An ambient AI scribe processes a clinical conversation into a draft note. A draft can sound fluent while changing what was said, omitting important details or documenting an examination that never happened."
       ]
     },
     {
       "id": "research",
       "label": "AI for Research",
       "title": "From research question to manuscript",
-      "description": "Alex is starting a FLEX systematic review about SGLT2 inhibitors in heart failure with preserved ejection fraction (HFpEF). Help them check the search, study design, extracted results, code and writing.",
+      "description": "Alex is starting a FLEX systematic review of SGLT2 inhibitors in heart failure with preserved ejection fraction (HFpEF).",
       "duration": "Estimated 15–20 minutes",
       "sourceTab": "t.furte4vj53l4",
       "objectives": [
@@ -2375,7 +2169,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "To build a structured PubMed search, break your question into three core concepts—Population, Intervention, and Study Design—join synonyms within each concept using OR, and combine concepts using AND:",
+                  "text": "To build a structured PubMed search, break your question into three core concepts (population, intervention and study design), join synonyms within each concept using OR, and combine concepts using AND:",
                   "heading": false
                 },
                 {
@@ -2403,7 +2197,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Treat this as a starting vocabulary only. Under PRISMA 2020 [3], a systematic review requires a validated, multi-database search strategy (e.g., MEDLINE, Embase, CENTRAL) with exact search dates and full reproducibility.",
+                  "text": "Under PRISMA 2020 [3], a systematic review requires a validated, multi-database search strategy (e.g., MEDLINE, Embase, CENTRAL) with exact search dates and full reproducibility.",
                   "heading": false
                 },
                 {
@@ -2435,11 +2229,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Key takeaway",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "AI can help you begin a literature search, but it should not replace a systematic search.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -2500,7 +2289,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Overall, these trials reported statistically significant reductions in their primary composite endpoints—driven largely by fewer heart failure hospitalizations—whereas effects on cardiovascular mortality alone and specific renal endpoints require more careful, separate interpretation. Multiple systematic reviews and meta-analyses have also been published, so checking existing reviews and registered protocols is essential before defining a new review question.",
+                  "text": "Overall, these trials reported statistically significant reductions in their primary composite endpoints, driven largely by fewer heart failure hospitalizations, whereas effects on cardiovascular mortality alone and specific renal endpoints require more careful, separate interpretation. Multiple systematic reviews and meta-analyses have also been published, so checking existing reviews and registered protocols is essential before defining a new review question.",
                   "heading": false
                 },
                 {
@@ -2510,12 +2299,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex now has a useful starting point.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "However, the response doesn't provide a reproducible literature search, and Alex isn't sure whether it includes all relevant studies.",
+                  "text": "This reply is not a reproducible literature search.",
                   "heading": false
                 },
                 {
@@ -2529,8 +2313,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Use an overview as a starting point",
-            "explanation": "A chatbot’s summary can help you learn vocabulary and draft search concepts. Under PRISMA 2020 [3], a systematic review requires a transparent, reproducible search record across databases so another researcher can repeat it. A plausible list of papers is not that search record.",
-            "application": "Decide how Alex should move from a general overview to finding the evidence systematically."
+            "explanation": "A chatbot’s summary can help you learn vocabulary and draft search concepts. Under PRISMA 2020 [3], a systematic review requires a transparent, reproducible search record across databases so another researcher can repeat it.",
+            "application": ""
           }
         },
         {
@@ -2647,12 +2431,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "AI can be a useful brainstorming partner for research design, but it should not determine the methodology independently.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "A good research question requires clinical judgment, familiarity with the literature, and an understanding of study design.",
+                  "text": "Use AI to raise design questions, and decide them with your supervisor.",
                   "heading": false
                 },
                 {
@@ -2719,11 +2498,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex notices that the proposed study design contains some potentially problematic assumptions.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "The original question concerns HFpEF, but an ejection fraction threshold above 40% includes some patients with mildly reduced ejection fraction.",
                   "heading": false
                 },
@@ -2743,8 +2517,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Define what question the review answers",
-            "explanation": "PICO means population, intervention, comparator and outcomes. PRISMA-P [4] guides pre-specified review protocols before screening begins so eligibility and outcomes are locked in early. Similar-sounding outcomes can measure different things.",
-            "application": "Look for where the proposed plan changes Alex’s population or combines outcomes that need separate consideration."
+            "explanation": "PICO means population, intervention, comparator and outcomes. PRISMA-P [4] guides pre-specified review protocols before screening begins so eligibility and outcomes are locked in early.",
+            "application": ""
           }
         },
         {
@@ -2809,7 +2583,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Yes—you can upload the full-text PDFs and I can screen each paper against your inclusion criteria, pull out sample sizes, baseline characteristics, and hazard ratios with 95% confidence intervals, and organize everything into a spreadsheet formatted for meta-analysis.",
+                  "text": "Yes. You can upload the full-text PDFs and I can screen each paper against your inclusion criteria, pull out sample sizes, baseline characteristics, and hazard ratios with 95% confidence intervals, and organize everything into a spreadsheet formatted for meta-analysis.",
                   "heading": false
                 },
                 {
@@ -2821,11 +2595,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Story continues",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "This sounds appealing. However, Alex remembers that systematic reviews depend on accurate study selection and data extraction.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -2867,11 +2636,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "AI-assisted extraction is not equivalent to verified extraction.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Check numerical values, denominators, outcome definitions, subgroups, follow-up periods, and confidence intervals against the original source.",
                   "heading": false
                 },
@@ -2909,7 +2673,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex checks the original paper [7] and discovers that the approximately 21% relative reduction (HR 0.79; 95% CI, 0.69 to 0.90) refers to the trial's primary composite outcome of cardiovascular death or hospitalization for heart failure—not cardiovascular mortality alone.",
+                  "text": "Alex checks the original paper [7] and discovers that the approximately 21% relative reduction (HR 0.79; 95% CI, 0.69 to 0.90) refers to the trial's primary composite outcome of cardiovascular death or hospitalization for heart failure, not cardiovascular mortality alone.",
                   "heading": false
                 },
                 {
@@ -2923,8 +2687,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Trace every extracted result to its source",
-            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what the included study actually reports. Check the population, outcome definition, estimate and uncertainty against the original paper.\n\nCochrane and partner organizations expect human oversight whenever AI is used in evidence synthesis [13].",
-            "application": "A composite outcome combines more than one type of event. Check whether the chatbot has mistaken a composite result for one component."
+            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what the included study reports. A composite outcome combines more than one type of event. Check the population, outcome definition, estimate and uncertainty against the original paper.",
+            "application": ""
           }
         },
         {
@@ -3025,11 +2789,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Lee explains that a meta-analysis with only a few trials may have substantial uncertainty in estimating between-study heterogeneity.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Alex also learns that the choice of model should be prespecified and justified rather than selected after seeing the pooled results.",
                   "heading": false
                 },
@@ -3042,11 +2801,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Key takeaway",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "AI can help you understand statistical methods, but it cannot tell you whether a method is appropriate without adequate context.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -3142,11 +2896,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex recognizes that the answer is too generic.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "The trials report time-to-event outcomes using hazard ratios, while eGFR slope is a continuous outcome. Renal composite endpoints may differ between studies.",
                   "heading": false
                 },
@@ -3162,7 +2911,7 @@ window.COURSE = {
           "teaching": {
             "title": "Match the analysis to the outcome",
             "explanation": "Time-to-event outcomes describe when events happen. Continuous outcomes describe measured quantities. Before combining estimates, check that the outcome definitions, effect measures and study populations answer a compatible question.",
-            "application": "Assess the chatbot’s reasoning about the analysis before accepting its suggested model."
+            "application": ""
           }
         },
         {
@@ -3243,7 +2992,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "To see why prompting strategy matters, Alex tests the exact same task two ways: first without guidance, and then with guidance specifying an established, peer-reviewed R library [12].",
+                  "text": "Alex runs the same task twice, without and then with a named R library [12].",
                   "heading": false
                 },
                 {
@@ -3273,7 +3022,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Because no package was specified, the model wrote raw DerSimonian-Laird math and a manual base-R plot—leaving Alex to verify every formula, heterogeneity estimator, and confidence-interval calculation by hand.",
+                  "text": "Because no package was specified, the model wrote raw DerSimonian-Laird math and a manual base-R plot. Alex would have to verify every formula, heterogeneity estimator, and confidence-interval calculation by hand.",
                   "heading": false
                 },
                 {
@@ -3405,11 +3154,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Alex gets a clean forest plot from the meta package [12].",
                   "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Before placing the figure into the manuscript, Alex needs a reliable verification step.",
-                  "heading": false
                 }
               ]
             }
@@ -3418,7 +3162,7 @@ window.COURSE = {
           "teaching": {
             "title": "Prompt for established libraries and verify inputs",
             "explanation": "Established statistical libraries such as R's meta package [12] implement peer-reviewed methods and standard defaults. Compare an unguided prompt against a guided prompt that names the library, documents every input and scale, and asks for argument explanations so you and your supervisor can verify them.",
-            "application": "Choose the workflow that pairs an established library with proper human verification."
+            "application": ""
           }
         },
         {
@@ -3446,11 +3190,6 @@ window.COURSE = {
               "correct": 2,
               "multi": false,
               "after": [
-                {
-                  "type": "text",
-                  "text": "Example: Appropriate editing assistance",
-                  "heading": true
-                },
                 {
                   "type": "text",
                   "text": "Alex's original paragraph:",
@@ -3488,11 +3227,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "However, Alex still needs to ensure that every claim is supported by the actual findings and appropriately cited.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Dr. Lee reminds Alex that journal and institutional rules about AI-assisted writing vary, and that AI use may need to be disclosed [9].",
                   "heading": false
                 },
@@ -3503,17 +3237,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "AI is often most useful as an editor, not a scientific author.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Use it to improve clarity, grammar, structure, and readability while retaining control of the scientific content.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Do not allow AI to invent results, citations, interpretations, or conclusions.",
+                  "text": "Use AI to edit clarity, grammar and structure. Keep it away from results, citations and conclusions.",
                   "heading": false
                 },
                 {
@@ -3595,7 +3319,7 @@ window.COURSE = {
           "teaching": {
             "title": "Give writing help verified material",
             "explanation": "For editing, supply your own findings and specify the changes you want: clearer wording, organization or grammar. Ask the model to preserve the results and their uncertainty, then compare the revision with the original.",
-            "application": "Decide how Alex can get writing help without letting the chatbot invent the review’s findings."
+            "application": ""
           }
         },
         {
@@ -3635,37 +3359,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The actual disclosure must describe the tools and activities used and follow the target journal's requirements.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Final conversation",
-                  "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Lee: \"Looking back, what was the most useful thing AI did for your project?\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex: \"It helped me get started with unfamiliar tasks. I could ask questions about study design, understand statistical concepts, and write code more efficiently.\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Lee: \"And what was its biggest limitation?\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex: \"It sometimes gave answers that sounded correct but weren't. I still had to read the papers, understand the methods, check the code, and interpret the findings myself.\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Lee: \"Exactly. The goal of research isn't simply to produce a manuscript. It's to develop the skills to ask good questions, evaluate evidence, and produce trustworthy results.\"",
+                  "text": "Match your disclosure to the tools you used and the journal's requirements.",
                   "heading": false
                 }
               ],
@@ -3743,19 +3437,19 @@ window.COURSE = {
           "teaching": {
             "title": "Keep a record of AI assistance",
             "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nInstitutional rules also apply, for example MIT guidance on protecting institutional data [10] and Stanford guidance on students’ academic use [11].",
-            "application": "Help Alex prepare an accurate account of the assistance used in this project."
+            "application": ""
           }
         }
       ],
       "summary": [
         {
           "type": "text",
-          "text": "1. AI assists with brainstorming and exploration, while human scientific insight drives the research.",
+          "text": "1. AI helps with brainstorming and exploration.",
           "heading": true
         },
         {
           "type": "text",
-          "text": "AI can surface terminology and draft ideas, while reproducible searching, critical appraisal, and study design require human judgment.",
+          "text": "Searching, critical appraisal and study design require your own judgment.",
           "heading": false
         },
         {
@@ -3806,36 +3500,6 @@ window.COURSE = {
         {
           "type": "text",
           "text": "Follow institutional and journal requirements, disclose relevant AI assistance, protect confidential research information, and take responsibility for the final work.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "Closing message",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "AI can be a valuable research assistant, particularly when you're learning unfamiliar methods.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "It can help you find a starting point, explain difficult concepts, troubleshoot code, and improve writing.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "But research is more than producing an answer.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "The most important skills are knowing what question to ask, understanding how to investigate it, recognizing when something is wrong, and being able to defend your conclusions.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "AI should help you develop those skills—not bypass them.",
           "heading": false
         }
       ],
@@ -3908,15 +3572,14 @@ window.COURSE = {
       ],
       "background": [
         "A systematic review answers a defined research question using explicit methods for finding, selecting and evaluating studies.",
-        "AI can help draft search terms, organize information and suggest code, but each output needs checking against the sources and the research plan.",
-        "Alex is studying SGLT2 inhibitors, a class of medicines, in heart failure with preserved ejection fraction (HFpEF). You do not need to know these trials beforehand: focus on how Alex checks the question, evidence, calculations and wording."
+        "SGLT2 inhibitors are a class of medicines. You do not need to know the trials beforehand."
       ]
     },
     {
       "id": "ethics",
       "label": "AI Ethics, Privacy, and Health Equity",
       "title": "When detection does not mean access",
-      "description": "Follow Alex through a rural BC eye-screening program. Interpret results, consider privacy and discover why a referral does not guarantee access to care.",
+      "description": "Alex joins a rural BC eye-screening program.",
       "duration": "Estimated 15–20 minutes",
       "sourceTab": "t.j42zwwf8yssh",
       "objectives": [
@@ -3968,11 +3631,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The potential benefit is not simply faster image interpretation. It is bringing an important healthcare service closer to patients who previously faced substantial barriers.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Reference: Michael Smith Health Research BC, National Tele-ophthalmology Research Program [1].",
                   "heading": false
                 }
@@ -4015,11 +3673,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The clinic uses an appropriately authorized AI screening system. Its specific capabilities and limitations are documented, and staff have been trained to use it.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "The system is intended to detect signs of diabetic retinopathy that warrant referral. It does not replace a comprehensive eye examination or assess every possible eye disease.",
                   "heading": false
                 }
@@ -4030,7 +3683,7 @@ window.COURSE = {
           "teaching": {
             "title": "Follow the whole screening pathway",
             "explanation": "A screening service needs image capture, a result, communication with the patient and a route to further assessment. Bringing a camera closer to home addresses one part of that pathway.",
-            "application": "Meet the clinic and consider what the system is intended to do before judging its benefits."
+            "application": ""
           }
         },
         {
@@ -4109,11 +3762,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "This is a screening result, not a definitive diagnosis or treatment plan.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Alex: \"The system flagged his images. Does that mean he definitely has vision-threatening diabetic retinopathy?\"",
                   "heading": false
                 },
@@ -4156,11 +3804,6 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Diagnostic accuracy is essential, but it must be interpreted correctly.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "An AI system can have strong overall performance and still produce false negatives, false positives, or ungradable images.",
                   "heading": false
                 },
@@ -4184,11 +3827,6 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "A landmark study of an autonomous diabetic retinopathy screening system reported sensitivity of 87.2% and specificity of 90.7% for detecting more-than-mild diabetic retinopathy under its study conditions.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "However, those numbers do not mean every AI system performs identically or that performance will remain unchanged in every community.",
                   "heading": false
                 }
               ]
@@ -4243,7 +3881,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "NNT and NNH are 1 divided by the absolute difference between two groups. Cochrane writes them as NNTB (benefit) and NNTH (harm) [8]. Read them with the outcome, the comparison and the time period they describe.",
+                  "text": "NNT and NNH are 1 divided by the absolute difference between two groups. Cochrane writes them as NNTB (benefit) and NNTH (harm) [8].",
                   "heading": false
                 }
               ]
@@ -4252,8 +3890,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Interpret a screening result carefully",
-            "explanation": "A referral recommendation means further assessment is needed.\n\nSensitivity is the proportion of people with the condition who test positive. Specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
-            "application": "Apply that distinction to Mr. Singh’s result and the questions that follow."
+            "explanation": "Sensitivity is the proportion of people with the condition who test positive. Specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
+            "application": ""
           }
         },
         {
@@ -4309,11 +3947,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Key takeaway",
                   "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "A screening program must account for patients the AI cannot assess.",
-                  "heading": false
                 },
                 {
                   "type": "text",
@@ -4373,8 +4006,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Distinguish no result from a negative result",
-            "explanation": "An ungradable image cannot support a reliable screening interpretation. It does not establish that the eye is healthy. The patient still needs an appropriate next step in the care pathway.",
-            "application": "Consider how to explain the result when repeated photographs remain ungradable."
+            "explanation": "An ungradable image cannot support a reliable screening interpretation. The patient still needs an appropriate next step in the care pathway.",
+            "application": ""
           }
         },
         {
@@ -4454,27 +4087,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "These are potential mechanisms, not proof that the screening system is biased.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic would need appropriately designed evaluations to determine whether meaningful disparities exist.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
                 {
                   "type": "text",
-                  "text": "An algorithm can be accurate on average without performing equally well in every population or setting.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Equitable implementation requires ongoing evaluation, not just a one-time validation study.",
+                  "text": "Evaluate performance across local patient groups on an ongoing basis.",
                   "heading": false
                 },
                 {
@@ -4530,8 +4148,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask who benefits and who is missed",
-            "explanation": "An overall performance number can conceal differences between groups. Consider image quality, diagnostic performance, access to screening and completion of follow-up. The story’s observation is a reason to investigate, not enough by itself to prove bias.",
-            "application": "Compare what the clinic knows with the additional evidence needed to judge equity."
+            "explanation": "An overall performance number can conceal differences between groups. Consider image quality, diagnostic performance, access to screening and completion of follow-up.",
+            "application": ""
           }
         },
         {
@@ -4571,11 +4189,6 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Dr. Chen uses the clinic's approved patient information materials to explain the system.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The team does not claim that images are automatically deleted or never reused unless those statements are supported by the platform's actual arrangements.",
                   "heading": false
                 },
                 {
@@ -4631,27 +4244,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "In BC, applicable privacy requirements depend on the healthcare organization and setting. These may include the Freedom of Information and Protection of Privacy Act, the Personal Information Protection Act, and relevant health-sector rules.",
+                  "text": "In BC, the applicable law depends on the organization and may include the Freedom of Information and Protection of Privacy Act, the Personal Information Protection Act, and relevant health-sector rules.",
                   "heading": false
                 },
                 {
                   "type": "text",
                   "text": "Students should follow UBC and clinical-site policies rather than independently choosing AI platforms for patient information.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Key takeaway",
-                  "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "Patient trust is not a technical feature of an algorithm.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Privacy, transparency, informed choice, and appropriate data governance are essential to responsible clinical AI implementation.",
                   "heading": false
                 },
                 {
@@ -4695,11 +4293,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "However, Dr. Chen explains that retinal images are health information and may remain identifiable or linkable to a patient.",
                   "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic must understand the actual data flows and permitted uses of the platform.",
-                  "heading": false
                 }
               ]
             }
@@ -4707,8 +4300,8 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check how information will be used",
-            "explanation": "Explain where images and other information go, who can access them, how long they are kept and whether secondary use is permitted. Those answers depend on the actual platform and arrangements.",
-            "application": "Ms. Williams asks about company reuse. Choose how to respond when the team has not yet established the answer."
+            "explanation": "Explain where images and other information go, who can access them, how long they are kept and whether secondary use is permitted.",
+            "application": ""
           }
         },
         {
@@ -4757,57 +4350,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Not all of these services are available in every rural community.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex begins to appreciate the distinction between screening access and treatment access.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The central health equity lesson",
-                  "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "The AI has helped solve one problem:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Patients no longer need to travel several hours simply to obtain an initial retinal screening.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "But it has not automatically solved the next problem:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Patients with abnormal results may still need to travel for further testing, specialist assessment, or treatment.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The technology has moved one part of the care pathway closer to home, while other parts remain geographically inaccessible.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
                 {
                   "type": "text",
-                  "text": "Improving diagnostic access is not the same as improving access to care.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "An equitable AI program must consider the entire patient journey—from screening to diagnosis, referral, treatment, and follow-up.",
+                  "text": "An equitable AI program must consider the entire patient journey, from screening to diagnosis, referral, treatment, and follow-up.",
                   "heading": false
                 },
                 {
@@ -4866,16 +4414,6 @@ window.COURSE = {
                   "type": "text",
                   "text": "Mr. Singh: \"That's part of it. My wife doesn't drive, and I can't afford to miss another day of work. I want to go, but it's not that simple.\"",
                   "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex realizes that the AI worked as intended: it identified a patient who needed further assessment.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "But the healthcare system has not yet enabled that patient to receive care.",
-                  "heading": false
                 }
               ]
             }
@@ -4884,7 +4422,7 @@ window.COURSE = {
           "teaching": {
             "title": "Check whether a referral is reachable",
             "explanation": "A referral can be clinically appropriate and still be difficult to complete. Travel time, transport and lost wages affect whether someone can attend. Ask what support connects the screening result to care.",
-            "application": "Mr. Singh wants to attend. Identify the barrier rather than assuming that non-attendance means refusal."
+            "application": ""
           }
         },
         {
@@ -4948,37 +4486,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Final conversation",
-                  "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "Alex: \"I thought the biggest challenge would be whether the AI could detect diabetic retinopathy accurately.\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Chen: \"Accuracy is essential. But what happens after the result matters just as much.\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex: \"So even if the AI works perfectly, patients can still be left without treatment.\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Chen: \"Exactly. Technology can reduce some barriers while leaving others untouched. Our responsibility is to understand the entire system.\"",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
                 {
                   "type": "text",
-                  "text": "A successful AI program should be judged by whether it improves meaningful patient outcomes and equitable access—not simply by how many predictions it makes.",
+                  "text": "A successful AI program should be judged by whether it improves meaningful patient outcomes and equitable access.",
                   "heading": false
                 }
               ],
@@ -5050,12 +4563,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "However, Alex notices that only 24 of the 60 patients with referral-recommended results have completed specialist follow-up.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "That represents 40%.",
+                  "text": "However, only 24 of the 60 patients with referral-recommended results (40%) have completed specialist follow-up.",
                   "heading": false
                 }
               ]
@@ -5065,14 +4573,14 @@ window.COURSE = {
           "teaching": {
             "title": "Judge the service by what happens next",
             "explanation": "Counts of people screened describe activity. To assess benefit, also examine whether indicated follow-up happens, how promptly it happens and who encounters barriers. A percentage needs a clear numerator, denominator and reporting period.",
-            "application": "Use the program’s numbers to decide what its results establish and what remains unresolved."
+            "application": ""
           }
         }
       ],
       "summary": [
         {
           "type": "text",
-          "text": "1. Patient safety comes first",
+          "text": "1. Patient safety",
           "heading": true
         },
         {
@@ -5127,37 +4635,7 @@ window.COURSE = {
         },
         {
           "type": "text",
-          "text": "The success of AI should be measured through patient-centred outcomes, safety, access, and equity—not only diagnostic accuracy or screening volume.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "Closing message",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "Artificial intelligence has the potential to improve healthcare access, particularly in communities where specialist services are limited.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "But technology alone cannot eliminate the social and structural barriers that influence health.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "An AI system that detects disease but leaves patients unable to receive care has only solved part of the problem.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "The challenge for future physicians is not simply to understand what AI can do.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "It is to recognize who benefits, who may be left behind, and what must change for technological innovation to produce meaningful improvements in health.",
+          "text": "The success of AI should be measured through patient-centred outcomes, safety, access, and equity.",
           "heading": false
         }
       ],
@@ -5202,9 +4680,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "Screening looks for people who may need further assessment.",
-        "In this story, a clinic takes retinal photographs and uses an AI system to help identify patients who need follow-up for diabetic eye disease. A screening result is one step in a care pathway.",
-        "You will consider what results mean, what happens when images cannot be interpreted, how patient information is handled and whether people can obtain follow-up. The story connects technical performance with the patient’s actual experience."
+        "A clinic takes retinal photographs and uses an AI system to identify patients who need follow-up for diabetic eye disease."
       ]
     }
   ]
