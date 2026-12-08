@@ -483,7 +483,7 @@ window.COURSE = {
                 },
                 {
                   "text": "Set this reply aside, and use a different chatbot’s explanation to rebuild the notes from the beginning.",
-                  "feedback": "Switching tools does not resolve the disputed claim; the replacement still needs source verification."
+                  "feedback": "Switching tools does not resolve the disputed claim. The replacement still needs source verification."
                 }
               ],
               "correct": 2,
@@ -669,7 +669,7 @@ window.COURSE = {
                   "feedback": "This supports recall, but does not provide feedback between attempts or adjust the next question to Alex’s reasoning."
                 },
                 {
-                  "text": "Give me one vignette at a time; wait for my reasoning, give feedback, then adjust the next question’s difficulty.",
+                  "text": "Give me one vignette at a time. Wait for my reasoning, give feedback, then adjust the next question’s difficulty.",
                   "feedback": "This builds in an attempt, targeted feedback and an opportunity to use that feedback in the next case."
                 }
               ],
@@ -714,19 +714,19 @@ window.COURSE = {
               "question": "Choose the best answer for this case.",
               "choices": [
                 {
-                  "text": "Pheochromocytoma; measure plasma free metanephrines",
+                  "text": "Pheochromocytoma. Measure plasma free metanephrines",
                   "feedback": "A reasonable secondary cause to consider, but the supplied pattern is better matched by aldosterone excess."
                 },
                 {
-                  "text": "Primary aldosteronism; measure aldosterone and renin",
+                  "text": "Primary aldosteronism. Measure aldosterone and renin",
                   "feedback": "The case supports investigating primary aldosteronism with aldosterone and renin and interpreting their ratio in the appropriate testing context."
                 },
                 {
-                  "text": "Renovascular hypertension; arrange renal artery imaging",
+                  "text": "Renovascular hypertension. Arrange renal artery imaging",
                   "feedback": "This is another secondary cause, but the supplied findings favor an initial biochemical evaluation for aldosterone excess."
                 },
                 {
-                  "text": "Cushing syndrome; assess cortisol with a screening test",
+                  "text": "Cushing syndrome. Assess cortisol with a screening test",
                   "feedback": "Cortisol excess belongs in the wider differential, but it is less supported by the findings supplied in this vignette."
                 }
               ],
@@ -881,7 +881,7 @@ window.COURSE = {
                 },
                 {
                   "text": "Ask AI to prioritize common hypertension causes and defer endocrine testing until repeat potassium is low.",
-                  "feedback": "Normal potassium does not rule out primary aldosteronism; that proposed condition for considering testing is unsupported."
+                  "feedback": "Normal potassium does not rule out primary aldosteronism. That proposed condition for considering testing is unsupported."
                 }
               ],
               "correct": 1,
@@ -1237,7 +1237,7 @@ window.COURSE = {
       "background": [
         "A chatbot generates a response to the instructions and context you provide. A useful learning request says what you already understand, where you are stuck and what you want to do next.",
         "Here you will practise organizing information, asking about mechanisms, checking claims and testing your own understanding.",
-        "The hypertension examples give you a concrete topic to work with; the skill is deciding how to direct and evaluate the conversation."
+        "The hypertension examples give you a concrete topic to work with. The skill is deciding how to direct and evaluate the conversation."
       ]
     },
     {
@@ -1265,15 +1265,15 @@ window.COURSE = {
               "question": "Under UBC's current MD Undergraduate Program guidelines, which statement is most accurate?",
               "choices": [
                 {
-                  "text": "Year 4 elective use needs preceptor agreement, patient consent and a compliant platform; separate educational approval is unnecessary.",
+                  "text": "Year 4 elective use needs preceptor agreement, patient consent and a compliant platform. Separate educational approval is unnecessary.",
                   "feedback": "The stated exception also requires the relevant educational approval. Preceptor agreement and consent do not replace it."
                 },
                 {
-                  "text": "Year 4 elective use needs educational approval and preceptor supervision; consent can be covered by the clinic’s routine recording notice.",
+                  "text": "Year 4 elective use needs educational approval and preceptor supervision. Consent can be covered by the clinic’s routine recording notice.",
                   "feedback": "The stated pathway requires informed patient consent, not an assumption based on a general notice."
                 },
                 {
-                  "text": "Years 1–3 cannot independently use ambient scribes; Year 4 elective exceptions need educational approval, preceptor agreement, consent and compliance.",
+                  "text": "Years 1–3 cannot independently use ambient scribes. Year 4 elective exceptions need educational approval, preceptor agreement, consent and compliance.",
                   "feedback": "This retains each condition of the stated exception and its restriction by training stage."
                 },
                 {
@@ -1446,7 +1446,7 @@ window.COURSE = {
                   "feedback": "This postpones an issue the patient has explicitly raised until after recording begins."
                 },
                 {
-                  "text": "Let’s explain this system’s recording, access and storage arrangements first; you can choose to continue without it.",
+                  "text": "Let’s explain this system’s recording, access and storage arrangements first. You can choose to continue without it.",
                   "feedback": "This addresses the patient’s specific questions before seeking a decision and makes declining a real option."
                 },
                 {
@@ -1584,7 +1584,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Explain consent in concrete terms",
-            "explanation": "A patient needs to understand what the tool does, how information is processed, who may access it and whether audio is retained. Describe the actual system; do not replace those answers with a general promise that it is secure.",
+            "explanation": "A patient needs to understand what the tool does, how information is processed, who may access it and whether audio is retained. Describe the actual system. Do not replace those answers with a general promise that it is secure.",
             "application": "Read Mr. Patel’s questions, then choose a response that answers them and preserves his choice."
           }
         },
@@ -1793,7 +1793,7 @@ window.COURSE = {
           "teaching": {
             "title": "Review against what actually happened",
             "explanation": "Read the encounter before judging the draft. Track symptoms, medication use, examinations and the agreed plan. A statement belongs in the note only if it accurately reflects the encounter.",
-            "application": "This scene gives you both the consultation and the draft. Compare them now; the next scene asks you to identify the discrepancies."
+            "application": "This scene gives you both the consultation and the draft. Compare them now. The next scene asks you to identify the discrepancies."
           }
         },
         {
@@ -1937,19 +1937,19 @@ window.COURSE = {
               "question": "Which statement best reflects professional responsibility?",
               "choices": [
                 {
-                  "text": "The physician checks clinical decisions; the vendor remains responsible for whether the transcript accurately reflects the conversation.",
+                  "text": "The physician checks clinical decisions. The vendor remains responsible for whether the transcript accurately reflects the conversation.",
                   "feedback": "Responsibility for the authenticated note includes accuracy of its recorded content, not only its clinical decisions."
                 },
                 {
-                  "text": "The physician checks the note they authenticate; students remain accountable for their own permitted clinical work.",
-                  "feedback": "The tool produces a draft; it does not replace the responsibilities of the people using and authenticating it."
+                  "text": "The physician checks the note they authenticate. Students remain accountable for their own permitted clinical work.",
+                  "feedback": "The tool produces a draft. It does not replace the responsibilities of the people using and authenticating it."
                 },
                 {
-                  "text": "The student checks encounter details; the physician can authenticate after reviewing only the final assessment and plan.",
+                  "text": "The student checks encounter details. The physician can authenticate after reviewing only the final assessment and plan.",
                   "feedback": "The physician cannot limit responsibility for the authenticated documentation to those sections."
                 },
                 {
-                  "text": "The clinic’s approval establishes the draft’s reliability; the physician corrects errors only when someone flags them.",
+                  "text": "The clinic’s approval establishes the draft’s reliability. The physician corrects errors only when someone flags them.",
                   "feedback": "Approval does not replace active review of the note before authentication."
                 }
               ],
@@ -2010,14 +2010,14 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Yes, if Alex removes identifiers and submits only the passage that needs language editing.",
-                  "feedback": "The guideline in this scenario prohibits LLM editing of student clinical notes; limiting or de-identifying the passage does not provide an exception."
+                  "feedback": "The guideline in this scenario prohibits LLM editing of student clinical notes. Limiting or de-identifying the passage does not provide an exception."
                 },
                 {
                   "text": "Yes, if the chatbot changes grammar without altering the assessment or management plan.",
                   "feedback": "The restriction covers editing and rewriting, including language-only changes."
                 },
                 {
-                  "text": "No; the stated guideline prohibits LLM editing or rewriting of student clinical notes.",
+                  "text": "No. The stated guideline prohibits LLM editing or rewriting of student clinical notes.",
                   "feedback": "The policy distinction is between the exceptional ambient-scribe pathway and students’ independently written clinical documentation."
                 },
                 {
@@ -2102,7 +2102,7 @@ window.COURSE = {
                 },
                 {
                   "text": "Continue without ambient recording, but upload a recording afterward to prepare the draft.",
-                  "feedback": "Processing the encounter afterward still uses the refused scribe workflow; it does not respect the decision."
+                  "feedback": "Processing the encounter afterward still uses the refused scribe workflow. It does not respect the decision."
                 }
               ],
               "correct": 1,
@@ -2357,7 +2357,7 @@ window.COURSE = {
                 },
                 {
                   "text": "Ask AI for a database-style search string, then use its suggested paper list to check whether coverage is adequate.",
-                  "feedback": "A generated string still needs development and testing; the same model’s list is not an independent coverage check."
+                  "feedback": "A generated string still needs development and testing. The same model’s list is not an independent coverage check."
                 }
               ],
               "correct": 1,
@@ -2582,7 +2582,7 @@ window.COURSE = {
                     ],
                     [
                       "Population",
-                      "Adults with HFpEF; specify the EF threshold and handling of mixed HFpEF/HFmrEF populations"
+                      "Adults with HFpEF. Specify the EF threshold and handling of mixed HFpEF/HFmrEF populations"
                     ],
                     [
                       "Intervention",
@@ -2854,7 +2854,7 @@ window.COURSE = {
                 },
                 {
                   "text": "It interprets a trial-level effect before presenting the pooled review result.",
-                  "feedback": "A study-level result can be reported; the problem is that this statement misidentifies its endpoint."
+                  "feedback": "A study-level result can be reported. The problem is that this statement misidentifies its endpoint."
                 }
               ],
               "correct": 0,
@@ -2923,7 +2923,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Trace every extracted result to its source",
-            "explanation": "Screening decides whether a study meets the review criteria; extraction records what the included study actually reports. Check the population, outcome definition, estimate and uncertainty against the original paper.\n\nCochrane and partner organizations expect human oversight whenever AI is used in evidence synthesis [13].",
+            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what the included study actually reports. Check the population, outcome definition, estimate and uncertainty against the original paper.\n\nCochrane and partner organizations expect human oversight whenever AI is used in evidence synthesis [13].",
             "application": "A composite outcome combines more than one type of event. Check whether the chatbot has mistaken a composite result for one component."
           }
         },
@@ -2974,7 +2974,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "For continuous outcomes such as annual eGFR slope, a mean difference (MD) is appropriate if all trials report the slope in identical units (e.g., mL/min/1.73 m²/year) over comparable follow-up; if scales or definitions differ, pooling may be inappropriate.",
+                  "text": "For continuous outcomes such as annual eGFR slope, a mean difference (MD) is appropriate if all trials report the slope in identical units (e.g., mL/min/1.73 m²/year) over comparable follow-up. If scales or definitions differ, pooling may be inappropriate.",
                   "heading": false
                 },
                 {
@@ -3161,7 +3161,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Match the analysis to the outcome",
-            "explanation": "Time-to-event outcomes describe when events happen; continuous outcomes describe measured quantities. Before combining estimates, check that the outcome definitions, effect measures and study populations answer a compatible question.",
+            "explanation": "Time-to-event outcomes describe when events happen. Continuous outcomes describe measured quantities. Before combining estimates, check that the outcome definitions, effect measures and study populations answer a compatible question.",
             "application": "Assess the chatbot’s reasoning about the analysis before accepting its suggested model."
           }
         },
@@ -3942,7 +3942,7 @@ window.COURSE = {
                 },
                 {
                   "text": "It brings retinal screening closer to home and may identify people needing assessment earlier.",
-                  "feedback": "This is the potential access benefit described; subsequent assessment still needs a functioning pathway."
+                  "feedback": "This is the potential access benefit described. Subsequent assessment still needs a functioning pathway."
                 },
                 {
                   "text": "It reduces travel for screening and therefore resolves the main barriers to specialist follow-up.",
@@ -3950,7 +3950,7 @@ window.COURSE = {
                 },
                 {
                   "text": "It reduces specialist demand by reserving referrals for patients with a confirmed eye diagnosis.",
-                  "feedback": "The screening result recommends further assessment; it does not establish a confirmed diagnosis for every referred patient."
+                  "feedback": "The screening result recommends further assessment. It does not establish a confirmed diagnosis for every referred patient."
                 }
               ],
               "correct": 1,
@@ -4052,7 +4052,7 @@ window.COURSE = {
                 },
                 {
                   "text": "It should be confirmed by another AI screen before the clinic initiates a specialist referral.",
-                  "feedback": "The stated pathway recommends referral; adding a model confirmation step could defer the indicated assessment."
+                  "feedback": "The stated pathway recommends referral. Adding a model confirmation step could defer the indicated assessment."
                 },
                 {
                   "text": "It establishes a high chance of sight-threatening disease, although the exact stage remains uncertain.",
@@ -4243,7 +4243,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "NNT and NNH are 1 divided by the absolute difference between two groups; Cochrane writes them as NNTB (benefit) and NNTH (harm) [8]. Read them with the outcome, the comparison and the time period they describe.",
+                  "text": "NNT and NNH are 1 divided by the absolute difference between two groups. Cochrane writes them as NNTB (benefit) and NNTH (harm) [8]. Read them with the outcome, the comparison and the time period they describe.",
                   "heading": false
                 }
               ]
@@ -4252,7 +4252,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Interpret a screening result carefully",
-            "explanation": "A referral recommendation means further assessment is needed.\n\nSensitivity is the proportion of people with the condition who test positive; specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
+            "explanation": "A referral recommendation means further assessment is needed.\n\nSensitivity is the proportion of people with the condition who test positive. Specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
             "application": "Apply that distinction to Mr. Singh’s result and the questions that follow."
           }
         },
@@ -4267,7 +4267,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Explain the technical limitation and arrange routine rescreening at the next scheduled interval.",
-                  "feedback": "Ungradable is not a reassuring negative result; default routine rescreening can miss the required assessment pathway."
+                  "feedback": "Ungradable is not a reassuring negative result. Default routine rescreening can miss the required assessment pathway."
                 },
                 {
                   "text": "Explain the uncertainty and follow the ungradable-image pathway, including further assessment when indicated.",
@@ -4279,7 +4279,7 @@ window.COURSE = {
                 },
                 {
                   "text": "Use the absence of an AI disease flag to choose a lower-priority follow-up appointment.",
-                  "feedback": "No reliable interpretation was produced; absent flags cannot establish lower disease risk or urgency."
+                  "feedback": "No reliable interpretation was produced. Absent flags cannot establish lower disease risk or urgency."
                 }
               ],
               "correct": 1,
@@ -4544,7 +4544,7 @@ window.COURSE = {
               "question": "What is the most appropriate response?",
               "choices": [
                 {
-                  "text": "The clinic approved the platform; I can explain access now and confirm any company reuse after screening.",
+                  "text": "The clinic approved the platform. I can explain access now and confirm any company reuse after screening.",
                   "feedback": "The patient has asked about reuse before deciding. Approval does not justify postponing that answer."
                 },
                 {
@@ -4556,7 +4556,7 @@ window.COURSE = {
                   "feedback": "This addresses the actual questions without inventing assurances about arrangements the team has not checked."
                 },
                 {
-                  "text": "You can decline company reuse later; for today, we can proceed under the clinic’s general screening consent.",
+                  "text": "You can decline company reuse later. For today, we can proceed under the clinic’s general screening consent.",
                   "feedback": "The story does not establish that later opt-out or general consent covers the proposed uses."
                 }
               ],

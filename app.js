@@ -173,7 +173,7 @@ function calgaryFlow(m,n){
    ['4. Follow up','The clinic communicates the result and arranges appropriate follow-up.']
   ]},
   'research-0':{title:'PRISMA-aligned AI research workflow',steps:[
-   ['1. Brainstorm search terms','Use AI to explore vocabulary; build reproducible PRISMA 2020 searches with a librarian [1][3].'],
+   ['1. Brainstorm search terms','Use AI to explore vocabulary. Build reproducible PRISMA 2020 searches with a librarian [1][3].'],
    ['2. Lock PICO and protocol','Pre-specify inclusion criteria and outcomes under PRISMA-P with supervisor review [4].'],
    ['3. Verify extracted data','Check every trial endpoint and confidence interval against published primary tables [5].'],
    ['4. Use established libraries & disclose','Prompt peer-reviewed R packages, verify with a supervisor, and disclose AI use [9].']
