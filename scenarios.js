@@ -115,7 +115,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway displayed",
+                  "text": "Key takeaway",
                   "heading": true
                 },
                 {
@@ -365,7 +365,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway displayed",
+                  "text": "Key takeaway",
                   "heading": true
                 },
                 {
@@ -561,7 +561,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway displayed",
+                  "text": "Key takeaway",
                   "heading": true
                 },
                 {
@@ -770,7 +770,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway displayed",
+                  "text": "Key takeaway",
                   "heading": true
                 },
                 {
@@ -1014,7 +1014,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway displayed",
+                  "text": "Key takeaway",
                   "heading": true
                 },
                 {
@@ -1368,7 +1368,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway: Permission to use AI in clinical settings is determined by institutional and regulatory requirements, not simply by whether a tool is available.",
+                  "text": "Key takeaway",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Permission to use AI in clinical settings is determined by institutional and regulatory requirements, not simply by whether a tool is available.",
                   "heading": false
                 }
               ],
@@ -1528,7 +1533,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway: Patient consent must be informed and voluntary, and the explanation must reflect how the specific platform actually handles information.",
+                  "text": "Key takeaway",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Patient consent must be informed and voluntary, and the explanation must reflect how the specific platform actually handles information.",
                   "heading": false
                 }
               ],
@@ -1877,7 +1887,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Key takeaway: AI-generated notes can appear polished and authoritative while containing clinically important inaccuracies.",
+                  "text": "Key takeaway",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "AI-generated notes can appear polished and authoritative while containing clinically important inaccuracies.",
                   "heading": false
                 }
               ],

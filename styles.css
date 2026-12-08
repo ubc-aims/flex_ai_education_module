@@ -804,3 +804,5 @@ th,td { vertical-align:top; }
 @media(max-width:600px){ .module-tabs { gap:6px; padding-top:12px; } .module-tabs button { min-height:48px; padding:8px 10px; } .module-tabs button:last-child { grid-column:1 / -1; } }
 
 .reference a,.sources a { overflow-wrap:anywhere; }
+
+.asked { font-size:1.15rem; font-weight:650; line-height:1.45; margin:20px 0 0; }

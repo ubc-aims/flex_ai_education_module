@@ -228,7 +228,8 @@ function continuation(q){
   const z=q.after.findIndex(b=>b.text==='AI-edited version:');
   if(a>=0&&z>=0)body=fullScene(q.after.slice(0,a))+featuredContinuation(q)+fullScene(q.after.slice(z+2));
  }
- return `<section class="continuation"><h2>See how the conversation continues</h2>${body}</section>`;
+ const title=parseSceneItems(q.after).some(it=>it.kind==='turn')?'See how the conversation continues':q.after[0].heading?'':'What happens next';
+ return `<section class="continuation">${title?`<h2>${title}</h2>`:''}${body}</section>`;
 }
 function questionView(q){
  const answer=answers[q.id];
@@ -237,7 +238,7 @@ function questionView(q){
  const correct=q.multi?q.correct.length===answer.length&&q.correct.every(i=>answer.includes(i)):answer===q.correct;
  const extraCount=q.multi?answer.filter(i=>i>=100).length:0;
  const why=q.multi?q.choices.map((c,i)=>{const matched=answer.includes(i)===q.correct.includes(i);const isError=q.correct.includes(i);const title=isError?(matched?'You caught this error':'You missed this error'):(matched?'Accurate, and you left it':'Accurate, but you highlighted it');return `<div class="review-item ${matched?'matched':'missed'}"><h3>${title}</h3><p>${esc(c.feedback)}</p></div>`;}).join('')+(extraCount?`<div class="review-item missed"><h3>Other accurate text you highlighted</h3><p>You also highlighted ${extraCount} accurate ${extraCount===1?'sentence':'sentences'} from the draft note that matched the encounter.</p></div>`:''):`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>`;
- return `<section class="result ${correct?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${correct?'Correct':'Incorrect'}</h2>${why}${!correct&&!q.multi?`<p><b>Best approach</b><br>${esc(q.choices[q.correct].text)}</p>`:''}</section>${continuation(q)}<div class="actions">${button('Continue','next')}${button('Try again','retry','',true)}</div>`;
+ return `<p class="asked">${esc(q.question)}</p><section class="result ${correct?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${correct?'Correct':'Incorrect'}</h2>${why}${!correct&&!q.multi?`<p><b>Best approach</b><br>${esc(q.choices[q.correct].text)}</p>`:''}</section>${continuation(q)}<div class="actions">${button('Continue','next')}${button('Try again','retry','',true)}</div>`;
 }
 const SPEAKER_SIDES={
  'Alex':'right',
@@ -319,7 +320,7 @@ function lesson(m,sceneIndex,qIndex){
  const qNav=s.questions.length>1?`<nav class="question-nav" aria-label="Question navigation"><button type="button" class="secondary question-nav-btn" data-action="prev-q" aria-label="Previous question"${qIndex===0?' disabled':''}>&lt;</button><span class="question-counter" aria-live="polite">${qIndex+1} / ${s.questions.length}</span><button type="button" class="secondary question-nav-btn" data-action="next-q" aria-label="Next question"${qIndex===s.questions.length-1?' disabled':''}>&gt;</button></nav>`:'';
  const answered=q&&answers[q.id]!==undefined;
  const learn=s.teaching;
- const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2>${learn.explanation.split('\n\n').map(p=>`<p>${referenceText(p)}</p>`).join('')}<p class="application">${esc(learn.application)}</p>${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}</section>`;
+ const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2>${learn.explanation.split('\n\n').map(p=>`<p>${referenceText(p)}</p>`).join('')}${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}<p class="application">${esc(learn.application)}</p></section>`;
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
  const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)?evidence(m,s,sceneIndex,q):'';
  const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:fullScene(q?q.before:s.reading);
