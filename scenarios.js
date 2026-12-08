@@ -110,6 +110,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
+                  "text": "The table is an educational overview, not a universal testing algorithm. Investigations should be selected based on clinical context.",
+                  "heading": false
+                },
+                {
+                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
@@ -167,7 +172,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Secondary hypertension is elevated blood pressure caused by an identifiable, potentially treatable underlying condition, accounting for 5–10% of hypertension cases overall. Unlike primary (essential) hypertension, which develops gradually from multifactorial genetic and environmental factors, secondary hypertension often presents with specific clinical clues such as severe or resistant hypertension, abrupt onset, onset at a young age, or suggestive laboratory abnormalities.",
+                  "text": "Secondary hypertension is elevated blood pressure caused by an identifiable, potentially treatable underlying condition, accounting for roughly 5–10% of hypertension cases overall. Unlike primary (essential) hypertension, which develops gradually from multifactorial genetic and environmental factors, secondary hypertension often presents with specific clinical clues such as severe or resistant hypertension, abrupt onset, onset at a young age, or suggestive laboratory abnormalities.",
                   "heading": false
                 },
                 {
@@ -506,7 +511,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "You're right. My previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism [2].",
+                  "text": "You're right—my previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism [2].",
                   "heading": false
                 },
                 {
@@ -944,6 +949,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
+                  "text": "Additional clinical information and appropriate testing are necessary.",
+                  "heading": false
+                },
+                {
+                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
@@ -1046,7 +1056,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Based on the patient's young age and markedly elevated blood pressure, primary aldosteronism is the most likely diagnosis. Remember that many patients with primary aldosteronism present with normal serum potassium.",
+                  "text": "Based on the patient's young age and markedly elevated blood pressure, primary aldosteronism is the most likely diagnosis—remember that many patients with primary aldosteronism present with normal serum potassium.",
                   "heading": false
                 },
                 {
@@ -2169,7 +2179,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "To build a structured PubMed search, break your question into three core concepts (population, intervention and study design), join synonyms within each concept using OR, and combine concepts using AND:",
+                  "text": "To build a structured PubMed search, break your question into three core concepts—Population, Intervention, and Study Design—join synonyms within each concept using OR, and combine concepts using AND:",
                   "heading": false
                 },
                 {
@@ -2197,7 +2207,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Under PRISMA 2020 [3], a systematic review requires a validated, multi-database search strategy (e.g., MEDLINE, Embase, CENTRAL) with exact search dates and full reproducibility.",
+                  "text": "Treat this as a starting vocabulary only. Under PRISMA 2020 [3], a systematic review requires a validated, multi-database search strategy (e.g., MEDLINE, Embase, CENTRAL) with exact search dates and full reproducibility.",
                   "heading": false
                 },
                 {
@@ -2289,7 +2299,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Overall, these trials reported statistically significant reductions in their primary composite endpoints, driven largely by fewer heart failure hospitalizations, whereas effects on cardiovascular mortality alone and specific renal endpoints require more careful, separate interpretation. Multiple systematic reviews and meta-analyses have also been published, so checking existing reviews and registered protocols is essential before defining a new review question.",
+                  "text": "Overall, these trials reported statistically significant reductions in their primary composite endpoints—driven largely by fewer heart failure hospitalizations—whereas effects on cardiovascular mortality alone and specific renal endpoints require more careful, separate interpretation. Multiple systematic reviews and meta-analyses have also been published, so checking existing reviews and registered protocols is essential before defining a new review question.",
                   "heading": false
                 },
                 {
@@ -2366,7 +2376,7 @@ window.COURSE = {
                     ],
                     [
                       "Population",
-                      "Adults with HFpEF. Specify the EF threshold and handling of mixed HFpEF/HFmrEF populations"
+                      "Adults with HFpEF; specify the EF threshold and handling of mixed HFpEF/HFmrEF populations"
                     ],
                     [
                       "Intervention",
@@ -2583,7 +2593,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Yes. You can upload the full-text PDFs and I can screen each paper against your inclusion criteria, pull out sample sizes, baseline characteristics, and hazard ratios with 95% confidence intervals, and organize everything into a spreadsheet formatted for meta-analysis.",
+                  "text": "Yes—you can upload the full-text PDFs and I can screen each paper against your inclusion criteria, pull out sample sizes, baseline characteristics, and hazard ratios with 95% confidence intervals, and organize everything into a spreadsheet formatted for meta-analysis.",
                   "heading": false
                 },
                 {
@@ -2673,7 +2683,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex checks the original paper [7] and discovers that the approximately 21% relative reduction (HR 0.79; 95% CI, 0.69 to 0.90) refers to the trial's primary composite outcome of cardiovascular death or hospitalization for heart failure, not cardiovascular mortality alone.",
+                  "text": "Alex checks the original paper [7] and discovers that the approximately 21% relative reduction (HR 0.79; 95% CI, 0.69 to 0.90) refers to the trial's primary composite outcome of cardiovascular death or hospitalization for heart failure—not cardiovascular mortality alone.",
                   "heading": false
                 },
                 {
@@ -2738,7 +2748,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "For continuous outcomes such as annual eGFR slope, a mean difference (MD) is appropriate if all trials report the slope in identical units (e.g., mL/min/1.73 m²/year) over comparable follow-up. If scales or definitions differ, pooling may be inappropriate.",
+                  "text": "For continuous outcomes such as annual eGFR slope, a mean difference (MD) is appropriate if all trials report the slope in identical units (e.g., mL/min/1.73 m²/year) over comparable follow-up; if scales or definitions differ, pooling may be inappropriate.",
                   "heading": false
                 },
                 {
@@ -3019,6 +3029,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "study <- c(\"Study A\", \"Study B\")\nhr <- c(0.79, 0.82)\nlci <- c(0.69, 0.71)\nuci <- c(0.90, 0.95)\nyi <- log(hr)\nsei <- (log(uci) - log(lci)) / (2 * 1.96)\nwi <- 1 / sei^2\ntheta_fe <- sum(wi * yi) / sum(wi)\nQ <- sum(wi * (yi - theta_fe)^2)\nC_val <- sum(wi) - sum(wi^2) / sum(wi)\ntau2 <- max(0, (Q - 1) / C_val)\nwi_re <- 1 / (sei^2 + tau2)\ntheta_re <- sum(wi_re * yi) / sum(wi_re)\nse_re <- sqrt(1 / sum(wi_re))\ncat(sprintf(\"Pooled HR: %.3f (95%% CI %.3f-%.3f)\\n\", exp(theta_re), exp(theta_re - 1.96 * se_re), exp(theta_re + 1.96 * se_re)))\nplot(hr, 2:1, xlim = c(0.5, 1.2), ylim = c(0.5, 2.5), pch = 15, xlab = \"Hazard Ratio\", ylab = \"\", yaxt = \"n\")\nsegments(lci, 2:1, uci, 2:1)\nabline(v = 1, lty = 2)\naxis(2, at = 2:1, labels = study)",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
                 },
                 {
                   "type": "text",
@@ -3758,6 +3773,11 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Findings suggest diabetic retinopathy requiring further ophthalmic assessment.",
+                  "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "This is a screening result, not a definitive diagnosis or treatment plan.",
                   "heading": false
                 },
                 {

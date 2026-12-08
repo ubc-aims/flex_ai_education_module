@@ -790,9 +790,6 @@ th,td { vertical-align:top; }
 .chat-list li { margin:6px 0; }
 .conversation-turn h3,.scene-narration h3,.continuation h3 { font-size:1.05rem; margin:18px 0 8px; }
 
-/* The draft note sits above the transcript at every width, as it is reviewed in practice. */
-.note-review { grid-template-columns:minmax(0,1fr); }
-.page:has(.note-review) { max-width:800px; }
 .example-code { margin:12px 0; }
 .example-code summary { color:var(--link); font-weight:600; }
 
@@ -806,3 +803,18 @@ th,td { vertical-align:top; }
 .reference a,.sources a { overflow-wrap:anywhere; }
 
 .asked { font-size:1.15rem; font-weight:650; line-height:1.45; margin:20px 0 0; }
+
+/* Things to be compared sit side by side at equal height; they stack on narrow screens. */
+.compare { display:grid; gap:16px; margin:20px 0; }
+.compare>section { min-width:0; display:flex; flex-direction:column; }
+.compare h3 { margin:0 0 8px; font-size:1.05rem; }
+.compare .chat-history-wrap { flex:1; margin:0; }
+.compare .chat-history { flex:1; }
+@media(min-width:1000px){ .compare { grid-template-columns:repeat(2,minmax(0,1fr)); } .page:has(.compare) { max-width:1060px; } }
+
+/* The transcript fills the same height as the draft note and scrolls inside it. */
+.encounter h2 { margin:0; font-size:1.15rem; }
+@media(min-width:1000px){
+ .note-review>.encounter .chat-history-wrap { flex:1 1 0; min-height:0; }
+ .note-review>.encounter .chat-history { position:absolute; inset:0; max-height:none; }
+}

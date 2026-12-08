@@ -150,7 +150,7 @@ function noteReview(q){
  const noteHtml=items.map(it=>it.heading?`<h3>${esc(it.text)}</h3>`:noteSentenceHtml(it.segs,q)).join('');
  const interactive=q&&q.multi&&answers[q.id]===undefined;
  const hint=interactive?'<p class="note-hint">Tap a sentence, or drag across text, to highlight it. Do the same again to remove it.</p>':'';
- return `<div class="note-review"><section class="clinical-note"><div class="editor-bar"><span class="editor-title">draft_note.txt</span>${interactive?'<button type="button" class="text-button editor-clear" data-action="clear-note">Clear highlights</button>':''}</div>${hint}<h2>AI-generated draft note</h2><div class="clinical-note-editor">${noteHtml}</div></section><details class="encounter" open><summary>Encounter (reference transcript)</summary>${fullScene(all.slice(a+1,b))}</details></div>`;
+ return `<div class="note-review"><section class="clinical-note"><div class="editor-bar"><span class="editor-title">draft_note.txt</span>${interactive?'<button type="button" class="text-button editor-clear" data-action="clear-note">Clear highlights</button>':''}</div>${hint}<h2>AI-generated draft note</h2><div class="clinical-note-editor">${noteHtml}</div></section><section class="encounter"><h2>Encounter transcript</h2>${fullScene(all.slice(a+1,b))}</section></div>`;
 }
 function calgaryFlow(m,n){
  const maps={
@@ -229,6 +229,8 @@ function continuation(q){
   if(a>=0&&z>=0)body=fullScene(q.after.slice(0,a))+featuredContinuation(q)+fullScene(q.after.slice(z+2));
  }
  const title=parseSceneItems(q.after).some(it=>it.kind==='turn')?'See how the conversation continues':q.after[0].heading?'':'What happens next';
+ const first=COMPARED.has(q.id)&&exchange(q.before),better=first&&exchange(q.after);
+ if(better)body=renderItems(better.before)+columns('First prompt','Better prompt',renderItems(first.pair),renderItems(better.pair))+renderItems(better.after);
  return `<section class="continuation">${title?`<h2>${title}</h2>`:''}${body}</section>`;
 }
 function questionView(q){
@@ -302,8 +304,23 @@ function scrollChatToBottom(box){
  box.scrollTop=box.scrollHeight;
  updateChatScrollButton(box);
 }
-function fullScene(blocks){
- const items=parseSceneItems(blocks);
+function fullScene(blocks){return renderItems(parseSceneItems(blocks));}
+function columns(a,b,left,right){return `<div class="compare"><section><h3>${a}</h3>${left}</section><section><h3>${b}</h3>${right}</section></div>`;}
+// The first prompt and reply sit beside the better ones.
+const COMPARED=new Set(['education-2-1','education-3-1','education-5-1','research-1-1','research-2-1','research-4-1']);
+function exchange(blocks){
+ const items=parseSceneItems(blocks),ai=items.findIndex(it=>it.kind==='turn'&&it.speaker.startsWith('AI'));
+ if(ai<1||items[ai-1].speaker!=='Alex')return null;
+ return {pair:[items[ai-1],items[ai]],before:items.slice(0,ai-1),after:items.slice(ai+1)};
+}
+function storyHtml(blocks){
+ const at=t=>blocks.findIndex(b=>(b.text||'').startsWith(t));
+ const a=at('1. Prompt without guidance'),b=at('2. Prompt with guidance'),c=blocks.findIndex((x,i)=>i>b&&x.text==='Story continues');
+ if(a<0||b<0)return fullScene(blocks);
+ const end=c>b?c:blocks.length;
+ return fullScene(blocks.slice(0,a))+columns('Without guidance','With guidance',fullScene(blocks.slice(a+1,b)),fullScene(blocks.slice(b+1,end)))+fullScene(blocks.slice(end));
+}
+function renderItems(items){
  const hasPatient=items.some(it=>it.kind==='turn'&&PATIENT_SPEAKERS.has(it.speaker));
  const convParts=[],refParts=[];
  for(const it of items){
@@ -323,7 +340,7 @@ function lesson(m,sceneIndex,qIndex){
  const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2>${learn.explanation.split('\n\n').map(p=>`<p>${referenceText(p)}</p>`).join('')}${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}</section>`;
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
  const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)?evidence(m,s,sceneIndex,q):'';
- const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:fullScene(q?q.before:s.reading);
+ const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:storyHtml(q?q.before:s.reading);
  return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${story}${visual}</section>`:''}${answered&&q.multi?`<details open><summary>Compare the draft note and encounter again</summary>${noteReview(q)}</details>`:''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
 }
 function finish(m){return `<h1>What Alex learned</h1><div class="closing">${textBlocks(m.summary)}</div><div class="actions">${button('Review this module','go',m.id)}${modules.indexOf(m)<modules.length-1?button('Next module','go',modules[modules.indexOf(m)+1].id,true):''}</div>`;}
