@@ -183,47 +183,56 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Renal parenchymal disease",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Renovascular hypertension",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Primary aldosteronism",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Obstructive sleep apnea",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Pheochromocytoma/paraganglioma",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Cushing syndrome",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Thyroid disorders",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Coarctation of the aorta",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Medication- and substance-induced hypertension",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -252,7 +261,7 @@ window.COURSE = {
           "teaching": {
             "title": "Give the model a useful task",
             "explanation": "Start with the learning problem: do you need to organize facts, understand a mechanism or practise applying it? Specify the topic, your level and the output you need. For a comparison, name the columns that would help you connect ideas.",
-            "application": "In the next scene, decide which follow-up would help Alex turn a list of causes into an organized explanation."
+            "application": "Choose the follow-up that would help Alex turn a list of causes into an organized explanation."
           }
         },
         {
@@ -313,22 +322,26 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Increased renal sodium reabsorption contributes to extracellular volume expansion and hypertension.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Increased potassium secretion can produce hypokalemia.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Volume expansion and elevated renal perfusion pressure suppress renin secretion from juxtaglomerular cells through negative feedback.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Aldosterone secretion remains inappropriately elevated relative to suppressed renin because it is autonomous, which is why the aldosterone-to-renin ratio (ARR) is the key screening relationship.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -790,17 +803,20 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Sodium: 143 mmol/L",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Potassium: 3.1 mmol/L",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Creatinine: 72 µmol/L",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -818,7 +834,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask for retrieval before explanation",
-            "explanation": "Reading an answer can feel familiar without showing that you can produce it yourself. To practise recall, ask for one question at a time, answer before seeing the explanation and request feedback on your attempt. Choosing between a general chatbot and a source-grounded study tool such as NotebookLM depends on your learning goal [4]: use NotebookLM when you want study guides, summaries, or practice questions tied strictly to uploaded lecture slides with passage citations, and use a general chatbot for adaptive, back-and-forth questioning that probes physiological reasoning.",
+            "explanation": "Reading an answer can feel familiar without showing that you can produce it yourself. To practise recall, ask for one question at a time, answer before seeing the explanation and request feedback on your attempt.\n\nChoosing between a general chatbot and a source-grounded study tool such as NotebookLM depends on your learning goal [4]: use NotebookLM when you want study guides, summaries, or practice questions tied strictly to uploaded lecture slides with passage citations, and use a general chatbot for adaptive, back-and-forth questioning that probes physiological reasoning.",
             "application": "The next decisions move from choosing a quiz prompt to answering a case. Keep the answer hidden until you have tried."
           }
         },
@@ -869,7 +885,8 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "1. Confirm the hypertension",
-                  "heading": false
+                  "heading": false,
+                  "sub": true
                 },
                 {
                   "type": "text",
@@ -879,7 +896,8 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "2. Gather additional information",
-                  "heading": false
+                  "heading": false,
+                  "sub": true
                 },
                 {
                   "type": "text",
@@ -889,32 +907,38 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Family history of hypertension or premature cardiovascular disease",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Snoring, witnessed apneas, and daytime sleepiness",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Prescription medications, over-the-counter drugs, supplements, stimulants, and recreational substances",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Symptoms suggesting endocrine causes",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Previous renal disease or urinary abnormalities",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "3. Consider the differential",
-                  "heading": false
+                  "heading": false,
+                  "sub": true
                 },
                 {
                   "type": "text",
@@ -934,7 +958,8 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "4. Select investigations thoughtfully",
-                  "heading": false
+                  "heading": false,
+                  "sub": true
                 },
                 {
                   "type": "text",
@@ -954,7 +979,8 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "5. Recognize uncertainty",
-                  "heading": false
+                  "heading": false,
+                  "sub": true
                 },
                 {
                   "type": "text",
@@ -964,46 +990,6 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Additional clinical information and appropriate testing are necessary.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Final reflection",
-                  "heading": true
-                },
-                {
-                  "type": "text",
-                  "text": "Alex has used AI throughout the learning process, but in different ways:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "To organize unfamiliar information",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "To understand underlying physiology",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "To identify and correct an inaccurate explanation",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "To practise active recall",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "To structure a differential diagnosis without prematurely settling on an answer",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "AI was most useful when Alex remained actively involved in the reasoning process.",
                   "heading": false
                 },
                 {
@@ -1071,27 +1057,32 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Repeated clinic blood pressures around 165/100 mmHg",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Potassium: 4.2 mmol/L",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Creatinine: 85 µmol/L",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "No current medications",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "No significant symptoms reported",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -1154,7 +1145,48 @@ window.COURSE = {
           }
         }
       ],
-      "summary": [],
+      "summary": [
+        {
+          "type": "text",
+          "text": "Alex has used AI throughout the learning process, but in different ways:",
+          "heading": false
+        },
+        {
+          "type": "text",
+          "text": "To organize unfamiliar information",
+          "heading": false,
+          "li": true
+        },
+        {
+          "type": "text",
+          "text": "To understand underlying physiology",
+          "heading": false,
+          "li": true
+        },
+        {
+          "type": "text",
+          "text": "To identify and correct an inaccurate explanation",
+          "heading": false,
+          "li": true
+        },
+        {
+          "type": "text",
+          "text": "To practise active recall",
+          "heading": false,
+          "li": true
+        },
+        {
+          "type": "text",
+          "text": "To structure a differential diagnosis without prematurely settling on an answer",
+          "heading": false,
+          "li": true
+        },
+        {
+          "type": "text",
+          "text": "AI was most useful when Alex remained actively involved in the reasoning process.",
+          "heading": false
+        }
+      ],
       "references": [
         {
           "title": "Jones DW, et al. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Circulation. 2025.",
@@ -1240,22 +1272,26 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Years 1–3: Students must not independently use ambient AI scribing.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Year 4 electives: Ambient AI scribing may be used only in exceptional circumstances, with approval from the Departmental Educational Lead, agreement from the preceptor, and informed patient consent.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "All years: Students must independently generate their written clinical documentation. General-purpose LLMs must not be used to draft, edit, summarize, or rewrite their clinical notes or proposed management plans.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "All clinical settings: The AI scribe platform must comply with applicable College of Physicians and Surgeons of BC requirements, health authority requirements, and BC privacy legislation.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -1270,17 +1306,20 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "MDUP Use of Generative Artificial Intelligence (Gen AI) Guideline, January 19, 2026 [1].",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Use of Large Language Models (LLMs) in Clinical Documentation Guideline, January 19, 2026 [2].",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Expectations of Medical Students in Supervised Clinical Settings Policy, May 11, 2026 [3].",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -1436,22 +1475,26 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Recording or processing a clinical conversation",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Producing a transcript",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Generating a clinical summary",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Entering information into the medical record",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -1769,32 +1812,38 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "An invented physical examination",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "An incorrect medication or dose",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "A missed red-flag symptom",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "An omitted allergy",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "A fabricated investigation result",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "An invented follow-up or management plan",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -1835,7 +1884,7 @@ window.COURSE = {
           "teaching": {
             "title": "Look for additions, omissions and changed meaning",
             "explanation": "A documentation error can be a missing symptom, a softened description of missed doses, an examination that was not performed or a plan that was not agreed. An accurate statement should remain in the note.",
-            "application": "Click or tap the inaccurate sentences directly inside the AI-generated draft note, using the encounter below as your reference."
+            "application": "Highlight the inaccurate sentences in the draft note, using the encounter transcript as your reference."
           }
         },
         {
@@ -1953,32 +2002,32 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Compare the history with what the patient actually reported.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
                   "text": "Confirm that examination findings were performed and accurately documented.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
                   "text": "Check medication names, doses, allergies, and relevant results.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
                   "text": "Verify that the assessment and plan reflect her own decisions.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
                   "text": "Correct omissions or fabricated information before authenticating the note.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "This is a practical review framework, not a substitute for institutional procedures or professional standards.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 }
               ]
             }
@@ -2292,17 +2341,20 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Population: \"heart failure with preserved ejection fraction\", HFpEF, \"heart failure with mildly reduced ejection fraction\", \"diastolic heart failure\", paired with relevant MeSH terms such as \"Heart Failure\"[Mesh] or \"Heart Failure, Diastolic\"[Mesh].",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Intervention: \"sodium-glucose transporter 2 inhibitors\"[Mesh], \"SGLT2 inhibitors\", empagliflozin, dapagliflozin, sotagliflozin, canagliflozin.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Study design: \"Randomized Controlled Trial\"[pt], \"randomized\", \"placebo-controlled\".",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -2878,32 +2930,38 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Whether studies report the same outcome definition and follow-up period",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Whether the populations and interventions are sufficiently comparable",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Fixed-effect versus random-effects models",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Between-study heterogeneity (and the limited precision of τ² when only 2–3 trials are pooled)",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Risk of bias [6]",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Differences between statistical significance and clinical importance",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -2970,27 +3028,32 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Time to cardiovascular death or heart failure hospitalization",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Cardiovascular mortality",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Heart failure hospitalization",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Change in eGFR over time",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Composite renal outcomes",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -3074,23 +3137,27 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "1. Name the established, peer-reviewed library (for example, the meta package in R [12]) and the exact function you want to run.",
-                  "heading": false
+                  "text": "Name the established, peer-reviewed library (for example, the meta package in R [12]) and the exact function you want to run.",
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
-                  "text": "2. State your exact input columns, scale (for example, hazard ratios and 95% confidence limits on the log scale [5]), and random-effects model choice.",
-                  "heading": false
+                  "text": "State your exact input columns, scale (for example, hazard ratios and 95% confidence limits on the log scale [5]), and random-effects model choice.",
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
-                  "text": "3. Ask the AI to cite the package arguments it used, then verify those arguments in the official package documentation.",
-                  "heading": false
+                  "text": "Ask the AI to cite the package arguments it used, then verify those arguments in the official package documentation.",
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
-                  "text": "4. Review the data table, model assumptions, and forest plot with Dr. Lee or a biostatistician before reporting.",
-                  "heading": false
+                  "text": "Review the data table, model assumptions, and forest plot with Dr. Lee or a biostatistician before reporting.",
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
@@ -3508,7 +3575,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "This is an illustrative statement, not a universal disclosure template. The actual disclosure must accurately describe the tools and activities used and comply with the target journal's requirements.",
+                  "text": "The actual disclosure must describe the tools and activities used and follow the target journal's requirements.",
                   "heading": false
                 },
                 {
@@ -3566,32 +3633,38 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Brainstorming search terms",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Understanding systematic review methodology",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Comparing statistical approaches",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Writing and debugging R code",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Creating Excel formulas",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Improving manuscript grammar and organization",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -3618,7 +3691,7 @@ window.COURSE = {
         {
           "type": "text",
           "text": "1. AI assists with brainstorming and exploration, while human scientific insight drives the research.",
-          "heading": false
+          "heading": true
         },
         {
           "type": "text",
@@ -3628,7 +3701,7 @@ window.COURSE = {
         {
           "type": "text",
           "text": "2. Keep human oversight at every methodological step.",
-          "heading": false
+          "heading": true
         },
         {
           "type": "text",
@@ -3638,7 +3711,7 @@ window.COURSE = {
         {
           "type": "text",
           "text": "3. Verify every extracted value.",
-          "heading": false
+          "heading": true
         },
         {
           "type": "text",
@@ -3648,7 +3721,7 @@ window.COURSE = {
         {
           "type": "text",
           "text": "4. Understand the statistics and code.",
-          "heading": false
+          "heading": true
         },
         {
           "type": "text",
@@ -3658,7 +3731,7 @@ window.COURSE = {
         {
           "type": "text",
           "text": "5. Keep ownership of your scientific writing.",
-          "heading": false
+          "heading": true
         },
         {
           "type": "text",
@@ -3668,7 +3741,7 @@ window.COURSE = {
         {
           "type": "text",
           "text": "6. Be transparent and accountable.",
-          "heading": false
+          "heading": true
         },
         {
           "type": "text",
@@ -3893,22 +3966,26 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "A trained healthcare worker captures retinal photographs.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
                   "text": "The AI analyzes the images for features associated with diabetic retinopathy.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
                   "text": "The system produces a screening result, such as referral recommended, referral not indicated, or insufficient image quality.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 },
                 {
                   "type": "text",
                   "text": "The clinic communicates the result and arranges appropriate follow-up.",
-                  "heading": false
+                  "heading": false,
+                  "ol": true
                 }
               ]
             }
@@ -4084,7 +4161,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Interpret a screening result carefully",
-            "explanation": "A referral recommendation means further assessment is needed. Sensitivity is the proportion of people with the condition who test positive; specificity is the proportion without the condition who test negative. Positive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true. Number needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
+            "explanation": "A referral recommendation means further assessment is needed.\n\nSensitivity is the proportion of people with the condition who test positive; specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
             "application": "Apply that distinction to Mr. Singh’s result and the performance question that follows."
           }
         },
@@ -4251,32 +4328,38 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Training data that do not adequately represent the intended population",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Differences in image acquisition equipment or technique",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Different disease prevalence or patient characteristics",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Inappropriate outcome definitions",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Changes in performance when an algorithm is deployed outside its validated setting",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Unequal access to screening and follow-up",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
@@ -4422,32 +4505,38 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "What information is collected and why.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Where and how information is processed and stored.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Who can access the data.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Whether information may be used for secondary purposes, including model training.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Applicable retention, deletion, security, and breach-response requirements.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Consent, transparency, and accountability requirements.",
-                  "heading": false
+                  "heading": false,
+                  "li": true
                 },
                 {
                   "type": "text",

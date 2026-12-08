@@ -60,11 +60,16 @@ function referenceText(text){
  return result;
 }
 function textBlocks(blocks){
- let code=false,codeLines=[],html='';
+ let code=false,codeLines=[],html='',list=null,items=[];
+ const endList=()=>{if(list){html+=`<${list} class="chat-list">${items.join('')}</${list}>`;list=null;items=[];}};
  const flush=()=>{if(codeLines.length){html+=`<pre class="code-view"><code>${esc(codeLines.join('\n'))}</code></pre>`;codeLines=[];}code=false;};
  for(const b of blocks){
-  if(b.type==='table'){flush();const [head,...rows]=b.rows;html+=`<div class="table-wrap" tabindex="0" role="region" aria-label="Study reference table"><table><thead><tr>${head.map(v=>`<th scope="col">${esc(v)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map((v,i)=>i?`<td>${esc(v)}</td>`:`<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;continue;}
+  if(b.type==='table'){endList();flush();const [head,...rows]=b.rows;html+=`<div class="table-wrap" tabindex="0" role="region" aria-label="Study reference table"><table><thead><tr>${head.map(v=>`<th scope="col">${esc(v)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map((v,i)=>i?`<td>${esc(v)}</td>`:`<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;continue;}
   const t=b.text;
+  const kind=b.ol?'ol':b.li?'ul':null;
+  if(kind!==list)endList();
+  if(kind){flush();list=kind;items.push(`<li>${referenceText(t)}</li>`);continue;}
+  if(b.sub){flush();html+=`<h3>${esc(t)}</h3>`;continue;}
   if(/^Estimated duration:/.test(t)||['Story','Story continues'].includes(t)||t==='This policy panel must be prominently displayed in the module.')continue;
   if(t==='library(meta)'||t.startsWith('library(meta)'))code=true;
   if(code){codeLines.push(t);if(t==='forest(result)')flush();continue;}
@@ -72,19 +77,15 @@ function textBlocks(blocks){
   if(/^(SE <-|=LN\(|=\(LN\(|log_HR <-|study <- c\()/.test(t)){html+=`<pre class="code-view"><code>${esc(t)}</code></pre>`;continue;}
   html+=b.heading?`<h3>${esc(t.replace(/^Key takeaway displayed$/,'Takeaway'))}</h3>`:`<p>${referenceText(t)}</p>`;
  }
- flush();return html;
+ endList();flush();return html;
 }
 function policy(){return `<aside class="policy"><h2>UBC scribe rules in this scenario</h2><p><b>Years 1–3:</b> no independent ambient AI scribing. <b>Year 4 electives:</b> exceptional use requires educational-lead approval, preceptor agreement and informed patient consent.</p><p>Students must write their own clinical documentation. The Year 4 scribe exception does not authorize general-purpose LLM editing of student notes.</p><a href="https://med-fom-mednet.sites.olt.ubc.ca/files/2026/04/MDUP-Use-of-Generative-Artificial-Intelligence-Gen-AI-Guideline-1.pdf" target="_blank" rel="noopener noreferrer">Ambient scribing guideline</a> · <a href="https://med-fom-mednet.sites.olt.ubc.ca/files/2026/04/MDUP-Use-of-Large-Language-Models-LLMs-in-Clinical-Documentation-Guideline-1.pdf" target="_blank" rel="noopener noreferrer">Clinical documentation guideline</a></aside>`;}
-function sourceLinks(m){
- const links=m.id==='education'?[{title:'Endocrine Society: primary aldosteronism, recommendations 1–3',url:'https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2'},m.references[0],m.references[3]]:m.id==='scribes'?m.references.slice(0,3):m.id==='research'?[{title:'Cochrane Handbook: effect measures and standard errors, §§6.3.2 and 6.8',url:'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06'},...m.references.slice(-3)]:[{title:'Privacy regulators: responsible AI in health',url:'https://www.priv.gc.ca/en/about-the-opc/what-we-do/provincial-and-territorial-collaboration/joint-resolutions-with-provinces-and-territories/res_20260915_aihealth'},m.references[4]];
- return `<details class="sources"><summary>References for this module</summary>${links.filter(Boolean).map(r=>`<p><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></p>`).join('')}<a href="#${m.id}/sources">All references & about</a></details>`;
-}
 function courseIntro(){
  const courseObj=(window.COURSE.objectives||[]).map(v=>`<li>${esc(v)}</li>`).join('');
  const cards=modules.map((mod,i)=>`<button type="button" class="intro-module-card" data-action="tab" data-value="${mod.id}"><strong>${i+1}. ${esc(mod.label)}</strong><span>${esc(mod.title)}</span></button>`).join('');
- return `<p class="dev-notice" role="note"><strong>In development:</strong> This module is currently being developed and refined.</p><p class="eyebrow">0. Introduction</p><h1>Learning with AI</h1><p class="lead">Four interactive modules for medical students on working with AI responsibly in studying, clinical documentation, research and health equity.</p><p>AI supports your learning and work, while you verify its output and keep your own judgment in charge.</p><section class="intro-note" aria-label="Personal note and team"><h2>A note from the team</h2><p>We created this module to give medical students practical scenarios for using AI in studying, clinical documentation, research and health equity while keeping verification and clinical judgment at the centre.</p><p><strong>Created by:</strong> Karanvir Gill, Arvin Zaker and Luka Vukovic</p><p><strong>Supervisors:</strong> Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc)</p></section><section class="objectives-box" aria-label="General learning objectives"><h2>General learning objectives</h2><ul>${courseObj}</ul></section><div class="actions">${button('Start Module 1: AI in Education','go','education')}</div><h2>Modules</h2><div class="intro-modules">${cards}</div>`;
+ return `<p class="dev-notice" role="note"><strong>In development:</strong> This module is currently being developed and refined.</p><h1>Learning with AI</h1><p class="lead">Four interactive modules for medical students on working with AI responsibly in studying, clinical documentation, research and health equity.</p><section class="intro-note" aria-label="Personal note and team"><h2>A note from the team</h2><p>We built these scenarios so you can practise using AI while you check its output and keep your own judgment in charge.</p><p><strong>Created by:</strong> Karanvir Gill, Arvin Zaker and Luka Vukovic</p><p><strong>Supervisors:</strong> Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc)</p></section><section class="objectives-box" aria-label="General learning objectives"><h2>General learning objectives</h2><ul>${courseObj}</ul></section><div class="actions">${button('Start Module 1: AI in Education','go','education')}</div><h2>Modules</h2><div class="intro-modules">${cards}</div>`;
 }
-function introduction(m){return `<h1>${esc(m.title)}</h1><p class="lead">${esc(m.description)}</p>${m.background.map(p=>`<p>${esc(p)}</p>`).join('')}<section class="objectives-box" aria-label="Module learning objectives"><h2>Module learning objectives</h2><ul>${m.objectives.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></section><p class="learning-route">Read the principle, apply it in Alex’s story, then use the feedback to check your reasoning.</p>${m.id==='scribes'?policy():''}<div class="actions">${button(completed.size&&m.scenes.some(s=>completed.has(s.id))?'Resume this module':'Start this module','go',resume(m))}</div>${sourceLinks(m)}`;}
+function introduction(m){return `<h1>${esc(m.title)}</h1><p class="lead">${esc(m.description)}</p>${m.background.map(p=>`<p>${esc(p)}</p>`).join('')}<section class="objectives-box" aria-label="Module learning objectives"><h2>Module learning objectives</h2><ul>${m.objectives.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></section>${m.id==='scribes'?policy():''}<div class="actions">${button(completed.size&&m.scenes.some(s=>completed.has(s.id))?'Resume this module':'Start this module','go',resume(m))}</div>`;}
 const noteTargets=[
  [0,'Denies chest pain, dyspnea, dizziness, or syncope.'],
  [1,'Reports excellent medication adherence.'],
@@ -113,7 +114,7 @@ function buildNoteSentences(){
   for(const p of parts){
    if(p.target!==null){segs.push({idx:p.target,text:p.text});continue;}
    const sentences=p.text.match(/[^.!?]+[.!?]+(?:\s+|$)|[^.!?]+$/g)||[p.text];
-   for(const st of sentences){if(st.trim())segs.push({idx:extraIdx++,text:st});}
+   for(const st of sentences){if(st.trim())segs.push({idx:extraIdx++,text:st.trim()});}
   }
   items.push({heading:false,segs});
  }
@@ -144,24 +145,24 @@ function noteReview(q){
  const items=buildNoteSentences();
  const noteHtml=items.map(it=>it.heading?`<h3>${esc(it.text)}</h3>`:noteSentenceHtml(it.segs,q)).join('');
  const interactive=q&&q.multi&&answers[q.id]===undefined;
- const hint=interactive?'<p class="note-hint">Drag to select text to highlight it; drag again over a highlight to remove it.</p>':'';
+ const hint=interactive?'<p class="note-hint">Tap a sentence, or drag across text, to highlight it. Do the same again to remove it.</p>':'';
  return `<div class="note-review"><section class="clinical-note"><div class="editor-bar"><span class="editor-title">draft_note.txt</span>${interactive?'<button type="button" class="text-button editor-clear" data-action="clear-note">Clear highlights</button>':''}</div>${hint}<h2>AI-generated draft note</h2><div class="clinical-note-editor">${noteHtml}</div></section><details class="encounter" open><summary>Encounter (reference transcript)</summary>${fullScene(all.slice(a+1,b))}</details></div>`;
 }
 function calgaryFlow(m,n){
  const maps={
-  'education-0':{title:'Calgary Guide map: Using AI as a study partner',steps:[
+  'education-0':{title:'Using AI as a study partner',steps:[
    ['1. Start from your lecture notes','Identify concepts or mechanisms that feel fragmented.'],
    ['2. Prompt for structure or causality','Ask for comparison tables or step-by-step pathophysiology.'],
    ['3. Verify against primary sources','Check numbers, thresholds and claims in clinical guidelines or textbooks [1][2].'],
    ['4. Practise active recall','Test yourself one question at a time before reading explanations [4].']
   ]},
-  'scribes-0':{title:'Calgary Guide map: Clinical AI scribe workflow',steps:[
+  'scribes-0':{title:'Clinical AI scribe workflow',steps:[
    ['1. Confirm institutional and preceptor approval','Verify whether ambient AI scribing is permitted for your training level and clinical site [1][3].'],
    ['2. Obtain informed patient consent','Explain how audio is processed and document patient consent before recording [1].'],
    ['3. Audit the AI draft note','Read the draft note first, then compare every claim against the encounter [2].'],
    ['4. Author and sign off','Write or revise your own note and verify it with your preceptor [2][3].']
   ]},
-  'research-0':{title:'Calgary Guide map: PRISMA-aligned AI research workflow',steps:[
+  'research-0':{title:'PRISMA-aligned AI research workflow',steps:[
    ['1. Brainstorm search terms','Use AI to explore vocabulary; build reproducible PRISMA 2020 searches with a librarian [1][3].'],
    ['2. Lock PICO and protocol','Pre-specify inclusion criteria and outcomes under PRISMA-P with supervisor review [4].'],
    ['3. Verify extracted data','Check every trial endpoint and confidence interval against published primary tables [5].'],
@@ -187,8 +188,6 @@ function videoDropdown(m,n){
 function evidence(m,s,n,q){
  if(m.id==='scribes'&&(n===2||n===3))return noteReview();
  if(m.id==='ethics'&&n===5)return `<ol class="journey"><li><b>Screen locally</b><span>Retinal photographs near home</span></li><li><b>Referral recommended</b><span>Further assessment is needed</span></li><li class="barrier"><b>Almost four hours away</b><span>Travel, lost wages and transport still prevent attendance</span></li></ol>`;
- if(m.id==='ethics'&&n===6)return `<section class="dashboard" aria-label="Program results"><p class="quiet">Results · six months</p><div><p><strong>400</strong>screened</p><p><strong>60</strong>referral recommended</p><p><strong>24 / 60</strong>completed follow-up</p></div><p>36 had not completed follow-up by the reporting date. Completion was 40%; timing and urgency also matter.</p></section>`;
- if(m.id==='ethics'&&n===0)return `<ol class="journey"><li><b>Photographs near home</b><span>A trained worker captures retinal images.</span></li><li><b>AI screening result</b><span>The system assesses images within its intended use.</span></li><li><b>Follow-up pathway</b><span>The clinic communicates results and arranges further assessment when indicated.</span></li></ol>`;
  if(m.id==='ethics'&&n===3)return `<section class="equity-comparison"><h2>Compare what the story tells us</h2><table><thead><tr><th>Patient group</th><th>Evidence in the story</th></tr></thead><tbody><tr><th scope="row">Older patients with cataracts</th><td>More ungradable results are observed.</td></tr><tr><th scope="row">Other patient groups</th><td>Group-specific results are not supplied.</td></tr></tbody></table><p>Numeric image-quality rates, diagnostic performance and access to screening and follow-up by group are not provided. The clinic needs those comparisons before concluding that benefits are equitable. This observation alone does not establish algorithmic bias.</p></section>`;
  if(m.id==='ethics'&&[1,2].includes(n)&&q){const a=q.before.findIndex(b=>b.text==='AI SCREENING RESULT');if(a>=0){let end=a+1;while(end<q.before.length&&!/^(Alex:|Dr\. Chen:|The patient)/.test(q.before[end].text||''))end++;return `<section class="chat-example screening-result"><p class="chat-label">AI screening result</p>${textBlocks(q.before.slice(a+1,end))}</section>`;}}
  if(!q)return '';
@@ -213,13 +212,13 @@ function featuredContinuation(q){
 }
 function continuation(q){
  if(!q.after.length)return '';
- let blocks=q.after;
+ let body=fullScene(q.after);
  if(q.id==='research-6-1'){
-  const a=blocks.findIndex(b=>b.text==="Alex's original paragraph:");
-  const z=blocks.findIndex(b=>b.text==='AI-edited version:');
-  if(a>=0&&z>=0)blocks=blocks.filter((b,i)=>![a,a+1,z,z+1].includes(i));
+  const a=q.after.findIndex(b=>b.text==="Alex's original paragraph:");
+  const z=q.after.findIndex(b=>b.text==='AI-edited version:');
+  if(a>=0&&z>=0)body=fullScene(q.after.slice(0,a))+featuredContinuation(q)+fullScene(q.after.slice(z+2));
  }
- return `<section class="continuation"><h2>See how the conversation continues</h2>${fullScene(blocks)}${q.id==='research-6-1'?featuredContinuation(q):''}</section>`;
+ return `<section class="continuation"><h2>See how the conversation continues</h2>${body}</section>`;
 }
 function questionView(q){
  const answer=answers[q.id];
@@ -227,15 +226,8 @@ function questionView(q){
  return `<section class="decision" tabindex="-1"><p class="eyebrow">Your turn · Choose one response</p><h2>${esc(q.question)}</h2><div class="choices">${q.choices.map((c,i)=>button(c.text,'choose',i,true)).join('')}</div></section>`;}
  const correct=q.multi?q.correct.length===answer.length&&q.correct.every(i=>answer.includes(i)):answer===q.correct;
  const extraCount=q.multi?answer.filter(i=>i>=100).length:0;
- const why=q.multi?'<p>Compare each highlight with the encounter.</p>'+q.choices.map((c,i)=>{const matched=answer.includes(i)===q.correct.includes(i);return `<div class="review-item ${matched?'matched':'missed'}"><h3>${matched?'Correct':'Incorrect'} · ${q.correct.includes(i)?'This is a documentation error':'This was documented accurately'}</h3><p>${esc(c.feedback)}</p></div>`;}).join('')+(extraCount?`<div class="review-item missed"><h3>Incorrect · Additional accurate text highlighted</h3><p>You also highlighted ${extraCount} accurate ${extraCount===1?'sentence':'sentences'} from the draft note that matched the encounter.</p></div>`:''):`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>`;
+ const why=q.multi?q.choices.map((c,i)=>{const matched=answer.includes(i)===q.correct.includes(i);const isError=q.correct.includes(i);const title=isError?(matched?'You caught this error':'You missed this error'):(matched?'Accurate, and you left it':'Accurate, but you highlighted it');return `<div class="review-item ${matched?'matched':'missed'}"><h3>${title}</h3><p>${esc(c.feedback)}</p></div>`;}).join('')+(extraCount?`<div class="review-item missed"><h3>Other accurate text you highlighted</h3><p>You also highlighted ${extraCount} accurate ${extraCount===1?'sentence':'sentences'} from the draft note that matched the encounter.</p></div>`:''):`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>`;
  return `<section class="result ${correct?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${correct?'Correct':'Incorrect'}</h2>${why}${!correct&&!q.multi?`<p><b>Best approach</b><br>${esc(q.choices[q.correct].text)}</p>`:''}</section>${continuation(q)}<div class="actions">${button('Continue','next')}${button('Try again','retry','',true)}</div>`;
-}
-function chatBody(blocks){
- if(blocks.some(b=>(b.text||'').startsWith('library(meta)')))return textBlocks(blocks);
- let html='',run=[];
- const flush=()=>{html+=run.length>=3?`<ul class="chat-list">${run.map(b=>`<li>${esc(b.text)}</li>`).join('')}</ul>`:textBlocks(run);run=[];};
- for(const b of blocks){if(b.type==='text'&&!b.heading&&b.text.length<90&&!/[.!?:]$/.test(b.text)&&!/[<>=#()]/.test(b.text))run.push(b);else{flush();html+=textBlocks([b]);}}
- flush();return html;
 }
 const SPEAKER_SIDES={
  'Alex':'right',
@@ -307,25 +299,23 @@ function fullScene(blocks){
   if(it.kind==='reference'){refParts.push(`<p class="scene-reference">${referenceText(it.text)}</p>`);continue;}
   if(it.kind==='narration'){convParts.push(`<div class="scene-narration">${textBlocks(it.blocks)}</div>`);continue;}
   const side=speakerSide(it.speaker,hasPatient);
-  const body=it.speaker.startsWith('AI')?chatBody(it.blocks):textBlocks(it.blocks);
-  convParts.push(chatTurnHtml(it.speaker,body,side));
+  convParts.push(chatTurnHtml(it.speaker,textBlocks(it.blocks),side));
  }
  const conv=convParts.length?`<div class="chat-history-wrap"><div class="conversation chat-history" tabindex="0" role="log" aria-label="Scenario conversation">${convParts.join('')}</div><button type="button" class="chat-scroll-bottom hidden" aria-label="Scroll to newest message" title="Scroll to bottom"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></button></div>`:'';
  return conv+refParts.join('');
 }
 function lesson(m,sceneIndex,qIndex){
  const s=m.scenes[sceneIndex],q=s.questions[qIndex];current={m,scene:s,sceneIndex,qIndex,q};
- const count=s.questions.length>1?`Decision ${qIndex+1} of ${s.questions.length}`:'';
  const qNav=s.questions.length>1?`<nav class="question-nav" aria-label="Question navigation"><button type="button" class="secondary question-nav-btn" data-action="prev-q" aria-label="Previous question"${qIndex===0?' disabled':''}>&lt;</button><span class="question-counter" aria-live="polite">${qIndex+1} / ${s.questions.length}</span><button type="button" class="secondary question-nav-btn" data-action="next-q" aria-label="Next question"${qIndex===s.questions.length-1?' disabled':''}>&gt;</button></nav>`:'';
  const answered=q&&answers[q.id]!==undefined;
  const learn=s.teaching;
- const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2><p>${referenceText(learn.explanation)}</p><p class="application">${esc(learn.application)}</p>${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}</section>`;
+ const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2>${learn.explanation.split('\n\n').map(p=>`<p>${referenceText(p)}</p>`).join('')}<p class="application">${esc(learn.application)}</p>${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}</section>`;
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
- const visual=m.id==='ethics'&&[0,3,5,6].includes(sceneIndex)?evidence(m,s,sceneIndex,q):'';
+ const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)?evidence(m,s,sceneIndex,q):'';
  const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:fullScene(q?q.before:s.reading);
- return `${count?`<p class="eyebrow">${count}</p>`:''}<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${m.id==='scribes'&&[0,4].includes(sceneIndex)?policy():''}${story}${visual}</section>`:''}${answered&&q.multi?`<details open><summary>Compare the draft note and encounter again</summary>${noteReview(q)}</details>`:''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}${sourceLinks(m)}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
+ return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${m.id==='scribes'&&[0,4].includes(sceneIndex)?policy():''}${story}${visual}</section>`:''}${answered&&q.multi?`<details open><summary>Compare the draft note and encounter again</summary>${noteReview(q)}</details>`:''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
 }
-function finish(m){return `<p class="eyebrow">${esc(m.label)}</p><h1>What Alex learned</h1><div class="closing">${textBlocks(m.summary)}</div><div class="actions">${button('Review this module','go',m.id)}${modules.indexOf(m)<modules.length-1?button('Next module','go',modules[modules.indexOf(m)+1].id,true):''}</div>${sourceLinks(m)}`;}
+function finish(m){return `<h1>What Alex learned</h1><div class="closing">${textBlocks(m.summary)}</div><div class="actions">${button('Review this module','go',m.id)}${modules.indexOf(m)<modules.length-1?button('Next module','go',modules[modules.indexOf(m)+1].id,true):''}</div>`;}
 function sources(m){return `<h1>Sources & about</h1><p>Made by Karanvir Gill, Arvin Zaker and Luka Vukovic.</p><p>Supervisors: Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc).</p><h2>Foundational curriculum literature</h2><section class="reference"><a href="https://doi.org/10.1038/s41746-024-01307-1" target="_blank" rel="noopener noreferrer">Singla R, Pupic N, Ghaffarizadeh SA, Kim C, Hu R, Forster BB, Hacihaliloglu I. Developing a Canadian artificial intelligence medical curriculum using a Delphi study. NPJ Digit Med. 2024;7:323.</a><p class="ref-note">Establishes 82 Delphi-endorsed competencies across ethics, clinical application, communication and quality evaluation that inform these four modules.</p></section><h2>${esc(m.label)} references</h2>${m.references.map((r,i)=>`<section class="reference"><span class="ref-num">[${i+1}]</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></section>`).join('')}${m.id==='education'?'<p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener noreferrer">Endocrine Society official guideline recommendations</a></p>':''}<div class="actions">${button('Back to module','go',m.id)}</div>`;}
 function render(focusFeedback=false){
  current=null;const [id,step,qraw='0']=location.hash.slice(1).split('/');const isIntro=!id||id==='intro';const m=modules.find(m=>m.id===id)||modules[0];activeModule=m;let html;

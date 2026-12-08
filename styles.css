@@ -283,8 +283,7 @@ th,td {
 th {
   font-weight:600}
 tbody th {
-  font-weight:400;
-  width:50%}
+  font-weight:600}
 ul {
   padding-left:22px}
 li {
@@ -767,3 +766,26 @@ main {
   font-weight: 600;
   color: var(--muted);
 }
+
+/* Readability: nothing a learner has to read is smaller than .9rem, and body text stays at 1rem. */
+details,.policy,.clinical-note p,.encounter p,.journey li,.equity-comparison p,.review-item p,.writing-comparison p,.reference p,.sources p { font-size:1rem; }
+table,.journey span,.flow-steps span,.eyebrow,.chat-label,.video-caption,.text-button,.quiet,small { font-size:.9rem; }
+.scene-narration { font-size:1rem; color:var(--text); }
+.conversation-turn .speaker { font-size:.9rem; }
+.scene-tabs .case-track .track-label { font-size:.9rem; min-height:40px; }
+.code-view { font-size:.88rem; }
+.encounter p,.encounter .scene-narration { font-size:1rem; }
+.clinical-note .clinical-note-editor p { font-size:.95rem; line-height:1.8; }
+.application { color:var(--text); font-weight:600; }
+
+/* Taller conversation window, so long replies need less scrolling inside a box. */
+.scenario .chat-history,.continuation .chat-history { max-height:max(440px,75vh); }
+
+/* Tables inside a chat reply use the full width and stop scrolling sideways on desktop. */
+.conversation-turn:has(.table-wrap) { width:100%; max-width:100%; }
+.conversation .table-wrap table { min-width:560px; }
+th,td { vertical-align:top; }
+
+.chat-list { margin:8px 0 16px; }
+.chat-list li { margin:6px 0; }
+.conversation-turn h3,.scene-narration h3,.continuation h3 { font-size:1.05rem; margin:18px 0 8px; }
