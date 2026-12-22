@@ -43,7 +43,7 @@ function referenceText(text){
  ['Use of Large Language Models (LLMs) in Clinical Documentation Guideline','Use of Large Language Models'],
  ['Expectations of Medical Students in Supervised Clinical Settings Policy','Expectations of Medical Students'],
  ['Jones et al., 2025','Jones DW'],['Endocrine Society Primary Aldosteronism Guideline, 2025','Endocrine Society:'],['Endocrine Society, 2025','Endocrine Society:'],['Carey et al., 2018','Carey et al.'],['NotebookLM','NotebookLM'],
- ['UBC Library FLEX AI Guide','UBC Library. MD Program: FLEX (MEDD'],['UBC Library FLEX Research Guide','UBC Library. MD Program: FLEX Project'],['PRISMA 2020','Page MJ'],['PRISMA-P','Shamseer L'],['Cochrane RoB 2','Sterne JAC'],['Cochrane Handbook','Higgins JPT'],['Anker et al., EMPEROR-Preserved, 2021','Anker SD'],['Solomon et al., DELIVER, 2022','Solomon SD'],['ICMJE Recommendations on AI Use in Publishing','International Committee'],['ICMJE recommendations','International Committee'],['MIT','MIT Information Systems'],['Stanford','Stanford University Office'],
+ ['UBC Library FLEX AI Guide','UBC Library. MD Program: FLEX (MEDD'],['UBC Library FLEX Research Guide','UBC Library. MD Program: FLEX Project'],['PRISMA 2020','Page MJ'],['PRISMA-P','Shamseer L'],['Cochrane RoB 2','Sterne JAC'],['Cochrane Handbook','Higgins JPT'],['Anker et al., EMPEROR-Preserved, 2021','Anker SD'],['Solomon et al., DELIVER, 2022','Solomon SD'],['ICMJE Recommendations on AI Use in Publishing','International Committee'],['ICMJE recommendations','International Committee'],['MIT Libraries','MIT Libraries'],['Stanford’s medical library','Stanford Lane'],
  ['Michael Smith Health Research BC, National Tele-ophthalmology Research Program','Michael Smith'],['Michael Smith Health Research BC','Michael Smith'],['Abràmoff et al., 2018','Abràmoff MD'],['World Health Organization, Ethics and Governance of AI for Health','World Health Organization'],['WHO','World Health Organization'],['Office of the Privacy Commissioner of Canada','Office of the Privacy'],['Health Canada, National Strategy for Eye Care','Health Canada.']
  ];
  const renderCites=str=>esc(str).replace(/\[(\d+)\]/g,(m,num)=>{
@@ -63,12 +63,37 @@ function codeHtml(text){
  const pre=`<pre class="code-view"><code>${esc(text)}</code></pre>`,n=text.split('\n').length;
  return n>5?`<details class="example-code"><summary>Show the R code (${n} lines)</summary>${pre}</details>`:pre;
 }
+const REPLY_SOURCE='Real reply from Claude Haiku 5.5, 21 December 2026, unedited.';
+function mdHtml(src){
+ const inline=t=>esc(t).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[\s(])\*([^*\s][^*]*)\*/g,'$1<em>$2</em>');
+ const cells=l=>l.trim().replace(/^\||\|$/g,'').split('|').map(c=>inline(c.trim()));
+ const lines=src.split('\n');let html='',list=null;
+ const end=()=>{if(list){html+=`</${list}>`;list=null;}};
+ for(let i=0;i<lines.length;i++){
+  const l=lines[i];let m;
+  if(/^\s*```/.test(l)){end();const code=[];while(++i<lines.length&&!/^\s*```/.test(lines[i]))code.push(lines[i]);html+=`<pre class="code-view"><code>${esc(code.join('\n'))}</code></pre>`;continue;}
+  if(/^\s*\|/.test(l)&&/^\s*\|[\s:|-]+$/.test(lines[i+1]||'')){end();const head=cells(l),rows=[];for(i+=2;i<lines.length&&/^\s*\|/.test(lines[i]);i++)rows.push(cells(lines[i]));i--;html+=`<div class="table-wrap" tabindex="0" role="region" aria-label="Table in the AI reply"><table><thead><tr>${head.map(v=>`<th scope="col">${v}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;continue;}
+  if(m=l.match(/^(#{1,6})\s+(.*)/)){end();html+=`<h4>${inline(m[2])}</h4>`;continue;}
+  if(/^\s*---+\s*$/.test(l)){end();html+='<hr>';continue;}
+  if(m=l.match(/^(\s*)([-*]|\d+\.)\s+(.*)/)){const kind=/\d/.test(m[2])?'ol':'ul';if(!m[1]&&list!==kind){end();list=kind;html+=`<${kind}${kind==='ol'?` start="${parseInt(m[2],10)}"`:''}>`;}else if(!list){list=kind;html+=`<${kind}>`;}html+=`<li${m[1]?' class="md-sub"':''}>${inline(m[3])}</li>`;continue;}
+  if(!l.trim())continue;
+  end();html+=`<p>${inline(l)}</p>`;
+ }
+ end();return html;
+}
+function replyHtml(text,note){return `<div class="md">${mdHtml(text)}</div><p class="model-note">${REPLY_SOURCE}</p>${note?`<p class="reply-check">${esc(note).replace(/https:\/\/[^\s)]+[^\s).]/g,u=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${u}</a>`)}</p>`:''}`;}
+function choiceReply(q,i){
+ const r=q.choices[i]&&q.choices[i].reply;
+ if(!r||(i===q.correct&&q.after.some(b=>b.type==='md')))return '';
+ return `<details class="prompt-reply"><summary>See what this prompt returned</summary><p class="sent"><b>Prompt sent</b><br>${esc(r.prompt)}</p>${replyHtml(r.text)}</details>`;
+}
 function textBlocks(blocks){
  let code=false,codeLines=[],html='',list=null,items=[],listClass='';
  const endList=()=>{if(list){html+=`<${list} class="${listClass}">${items.join('')}</${list}>`;list=null;items=[];}};
  const flush=()=>{if(codeLines.length){html+=codeHtml(codeLines.join('\n'));codeLines=[];}code=false;};
  for(const b of blocks){
   if(b.type==='table'){endList();flush();const [head,...rows]=b.rows;html+=`<div class="table-wrap" tabindex="0" role="region" aria-label="Study reference table"><table><thead><tr>${head.map(v=>`<th scope="col">${esc(v)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map((v,i)=>i?`<td>${esc(v)}</td>`:`<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;continue;}
+  if(b.type==='md'){endList();flush();html+=replyHtml(b.text,b.note);continue;}
   const t=b.text;
   const kind=b.ol?'ol':b.li?'ul':null;
   if(kind!==list)endList();
@@ -239,7 +264,7 @@ function questionView(q){
  return `<section class="decision" tabindex="-1"><p class="eyebrow">Your turn · Choose one response</p><h2>${esc(q.question)}</h2><div class="choices">${q.choices.map((c,i)=>button(c.text,'choose',i,true)).join('')}</div></section>`;}
  const correct=q.multi?q.correct.length===answer.length&&q.correct.every(i=>answer.includes(i)):answer===q.correct;
  const extraCount=q.multi?answer.filter(i=>i>=100).length:0;
- const why=q.multi?q.choices.map((c,i)=>{const matched=answer.includes(i)===q.correct.includes(i);const isError=q.correct.includes(i);const title=isError?(matched?'You caught this error':'You missed this error'):(matched?'Accurate, and you left it':'Accurate, but you highlighted it');return `<div class="review-item ${matched?'matched':'missed'}"><h3>${title}</h3><p>${esc(c.feedback)}</p></div>`;}).join('')+(extraCount?`<div class="review-item missed"><h3>Other accurate text you highlighted</h3><p>You also highlighted ${extraCount} accurate ${extraCount===1?'sentence':'sentences'} from the draft note that matched the encounter.</p></div>`:''):`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>`;
+ const why=q.multi?q.choices.map((c,i)=>{const matched=answer.includes(i)===q.correct.includes(i);const isError=q.correct.includes(i);const title=isError?(matched?'You caught this error':'You missed this error'):(matched?'Accurate, and you left it':'Accurate, but you highlighted it');return `<div class="review-item ${matched?'matched':'missed'}"><h3>${title}</h3><p>${esc(c.feedback)}</p></div>`;}).join('')+(extraCount?`<div class="review-item missed"><h3>Other accurate text you highlighted</h3><p>You also highlighted ${extraCount} accurate ${extraCount===1?'sentence':'sentences'} from the draft note that matched the encounter.</p></div>`:''):`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>${choiceReply(q,answer)}`;
  return `<p class="asked">${esc(q.question)}</p><section class="result ${correct?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${correct?'Correct':'Incorrect'}</h2>${why}${!correct&&!q.multi?`<p><b>Best approach</b><br>${esc(q.choices[q.correct].text)}</p>`:''}</section>${continuation(q)}<div class="actions">${button('Continue','next')}${button('Try again','retry','',true)}</div>`;
 }
 const SPEAKER_SIDES={

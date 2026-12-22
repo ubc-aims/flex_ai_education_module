@@ -32,15 +32,27 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Explain each cause in turn, with its mechanism, key clues and initial tests. Start with the most common causes.",
-                  "feedback": "Useful facts, but another sequential explanation leaves Alex to assemble the cross-cause comparison that is currently missing."
+                  "feedback": "Useful facts, but another sequential explanation leaves Alex to assemble the cross-cause comparison that is currently missing.",
+                  "reply": {
+                    "prompt": "Explain each cause in turn, with its mechanism, key clues and initial tests. Start with the most common causes.",
+                    "text": "# Causes of Secondary Hypertension, Most Common First\n\nApproximate frequencies are among secondary causes unless noted. Prevalence estimates vary by population and referral setting.\n\n## 1. Chronic Kidney Disease (Renal Parenchymal Disease)\n\nThe most common secondary cause. It includes diabetic and hypertensive nephropathy, glomerulonephritis, and polycystic kidney disease.\n\n**Mechanism:** Loss of functioning nephrons reduces the kidney's ability to excrete sodium and water. Volume expansion raises BP. Ischemic kidney tissue also releases renin, which activates the renin-angiotensin-aldosterone system (RAAS). Sympathetic overactivity adds to the effect.\n\n**Key clues:**\n- Reduced eGFR, elevated creatinine\n- Proteinuria, hematuria, or red-cell casts (suggesting glomerulonephritis)\n- Edema, anemia, or hyperkalemia\n- Enlarged kidneys with flank masses or family history of polycystic kidney disease\n- Diabetes or long-standing hypertension\n\n**Initial tests:**\n- Serum creatinine with eGFR, electrolytes\n- Urinalysis with microscopy\n- Urine albumin-to-creatinine ratio (UACR)\n- Renal ultrasound\n- If glomerulonephritis is suspected: complement levels, ANA, ANCA, anti-GBM antibodies, hepatitis B/C, HIV, and nephrology referral\n\n## 2. Obstructive Sleep Apnea (OSA)\n\nVery common and often underrecognized. It is among the most frequent contributors to resistant hypertension.\n\n**Mechanism:** Repeated airway collapse causes intermittent hypoxia and hypercapnia, which activate the sympathetic nervous system. Large negative intrathoracic pressure swings during apneas increase cardiac afterload. Repeated arousals, endothelial dysfunction, oxidative stress, and RAAS activation also contribute.\n\n**Key clues:**\n- Loud snoring, witnessed apneas, gasping at night\n- Daytime sleepiness, morning headaches, nocturia\n- Obesity, large neck circumference, or crowded airway\n- Resistant hypertension, nocturnal non-dipping BP pattern\n- Atrial fibrillation\n\n**Initial tests:**\n- STOP-BANG and Epworth Sleepiness Scale questionnaires\n- Home sleep apnea test (or in-lab polysomnography if complex or the home test is non-diagnostic)\n\n## 3. Primary Aldosteronism\n\nThe most common endocrine cause. It is frequently missed. Up to about 20% of patients with resistant hypertension may have it, and it is often more common than appreciated in all hypertensive patients.\n\n**Mechanism:** Autonomous aldosterone production, usually from an adrenal adenoma (aldosterone-producing adenoma) or bilateral adrenal hyperplasia, causes sodium and water retention and potassium loss. Volume expansion raises BP, and negative feedback suppresses renin.\n\n**Key clues:**\n- Resistant hypertension or hypertension requiring multiple drugs\n- Spontaneous or diuretic-induced hypokalemia (hypokalemia is absent in many patients)\n- Hypertension onset under 40, or a family history of early stroke\n- Incidentally discovered adrenal nodule (adrenal incidentaloma)\n- Muscle weakness, cramps, or polyuria from hypokalemia\n\n**Initial tests:**\n- Screening: morning plasma aldosterone-to-renin ratio (ARR), ideally with potassium corrected to normal. Ideally, interfering drugs (spironolactone, eplerenone, ACE inhibitors, ARBs, diuretics, some beta-blockers) should be adjusted under specialist guidance before testing. Do not stop medications on your own.\n- Confirmation: saline infusion test, oral sodium loading, or captopril challenge, depending on local practice\n- Subtyping: adrenal CT, then adrenal vein sampling if surgery is being considered\n\n## 4. Renovascular Disease (Renal Artery Stenosis)\n\n**Mechanism:** Stenosis of a renal artery lowers perfusion pressure at the juxtaglomerular apparatus. This triggers renin release and angiotensin II production, which raises BP. Atherosclerosis is the most common cause in older adults. Fibromuscular dysplasia (FMD) is the most common cause in younger women.\n\n**Key clues:**\n- Atherosclerosis: older age, smoking, diffuse vascular disease, flash pulmonary edema, or an abdominal bruit\n- FMD: young to middle-aged women with a classic \"string of beads\" appearance on imaging\n- A significant rise in creatinine (often more than 30%) after starting an ACE inhibitor or ARB, which suggests bilateral or single functioning-kidney stenosis\n- Kidney size asymmetry (over about 1.5 cm)\n\n**Initial tests:**\n- Renal artery duplex ultrasound (usually the first test)\n- CT or MR angiography for confirmation and anatomic detail\n- Catheter angiography is the reference standard and can also treat FMD with angioplasty.\n\n## 5. Medications and Substances\n\nThis is a common and reversible cause.\n\n**Mechanisms by agent:**\n- **NSAIDs:** Inhibit prostaglandins, causing sodium retention and reduced renal perfusion.\n- **Combined oral contraceptives:** Estrogen increases hepatic angiotensinogen production. Some progestins also contribute.\n- **Decongestants (pseudoephedrine, phenylephrine):** Alpha-adrenergic vasoconstriction.\n- **Corticosteroids:** Glucocorticoid effects plus mineralocorticoid effects that retain sodium.\n- **Licorice:** Glycyrrhizin inhibits 11β-HSD2, mimicking mineralocorticoid excess.\n- **Stimulants (cocaine, amphetamines, methylphenidate):** Sympathetic activation.\n- **Calcineurin inhibitors (ciclosporin, tacrolimus):** Renal vasoconstriction and sodium retention.\n- **Erythropoietin:** Increases blood viscosity and vascular tone.\n- **Others:** Alcohol (dose-dependent), MAOIs with tyramine-rich foods, SNRIs, ephedra and other herbal stimulants.\n\n**Key clues:**\n- BP rise that begins after starting a drug or supplement\n- Frequent OTC use, especially cold remedies or painkillers\n- Recreational stimulant or heavy alcohol use\n\n**Initial tests:**\n- Detailed medication, OTC, supplement, and substance history\n- Stop or reduce the suspected agent when safe to do so, and recheck BP\n- Urine drug screen if stimulant use is suspected\n\n## 6. Thyroid Dysfunction\n\n**Mechanism:**\n- **Hyperthyroidism:** Increases heart rate, contractility, and stroke volume. This often causes systolic hypertension with a widened pulse pressure.\n- **Hypothyroidism:** Increases peripheral vascular resistance and arterial stiffness, usually producing diastolic hypertension.\n\n**Key clues:**\n- Hyperthyroidism: weight loss, heat intolerance, tremor, palpitations, anxiety, goiter, atrial fibrillation\n- Hypothyroidism: fatigue, cold intolerance, constipation, weight gain, dry skin, bradycardia\n\n**Initial tests:**\n- TSH, free T4 (add free T3 if hyperthyroidism is suspected)\n- Hyperthyroidism: suppressed TSH with elevated free T4 or T3\n- Hypothyroidism: elevated TSH with low free T4\n\n## 7. Cushing Syndrome\n\n**Mechanism:** Excess cortisol binds mineralocorticoid receptors because it exceeds the capacity of the 11β-HSD2 enzyme that normally inactivates it in the kidney. This causes sodium retention and potassium loss. Cortisol also increases vascular sensitivity to catecholamines and angiotensin II.\n\n**Key clues:**\n- Central obesity with thin limbs, moon facies, dorsocervical fat pad (\"buffalo hump\")\n- Purple abdominal striae, easy bruising, thin skin, poor wound healing\n- Proximal muscle weakness, osteoporosis, hyperglycemia, hypokalemia\n- Mood changes, sleep disturbance, menstrual irregularity\n\n**Initial tests:**\n- Screening (choose one or more): 1 mg overnight dexamethasone suppression test (abnormal if morning cortisol is above about 1.8 µg/dL), late-night salivary cortisol, or 24-hour urinary free cortisol (repeated)\n- If positive: plasma ACTH to separate ACTH-dependent from ACTH-independent causes\n- Localization: pituitary MRI, adrenal CT, and further testing (e.g., high-dose dexamethasone suppression, inferior petrosal sinus sampling) under specialist guidance\n\n## 8. Pheochromocytoma and Paraganglioma\n\nRare, but important because it is curable and can cause life-threatening crises.\n\n**Mechanism:** Tumors of chromaffin cells secrete catecholamines (epinephrine, norepinephrine). Alpha-receptor stimulation causes vasoconstriction, and beta-receptor stimulation increases heart rate and contractility. Episodes can be intermittent and triggered by stress, exertion, pressure on the tumor, or certain drugs.\n\n**Key clues:**\n- Classic triad: episodic headache, sweating, and palpitations, often with pallor\n- Resistant or labile hypertension, orthostatic hypotension\n- Hyperglycemia, weight loss, anxiety\n- Crisis after beta-blockers alone (unopposed alpha stimulation), during anesthesia or surgery, or with tricyclics, metoclopramide, or steroids\n- Family history of MEN2, von Hippel-Lindau, neurofibromatosis, or SDH mutations, or onset under age 40\n\n**Initial tests:**\n- Plasma free metanephrines (highest sensitivity for screening) or 24-hour urinary fractionated metanephrines\n- Interfering drugs can produce false positives (tricyclics, levodopa, sympathomimetics, some phenothiazines). Review medications first.\n- After biochemical confirmation: CT or MRI for localization, and functional imaging (MIBG or somatostatin receptor imaging) as needed\n- Genetic testing if the patient is young or there is a family history\n- Alpha-blockade must be established before any procedure, including biopsy.\n\n## 9. Coarctation of the Aorta\n\n**Mechanism:** Narrowing of the aorta, usually just distal to the left subclavian artery. Blood pressure rises proximal to the narrowing, and reduced perfusion distal to it activates the RAAS. Collateral circulation develops, which can make the coarctation hard to detect.\n\n**Key clues:**\n- Arm-leg BP gradient (leg pressure lower than arm pressure, often more than 20 mmHg)\n- Radial-femoral pulse delay, weak or absent femoral pulses\n- Systolic murmur heard over the back (interscapular region)\n- Hypertension in a young patient, or hypertension with cool lower limbs\n- Rib notching on chest X-ray (more often in older patients)\n\n**Initial tests:**\n- Four-limb BP measurement\n- Echocardiography\n- CT or MR angiography for detailed anatomy\n- Cardiac MRI is the reference standard for assessing severity.\n\n## 10. Hyperparathyroidism\n\n**Mechanism:** Excess PTH increases renal tubular calcium reabsorption and intracellular calcium in vascular smooth muscle, which increases vascular tone. Hypercalcemia and vitamin D effects may also contribute.\n\n**Key clues:**\n- Hypercalcemia symptoms: \"stones, bones, groans, and psychiatric overtones\" (kidney stones, bone pain, abdominal symptoms, mood changes), plus fatigue and polyuria\n- Often discovered during workup for kidney stones or osteoporosis\n\n**Initial tests:**\n- Serum calcium (ionized calcium if albumin is abnormal), phosphate\n- Intact PTH (elevated PTH with high calcium confirms primary hyperparathyroidism)\n- 25-hydroxyvitamin D\n- 24-hour urine calcium\n- Sestamibi scan or neck ultrasound if surgery is considered\n\n## 11. Acromegaly\n\n**Mechanism:** Excess growth hormone (GH) and IGF-1 cause sodium and volume retention, insulin resistance, cardiac hypertrophy, and vascular changes. These contribute to hypertension.\n\n**Key clues:**\n- Enlarged hands and feet (ring or shoe size increase), coarse facial features, prognathism, widened teeth spacing\n- Excess sweating, headache, joint pain, carpal tunnel syndrome\n- Visual field defects (from a pituitary tumor), sleep apnea\n\n**Initial tests:**\n- Serum IGF-1 (interpret against age-matched reference ranges)\n- 75 g oral glucose tolerance test with GH measurement. In normal people, GH suppresses below about 1 ng/mL.\n- Pituitary MRI\n\n## 12. Pregnancy-Related Hypertension\n\nRelevant mainly in women of reproductive age. Preeclampsia, especially with features such as proteinuria, thrombocytopenia, liver involvement, or visual symptoms, is a serious and time-sensitive condition. Evaluation depends on gestational age and should be managed by obstetric specialists.\n\n---\n\n**Practical summary:** Start with a careful history, medication review, and basic labs (creatinine, electrolytes, urinalysis, UACR, TSH). Then target specialized tests to the clues. Primary aldosteronism, OSA, and renovascular disease are the most frequently missed, while pheochromocytoma and Cushing syndrome are less common but have the most specific tests."
+                  }
                 },
                 {
                   "text": "Compare causes in a table: mechanism, key clues and initial tests. Separate common causes from uncommon ones.",
-                  "feedback": "This directly addresses Alex’s difficulty organizing relationships and prioritizing causes, rather than adding another narrative explanation."
+                  "feedback": "This directly addresses Alex’s difficulty organizing relationships and prioritizing causes.",
+                  "reply": {
+                    "prompt": "Compare causes in a table: mechanism, key clues and initial tests. Separate common causes from uncommon ones.",
+                    "text": "Here are the causes grouped by how common they are. Some rows cover a category rather than a single disease, because the workup for each is similar.\n\n## Common causes\n\n| Cause | Mechanism | Key clues | Initial tests |\n|---|---|---|---|\n| **Chronic kidney disease / parenchymal disease** | Reduced sodium excretion and volume expansion; activation of the renin-angiotensin system | Elevated creatinine, reduced eGFR, proteinuria or hematuria, edema, anemia | Creatinine/eGFR, urinalysis, urine albumin-to-creatinine ratio, renal ultrasound |\n| **Obstructive sleep apnea** | Repeated hypoxia and arousals cause sympathetic activation; intrathoracic pressure swings | Loud snoring, witnessed apneas, daytime sleepiness, obesity, morning headaches, nocturia | STOP-BANG questionnaire, then polysomnography or home sleep apnea test |\n| **Medications and substances** | Sodium retention (NSAIDs, estrogen), vasoconstriction (decongestants), sympathomimetic effects (stimulants, cocaine), direct vascular effects | Recent drug start, dose change, or use history; BP rise temporally linked to exposure | Detailed medication and substance history; urine drug screen if indicated |\n| **Primary aldosteronism** | Autonomous aldosterone excess causes sodium retention, potassium loss, and volume expansion | Resistant hypertension, hypokalemia (especially without diuretics), adrenal incidentaloma, early-onset HTN | Serum potassium; aldosterone-to-renin ratio (ARR), ideally after correcting hypokalemia and with interfering drugs reviewed; confirmatory testing if positive |\n\n## Uncommon causes\n\n| Cause | Mechanism | Key clues | Initial tests |\n|---|---|---|---|\n| **Renovascular disease (renal artery stenosis)** | Reduced renal perfusion activates renin, raising angiotensin II and aldosterone | Abdominal bruit, flash pulmonary edema, sudden worsening of kidney function after starting an ACE inhibitor or ARB, atherosclerosis elsewhere, young woman with fibromuscular dysplasia | Renal function before and after ACE inhibitor; renal artery duplex ultrasound; CT or MR angiography if needed |\n| **Pheochromocytoma / paraganglioma** | Catecholamine excess from adrenal or extra-adrenal chromaffin tumor | Episodic headache, sweating, palpitations (the classic triad), pallor, hypertensive crises, family history, genetic syndromes (MEN2, VHL, NF1) | Plasma free or urinary fractionated metanephrines; CT or MRI of adrenals/abdomen once biochemistry is positive |\n| **Cushing syndrome** | Excess cortisol binds mineralocorticoid receptors and promotes sodium retention | Central obesity, moon facies, striae, buffalo hump, proximal weakness, easy bruising, diabetes | 1 mg overnight dexamethasone suppression test, late-night salivary cortisol, or 24-hour urinary free cortisol |\n| **Thyroid disease** | Hyperthyroidism raises cardiac output and sympathetic tone; hypothyroidism raises peripheral resistance | Weight change, heat or cold intolerance, tremor, tachycardia or bradycardia, altered bowel habits | TSH, free T4 |\n| **Coarctation of the aorta** | Narrowing of the aorta raises upstream pressure and lowers downstream flow | BP higher in arms than legs, weak or delayed femoral pulses, murmur over the back, often presents in youth | Compare arm and leg BP; echocardiography; CT or MR angiography |\n| **Hyperparathyroidism** | Hypercalcemia may cause vascular effects and renal damage | Kidney stones, bone pain, fatigue, hypercalcemia | Serum calcium, PTH, phosphate |\n| **Acromegaly** | Growth hormone and IGF-1 excess cause volume expansion and cardiac changes | Enlarged hands and feet, coarse facial features, jaw growth, sleep apnea, joint pain | IGF-1, oral glucose tolerance test with GH measurement |\n| **Preeclampsia / pregnancy-related HTN** | Placental dysfunction and endothelial injury | New HTN after 20 weeks gestation, proteinuria, headache, visual changes, thrombocytopenia | Urine protein, platelet count, liver enzymes, creatinine; obstetric evaluation |\n\n## Notes\n\n- Test order depends on clinical suspicion, not on a fixed sequence. Screening for primary aldosteronism and pheochromocytoma is common in resistant or unusual presentations.\n- Some tests are affected by medications, so confirm what the patient is taking before interpreting results.\n- Anyone with a suspected secondary cause should be evaluated by a clinician who can interpret results in context and plan treatment."
+                  }
                 },
                 {
                   "text": "Organize causes by organ system, then give a short mnemonic and one typical presentation for each group.",
-                  "feedback": "This helps classification and recall, but does less to connect each cause with its mechanism and initial evaluation."
+                  "feedback": "This helps classification and recall, but does less to connect each cause with its mechanism and initial evaluation.",
+                  "reply": {
+                    "prompt": "Organize causes by organ system, then give a short mnemonic and one typical presentation for each group.",
+                    "text": "# Secondary Hypertension by Organ System\n\n## 1. Renal\n**Causes:** Chronic kidney disease, glomerulonephritis, polycystic kidney disease (parenchymal); renal artery stenosis (renovascular)\n**Mnemonic:** **\"Filter or Pipe\"** (filter = parenchyma, pipe = renal artery)\n**Typical presentation:** A 55-year-old with diabetes and a rising creatinine, or an older smoker with flank bruit, abdominal bruit, and flash pulmonary edema from renal artery stenosis.\n\n## 2. Endocrine\n**Causes:** Primary aldosteronism, Cushing syndrome, pheochromocytoma, thyroid disease, hyperparathyroidism, acromegaly\n**Mnemonic:** **\"CAPT\"**: **C**ortisol, **A**ldosterone, **P**heochromocytoma (catecholamines), **T**hyroid\n**Typical presentation:** Pheochromocytoma causes episodic headache, sweating, and palpitations (the classic triad), often with paroxysms of very high BP.\n\n## 3. Vascular\n**Causes:** Coarctation of the aorta (also renal artery stenosis, listed above)\n**Mnemonic:** **\"Arms High, Legs Low\"** (BP is higher in the arms than the legs)\n**Typical presentation:** A young adult with hypertension, weak or delayed femoral pulses, a systolic murmur over the back, and a markedly lower BP in the legs.\n\n## 4. Sleep and Respiratory\n**Causes:** Obstructive sleep apnea\n**Mnemonic:** **\"Snore, Stop, Surge\"** (snoring, breathing stops, BP surges overnight)\n**Typical presentation:** A middle-aged man with resistant hypertension, loud snoring, witnessed pauses in breathing, daytime sleepiness, and morning headaches.\n\n## 5. Medications and Substances\n**Causes:** NSAIDs, oral contraceptives, cocaine/amphetamines, corticosteroids, licorice, alcohol, erythropoietin, calcineurin inhibitors, pseudoephedrine\n**Mnemonic:** **\"NO CLAMS\"**: **N**SAIDs, **O**ral contraceptives, **C**ocaine/amphetamines/corticosteroids, **L**icorice, **A**lcohol, **M**eds (EPO, cyclosporine, tacrolimus), **S**ympathomimetics (pseudoephedrine)\n**Typical presentation:** A 32-year-old woman on combined oral contraceptives for several years with new hypertension and an otherwise normal exam.\n\n## 6. Pregnancy-Related\n**Causes:** Preeclampsia, gestational hypertension\n**Mnemonic:** **\"Baby Brings Pressure\"** (pregnancy triggers BP rise, typically after 20 weeks)\n**Typical presentation:** A woman at 34 weeks' gestation with new BP ≥140/90, headache, visual changes, and proteinuria.\n\n*Mnemonics are study aids, not complete lists. For real cases, the workup should be guided by a clinician.*"
+                  }
                 }
               ],
               "correct": 1,
@@ -57,61 +69,8 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "Here is a structured comparison separating more common causes of secondary hypertension from less common ones, linking pathophysiology to clinical clues and initial screening tests [1]:",
-                  "heading": false
-                },
-                {
-                  "type": "table",
-                  "rows": [
-                    [
-                      "Cause",
-                      "Mechanism",
-                      "Clinical clues",
-                      "Initial evaluation"
-                    ],
-                    [
-                      "Renal parenchymal disease",
-                      "Impaired sodium excretion and altered volume/RAAS regulation",
-                      "Abnormal creatinine, proteinuria, hematuria",
-                      "Creatinine/eGFR, electrolytes, urinalysis, urine albumin assessment"
-                    ],
-                    [
-                      "Primary aldosteronism",
-                      "Autonomous aldosterone secretion causes sodium retention and potassium wasting",
-                      "Hypertension, sometimes hypokalemia",
-                      "Aldosterone, renin, aldosterone-to-renin ratio"
-                    ],
-                    [
-                      "Obstructive sleep apnea",
-                      "Intermittent hypoxia and sympathetic activation",
-                      "Snoring, witnessed apneas, daytime sleepiness",
-                      "Sleep history, screening tools, sleep testing when indicated"
-                    ],
-                    [
-                      "Renovascular hypertension",
-                      "Reduced renal perfusion activates RAAS",
-                      "Abrupt/worsening hypertension, renal dysfunction, vascular disease",
-                      "Clinical assessment and selected renal artery imaging"
-                    ],
-                    [
-                      "Pheochromocytoma/paraganglioma",
-                      "Excess catecholamine secretion",
-                      "Episodic headache, palpitations, sweating",
-                      "Plasma free or urinary fractionated metanephrines"
-                    ],
-                    [
-                      "Medication-related",
-                      "Sodium retention, sympathetic stimulation, or other mechanisms",
-                      "NSAIDs, stimulants, corticosteroids, certain contraceptives",
-                      "Medication and substance history"
-                    ]
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "The table is an educational overview, not a universal testing algorithm. Investigations should be selected based on clinical context.",
-                  "heading": false
+                  "type": "md",
+                  "text": "Here are the causes grouped by how common they are. Some rows cover a category rather than a single disease, because the workup for each is similar.\n\n## Common causes\n\n| Cause | Mechanism | Key clues | Initial tests |\n|---|---|---|---|\n| **Chronic kidney disease / parenchymal disease** | Reduced sodium excretion and volume expansion; activation of the renin-angiotensin system | Elevated creatinine, reduced eGFR, proteinuria or hematuria, edema, anemia | Creatinine/eGFR, urinalysis, urine albumin-to-creatinine ratio, renal ultrasound |\n| **Obstructive sleep apnea** | Repeated hypoxia and arousals cause sympathetic activation; intrathoracic pressure swings | Loud snoring, witnessed apneas, daytime sleepiness, obesity, morning headaches, nocturia | STOP-BANG questionnaire, then polysomnography or home sleep apnea test |\n| **Medications and substances** | Sodium retention (NSAIDs, estrogen), vasoconstriction (decongestants), sympathomimetic effects (stimulants, cocaine), direct vascular effects | Recent drug start, dose change, or use history; BP rise temporally linked to exposure | Detailed medication and substance history; urine drug screen if indicated |\n| **Primary aldosteronism** | Autonomous aldosterone excess causes sodium retention, potassium loss, and volume expansion | Resistant hypertension, hypokalemia (especially without diuretics), adrenal incidentaloma, early-onset HTN | Serum potassium; aldosterone-to-renin ratio (ARR), ideally after correcting hypokalemia and with interfering drugs reviewed; confirmatory testing if positive |\n\n## Uncommon causes\n\n| Cause | Mechanism | Key clues | Initial tests |\n|---|---|---|---|\n| **Renovascular disease (renal artery stenosis)** | Reduced renal perfusion activates renin, raising angiotensin II and aldosterone | Abdominal bruit, flash pulmonary edema, sudden worsening of kidney function after starting an ACE inhibitor or ARB, atherosclerosis elsewhere, young woman with fibromuscular dysplasia | Renal function before and after ACE inhibitor; renal artery duplex ultrasound; CT or MR angiography if needed |\n| **Pheochromocytoma / paraganglioma** | Catecholamine excess from adrenal or extra-adrenal chromaffin tumor | Episodic headache, sweating, palpitations (the classic triad), pallor, hypertensive crises, family history, genetic syndromes (MEN2, VHL, NF1) | Plasma free or urinary fractionated metanephrines; CT or MRI of adrenals/abdomen once biochemistry is positive |\n| **Cushing syndrome** | Excess cortisol binds mineralocorticoid receptors and promotes sodium retention | Central obesity, moon facies, striae, buffalo hump, proximal weakness, easy bruising, diabetes | 1 mg overnight dexamethasone suppression test, late-night salivary cortisol, or 24-hour urinary free cortisol |\n| **Thyroid disease** | Hyperthyroidism raises cardiac output and sympathetic tone; hypothyroidism raises peripheral resistance | Weight change, heat or cold intolerance, tremor, tachycardia or bradycardia, altered bowel habits | TSH, free T4 |\n| **Coarctation of the aorta** | Narrowing of the aorta raises upstream pressure and lowers downstream flow | BP higher in arms than legs, weak or delayed femoral pulses, murmur over the back, often presents in youth | Compare arm and leg BP; echocardiography; CT or MR angiography |\n| **Hyperparathyroidism** | Hypercalcemia may cause vascular effects and renal damage | Kidney stones, bone pain, fatigue, hypercalcemia | Serum calcium, PTH, phosphate |\n| **Acromegaly** | Growth hormone and IGF-1 excess cause volume expansion and cardiac changes | Enlarged hands and feet, coarse facial features, jaw growth, sleep apnea, joint pain | IGF-1, oral glucose tolerance test with GH measurement |\n| **Preeclampsia / pregnancy-related HTN** | Placental dysfunction and endothelial injury | New HTN after 20 weeks gestation, proteinuria, headache, visual changes, thrombocytopenia | Urine protein, platelet count, liver enzymes, creatinine; obstetric evaluation |\n\n## Notes\n\n- Test order depends on clinical suspicion, not on a fixed sequence. Screening for primary aldosteronism and pheochromocytoma is common in resistant or unusual presentations.\n- Some tests are affected by medications, so confirm what the patient is taking before interpreting results.\n- Anyone with a suspected secondary cause should be evaluated by a clinician who can interpret results in context and plan treatment."
                 },
                 {
                   "type": "text",
@@ -171,73 +130,8 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "Secondary hypertension is elevated blood pressure caused by an identifiable, potentially treatable underlying condition, accounting for roughly 5–10% of hypertension cases overall. Unlike primary (essential) hypertension, which develops gradually from multifactorial genetic and environmental factors, secondary hypertension often presents with specific clinical clues such as severe or resistant hypertension, abrupt onset, onset at a young age, or suggestive laboratory abnormalities.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Common and important causes span several organ systems:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Renal parenchymal disease",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Renovascular hypertension",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Primary aldosteronism",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Obstructive sleep apnea",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Pheochromocytoma/paraganglioma",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Cushing syndrome",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Thyroid disorders",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Coarctation of the aorta",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Medication- and substance-induced hypertension",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Initial evaluation typically begins with a focused history, physical examination, medication review, and basic laboratory tests (electrolytes, creatinine/eGFR, and urinalysis), followed by targeted screening tests when clinical suspicion is raised.",
-                  "heading": false
+                  "type": "md",
+                  "text": "**Secondary hypertension** is high blood pressure with an identifiable underlying cause. In contrast, **primary (essential) hypertension** has no single identifiable cause and accounts for roughly 90–95% of cases. Secondary causes make up about 5–10%, but they matter because many are curable or treatable once found.\n\n## Common causes\n\n- **Renal parenchymal disease:** chronic kidney disease, glomerulonephritis, polycystic kidney disease. This is the most common secondary cause overall.\n- **Renovascular disease:** renal artery stenosis, usually from atherosclerosis or fibromuscular dysplasia.\n- **Primary aldosteronism:** excess aldosterone from an adrenal adenoma or bilateral hyperplasia. It is often underdiagnosed and is the most common *endocrine* cause.\n- **Obstructive sleep apnea:** a frequent, underrecognized contributor.\n- **Medications and substances:** NSAIDs, oral contraceptives, decongestants (pseudoephedrine), corticosteroids, stimulants, alcohol, cocaine, amphetamines, licorice, erythropoietin, calcineurin inhibitors.\n- **Pheochromocytoma/paraganglioma:** catecholamine-secreting tumors, classically with episodic headache, sweating, and palpitations.\n- **Cushing syndrome:** excess cortisol, with central obesity, striae, and moon facies.\n- **Thyroid disease:** hyperthyroidism or hypothyroidism.\n- **Coarctation of the aorta:** typically shows higher BP in the arms than the legs, with weak femoral pulses.\n- **Other:** hyperparathyroidism, acromegaly, pregnancy-related conditions (e.g., preeclampsia).\n\n## Clues suggesting secondary hypertension\n\n- Onset before age 30 or after age 55–60\n- Resistant hypertension (uncontrolled on three or more drugs, including a diuretic)\n- Sudden worsening of previously controlled BP\n- Hypokalemia, especially without diuretic use\n- Abdominal bruit or unexplained kidney asymmetry\n- Target-organ damage out of proportion to the BP level\n- Signs of an endocrine syndrome\n- Sleep apnea symptoms (snoring, witnessed apneas, daytime sleepiness)\n\n## Evaluation (typical approach)\n\n- Basic labs: electrolytes (potassium, sodium), creatinine/eGFR, urinalysis, urine albumin-to-creatinine ratio\n- Screening tests guided by clinical suspicion:\n  - Aldosterone-to-renin ratio for primary aldosteronism\n  - Plasma or urine metanephrines for pheochromocytoma\n  - Cortisol testing (e.g., dexamethasone suppression) for Cushing syndrome\n  - TSH for thyroid dysfunction\n  - Sleep study for sleep apnea\n- Imaging when indicated: renal ultrasound, CT or MRI of adrenals, renal artery imaging if renovascular disease is suspected\n\n## Management\n\n- **Treat the underlying cause** when possible. Examples include removing an adrenal adenoma, stopping an offending drug, or treating sleep apnea. Some causes can lead to full or partial resolution of hypertension.\n- **Control BP** with medications suited to the cause. Mineralocorticoid receptor antagonists (e.g., spironolactone) are often first-line for primary aldosteronism. Alpha-blockade is used before surgery for pheochromocytoma.\n- **Manage cardiovascular risk** with lifestyle changes and standard antihypertensive therapy as needed.\n\nIf you're asking because of a specific situation, such as a diagnosis, a test result, or a case you're studying, tell me more and I can go into more detail. For personal medical decisions, a clinician should guide the workup and treatment."
                 },
                 {
                   "type": "text",
@@ -280,15 +174,27 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Trace aldosterone’s effects through principal-cell sodium transport and potassium secretion, then connect them to blood pressure and potassium.",
-                  "feedback": "This asks for the missing causal links: ENaC and Na⁺/K⁺-ATPase support sodium handling, while potassium secretion explains the possible potassium loss."
+                  "feedback": "This asks for the missing causal links: ENaC and Na⁺/K⁺-ATPase support sodium handling, while potassium secretion explains the possible potassium loss.",
+                  "reply": {
+                    "prompt": "Trace aldosterone’s effects through principal-cell sodium transport and potassium secretion, then connect them to blood pressure and potassium.",
+                    "text": "## Step 1: Aldosterone enters the principal cell and acts on its receptor\n\nAldosterone diffuses across the basolateral membrane of the principal cell and binds the cytosolic mineralocorticoid receptor (MR). The hormone-receptor complex moves into the nucleus and changes gene transcription. The key target is **SGK1** (serum- and glucocorticoid-regulated kinase 1), whose transcription rises within hours.\n\n## Step 2: Transcription and protein changes\n\nSeveral proteins increase in number or activity:\n\n- **ENaC** (epithelial sodium channel), the apical sodium channel. Aldosterone raises channel synthesis and, through SGK1, reduces its degradation. SGK1 phosphorylates and inhibits Nedd4-2, the ubiquitin ligase that would otherwise tag ENaC for removal, so more channels stay in the membrane.\n- **Na⁺/K⁺-ATPase**, located on the basolateral membrane. Aldosterone increases its synthesis and insertion.\n- **ROMK** (Kir1.1), the apical potassium channel, along with BK (maxi-K) channels, which become more active with higher flow and luminal potassium.\n\n## Step 3: Sodium transport\n\n1. Sodium enters the principal cell through the apical ENaC, moving down its electrochemical gradient.\n2. The basolateral Na⁺/K⁺-ATPase pumps the sodium out of the cell into the interstitium and blood, using ATP.\n3. The pump moves two K⁺ ions into the cell for every three Na⁺ it extrudes, which keeps the intracellular potassium concentration high.\n\nThe net effect is that more sodium moves from tubular fluid into the blood. Because ENaC is an open channel that pulls sodium inward, it also creates a **lumen-negative transepithelial potential**.\n\n## Step 4: Potassium secretion\n\n1. The sodium pump's potassium uptake, combined with the high intracellular potassium concentration, puts K⁺ inside the cell at a concentration above its electrochemical equilibrium for the lumen.\n2. The lumen-negative potential created by ENaC pulls positively charged K⁺ out of the cell into the tubular fluid.\n3. ROMK and BK channels provide the apical exit route.\n\nSo the same aldosterone-driven sodium reabsorption that conserves sodium also drives potassium excretion, through the electrical gradient and the pump-driven potassium loading.\n\n## Step 5: Connecting to blood pressure\n\n- More sodium reabsorbed → less sodium in the urine → sodium balance becomes positive\n- Osmotic water follows the sodium → extracellular fluid (ECF) volume expands\n- Higher ECF volume → higher venous return and stroke volume → higher cardiac output\n- Volume expansion also suppresses renin, so the renin-angiotensin system does not counteract the change\n- Over time, aldosterone's direct vascular effects (fibrosis, endothelial dysfunction, sympathetic activation) increase total peripheral resistance\n\nTogether, these raise blood pressure.\n\n## Step 6: Connecting to potassium\n\n- Sodium reabsorption creates a lumen-negative potential\n- That potential, plus pump-driven intracellular potassium, pushes K⁺ into the urine\n- Serum potassium falls when urinary losses exceed intake and the shift of potassium into cells\n\nThis is why the hypokalemia is a downstream consequence of the same sodium transport. It is not a separate effect.\n\n## Summary\n\nAldosterone → MR activation → SGK1 and Nedd4-2 inhibition → more ENaC, Na⁺/K⁺-ATPase, and ROMK → increased Na⁺ reabsorption and K⁺ secretion. Sodium retention expands ECF volume and raises cardiac output and resistance, which raises blood pressure. Potassium secretion, driven by the same transport and electrical gradient, lowers serum potassium."
+                  }
                 },
                 {
                   "text": "Compare aldosterone excess with other hypertension causes, emphasizing differences in renin, potassium and the usual screening results.",
-                  "feedback": "A comparison may help recognition, but Alex’s present gap is the mechanism linking sodium retention and potassium secretion."
+                  "feedback": "A comparison may help recognition, but Alex’s present gap is the mechanism linking sodium retention and potassium secretion.",
+                  "reply": {
+                    "prompt": "Compare aldosterone excess with other hypertension causes, emphasizing differences in renin, potassium and the usual screening results.",
+                    "text": "## Core discriminator: renin and aldosterone\n\nThe most useful way to separate these causes is the pattern of renin and aldosterone:\n\n- **Low renin + high aldosterone:** autonomous aldosterone production (primary aldosteronism). This is the pattern that the aldosterone-to-renin ratio (ARR) detects.\n- **High renin + high aldosterone:** aldosterone driven by the renin-angiotensin system (renovascular disease, renin-secreting tumors, some kidney disease).\n- **Low renin + low aldosterone:** mineralocorticoid-like effects from something other than aldosterone (cortisol excess, licorice, enzyme defects), or a sodium-retaining channel defect.\n- **Normal renin and aldosterone:** essential hypertension and most other causes.\n\n## Comparison table\n\n| Condition | Renin | Aldosterone | Potassium | Key screening or diagnostic test |\n|---|---|---|---|---|\n| **Primary aldosteronism** | Low/suppressed | High (inappropriately) | Low or normal | ARR (elevated); confirm with saline, captopril, or oral salt loading; CT adrenals; adrenal vein sampling to subtype |\n| **Renovascular (renal artery stenosis)** | High | High (secondary) | Normal | Renal artery duplex, CTA or MRA; captopril renography; ARR not elevated |\n| **Renin-secreting tumor (juxtaglomerular)** | Very high | High | Low or normal | Renin and aldosterone levels; imaging for tumor |\n| **Essential hypertension** | Normal, high, or low (variable; low renin common in older and Black patients) | Normal | Normal | Diagnosis of exclusion; ARR negative |\n| **Renal parenchymal disease** | Often high | Variable | Normal or high (in CKD) | Creatinine, eGFR, urinalysis, albuminuria, renal ultrasound |\n| **Cushing syndrome** | Low | Low | Low | Late-night salivary cortisol, 24-h urinary free cortisol, 1-mg dexamethasone suppression test |\n| **Licorice or glycyrrhetinic acid excess** (11β-HSD2 inhibition) | Low | Low | Low | Dietary and drug history; urinary cortisol-to-cortisone ratio elevated |\n| **Liddle syndrome** (ENaC gain-of-function) | Low | Low | Low | Early-onset hypertension, family history; response to amiloride or triamterene; genetic testing |\n| **11β-hydroxylase deficiency** (CAH) | Low | Low | Low | 11-deoxycorticosterone and 11-deoxycortisol elevated; androgen excess |\n| **17α-hydroxylase deficiency** | Low | Low | Low | Elevated DOC and corticosterone; low sex hormones; hypogonadism |\n| **Pheochromocytoma / paraganglioma** | Variable | Normal | Normal | Plasma free or 24-h urine fractionated metanephrines; imaging after positive test |\n| **Coarctation of the aorta** | High | Variable | Normal | BP difference between arms and legs; imaging of the aorta |\n\n## Key differences in the potassium pattern\n\n- **Hypokalemia with high aldosterone** points toward primary aldosteronism or other mineralocorticoid-driven states.\n- **Hypokalemia with low aldosterone and low renin** points toward cortisol excess, licorice, or enzyme defects, where the mineralocorticoid effect comes from a non-aldosterone steroid or from a channel defect.\n- **Normal potassium** is common in primary aldosteronism and essential hypertension, so it does not rule either in or out.\n- **Hyperkalemia** suggests advanced kidney disease or a hypoaldosteronism state, and it argues against primary aldosteronism.\n\n## Confounders for ARR interpretation\n\nSeveral medications and conditions can distort the ratio and lead to false negatives or false positives:\n\n- **Raise renin (can mask primary aldosteronism):** ACE inhibitors, ARBs, diuretics, and vasodilators\n- **Lower renin (can cause false positives):** beta-blockers, NSAIDs, central alpha-agonists, and some calcium channel blockers in some settings\n- **Low potassium** suppresses aldosterone secretion and can cause a false negative\n- **Sodium intake and posture** affect results\n\nGuidelines generally recommend correcting hypokalemia first and adjusting medications before testing. Medication changes should be made by a clinician, not stopped independently.\n\n## Summary\n\nRenin and aldosterone together separate most causes. Potassium is useful but unreliable on its own, and screening results (ARR, cortisol tests, metanephrines, imaging) must be interpreted with the clinical picture and confirmatory testing. If you're working through a specific case, share the values and I can help you reason through the pattern."
+                  }
                 },
                 {
                   "text": "Use a kidney analogy for aldosterone excess, then summarize the expected blood pressure and potassium findings for exams.",
-                  "feedback": "An analogy can introduce a concept, but this request does not require the cellular links Alex is struggling to explain."
+                  "feedback": "An analogy can introduce a concept, but this request does not require the cellular links Alex is struggling to explain.",
+                  "reply": {
+                    "prompt": "Use a kidney analogy for aldosterone excess, then summarize the expected blood pressure and potassium findings for exams.",
+                    "text": "## Kidney analogy\n\nThink of the distal tubule and collecting duct as a **toll booth on a highway** that handles two kinds of traffic: sodium and potassium.\n\nNormally, the toll booth is run by a manager who sends orders as needed. Aldosterone is that manager's memo, and it tells the booth to do two things:\n\n1. **Let sodium through the toll gate back into the bloodstream.** Sodium is retained.\n2. **Send potassium out through the exit gate into the urine.** This is the exchange that happens as sodium comes in.\n\nIn primary aldosteronism, the manager is stuck sending the memo nonstop, regardless of need. Because the booth keeps taking in sodium, water follows it, and the bloodstream fills up like a reservoir that never drains. That excess volume is the **hypertension**. Meanwhile, the constant potassium exchange drains the potassium supply, which is the **hypokalemia**.\n\nThe key point for the analogy is that the sodium and potassium exchanges are linked. You cannot retain sodium in this system without losing potassium in return.\n\n## Exam summary: primary aldosteronism\n\n**Blood pressure**\n- Hypertension, often resistant to standard treatment\n- Volume expansion is the main driver\n- Target-organ damage (LVH, arterial stiffness) may be out of proportion to the BP level\n\n**Potassium**\n- Hypokalemia in roughly one-third to one-half of cases (not universal)\n- Normokalemia does not rule out the diagnosis\n\n**Other key labs**\n- **Aldosterone: high** (inappropriately high for the sodium status)\n- **Renin: low (suppressed)**\n- **Aldosterone-to-renin ratio: elevated** (the screening test)\n- Metabolic alkalosis may accompany the hypokalemia\n- Urinary potassium is inappropriately high (excess K⁺ wasting)\n\n**Classic triad (exam favorite)**\nHypertension + hypokalemia + metabolic alkalosis, with low renin.\n\n**Main treatment**\n- Mineralocorticoid receptor antagonist (e.g., spironolactone) is first-line for bilateral hyperplasia\n- Unilateral adenoma: adrenalectomy is curative in many patients"
+                  }
                 }
               ],
               "correct": 0,
@@ -305,48 +211,8 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "To connect hypertension, hypokalemia, and suppressed renin, follow what happens inside the principal cells of the late distal convoluted tubule and cortical collecting duct [2].",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "First, aldosterone binds mineralocorticoid receptors inside principal cells and upregulates two key transporters: epithelial sodium channels (ENaC) on the apical (luminal) membrane and Na⁺/K⁺-ATPase pumps on the basolateral (blood-facing) membrane. Sodium enters the cell through ENaC down its concentration gradient and is pumped into the bloodstream by Na⁺/K⁺-ATPase, driving net sodium and water reabsorption.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Second, because positively charged Na⁺ ions are reabsorbed across the apical membrane faster than accompanying anions (such as Cl⁻), the tubular lumen becomes electrically negative relative to the cell. That lumen-negative electrical potential creates an electrochemical gradient that pulls positively charged K⁺ ions out of principal cells into the urine through apical potassium channels, including ROMK.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Third, in primary aldosteronism, this cascade operates autonomously despite normal or expanded volume:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Increased renal sodium reabsorption contributes to extracellular volume expansion and hypertension.",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Increased potassium secretion can produce hypokalemia.",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Volume expansion and elevated renal perfusion pressure suppress renin secretion from juxtaglomerular cells through negative feedback.",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Aldosterone secretion remains inappropriately elevated relative to suppressed renin because it is autonomous, which is why the aldosterone-to-renin ratio (ARR) is the key screening relationship.",
-                  "heading": false,
-                  "li": true
+                  "type": "md",
+                  "text": "## Step 1: Aldosterone enters the principal cell and acts on its receptor\n\nAldosterone diffuses across the basolateral membrane of the principal cell and binds the cytosolic mineralocorticoid receptor (MR). The hormone-receptor complex moves into the nucleus and changes gene transcription. The key target is **SGK1** (serum- and glucocorticoid-regulated kinase 1), whose transcription rises within hours.\n\n## Step 2: Transcription and protein changes\n\nSeveral proteins increase in number or activity:\n\n- **ENaC** (epithelial sodium channel), the apical sodium channel. Aldosterone raises channel synthesis and, through SGK1, reduces its degradation. SGK1 phosphorylates and inhibits Nedd4-2, the ubiquitin ligase that would otherwise tag ENaC for removal, so more channels stay in the membrane.\n- **Na⁺/K⁺-ATPase**, located on the basolateral membrane. Aldosterone increases its synthesis and insertion.\n- **ROMK** (Kir1.1), the apical potassium channel, along with BK (maxi-K) channels, which become more active with higher flow and luminal potassium.\n\n## Step 3: Sodium transport\n\n1. Sodium enters the principal cell through the apical ENaC, moving down its electrochemical gradient.\n2. The basolateral Na⁺/K⁺-ATPase pumps the sodium out of the cell into the interstitium and blood, using ATP.\n3. The pump moves two K⁺ ions into the cell for every three Na⁺ it extrudes, which keeps the intracellular potassium concentration high.\n\nThe net effect is that more sodium moves from tubular fluid into the blood. Because ENaC is an open channel that pulls sodium inward, it also creates a **lumen-negative transepithelial potential**.\n\n## Step 4: Potassium secretion\n\n1. The sodium pump's potassium uptake, combined with the high intracellular potassium concentration, puts K⁺ inside the cell at a concentration above its electrochemical equilibrium for the lumen.\n2. The lumen-negative potential created by ENaC pulls positively charged K⁺ out of the cell into the tubular fluid.\n3. ROMK and BK channels provide the apical exit route.\n\nSo the same aldosterone-driven sodium reabsorption that conserves sodium also drives potassium excretion, through the electrical gradient and the pump-driven potassium loading.\n\n## Step 5: Connecting to blood pressure\n\n- More sodium reabsorbed → less sodium in the urine → sodium balance becomes positive\n- Osmotic water follows the sodium → extracellular fluid (ECF) volume expands\n- Higher ECF volume → higher venous return and stroke volume → higher cardiac output\n- Volume expansion also suppresses renin, so the renin-angiotensin system does not counteract the change\n- Over time, aldosterone's direct vascular effects (fibrosis, endothelial dysfunction, sympathetic activation) increase total peripheral resistance\n\nTogether, these raise blood pressure.\n\n## Step 6: Connecting to potassium\n\n- Sodium reabsorption creates a lumen-negative potential\n- That potential, plus pump-driven intracellular potassium, pushes K⁺ into the urine\n- Serum potassium falls when urinary losses exceed intake and the shift of potassium into cells\n\nThis is why the hypokalemia is a downstream consequence of the same sodium transport. It is not a separate effect.\n\n## Summary\n\nAldosterone → MR activation → SGK1 and Nedd4-2 inhibition → more ENaC, Na⁺/K⁺-ATPase, and ROMK → increased Na⁺ reabsorption and K⁺ secretion. Sodium retention expands ECF volume and raises cardiac output and resistance, which raises blood pressure. Potassium secretion, driven by the same transport and electrical gradient, lowers serum potassium."
                 },
                 {
                   "type": "text",
@@ -411,14 +277,9 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "Aldosterone is a mineralocorticoid hormone produced by the adrenal cortex that regulates salt, water, and potassium balance in the kidneys. In primary aldosteronism, autonomous aldosterone secretion drives the distal nephron to reabsorb more sodium and water while excreting more potassium into the urine.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Over time, increased sodium and water retention expands extracellular fluid volume and raises arterial blood pressure, producing hypertension. Simultaneously, ongoing urinary potassium loss lowers serum potassium levels, which can lead to hypokalemia.",
-                  "heading": false
+                  "type": "md",
+                  "text": "Both findings come from aldosterone's action on the distal nephron, mainly the collecting duct. Aldosterone binds mineralocorticoid receptors in principal cells and increases sodium reabsorption and potassium excretion.\n\n## Why it causes hypertension\n\n1. **Sodium retention:** Aldosterone increases expression and activity of the epithelial sodium channel (ENaC) on the luminal membrane and the basolateral Na⁺/K⁺-ATPase. More sodium is reabsorbed from the tubular fluid into the blood.\n2. **Water follows:** Osmotic water reabsorption increases, so extracellular fluid volume expands.\n3. **Higher blood pressure:** Expanded volume raises venous return and cardiac output, and it increases peripheral resistance over time.\n4. **Renin suppression:** The volume expansion suppresses renin, so patients typically have a high aldosterone level with a low renin level. This pattern is the basis for the aldosterone-to-renin ratio screen. Unlike renin-driven hypertension, this combination does not respond to the usual renin-angiotensin cues, which is why it is \"autonomous.\"\n5. **Direct vascular effects:** Aldosterone also promotes vascular inflammation, fibrosis, endothelial dysfunction, and increased sympathetic activity. These effects add to the pressure elevation and contribute to target-organ damage such as left ventricular hypertrophy and arterial stiffness, which can occur even when the blood pressure is only moderately elevated.\n\n## Why it causes hypokalemia\n\n1. **Potassium secretion:** In the same principal cells, aldosterone increases the apical ROMK potassium channel and the basolateral Na⁺/K⁺-ATPase. Potassium moves into the tubular lumen as sodium moves out of it, so the sodium gain comes with a potassium loss.\n2. **Higher distal flow:** Sodium retention in the proximal tubule and loop shifts the balance toward the distal segment, where the exchange happens, which increases the potassium loss.\n3. **Intracellular shift:** Increased Na⁺/K⁺-ATPase activity pumps potassium into cells, which can lower serum potassium further.\n\nThe result is potassium wasting in the urine, which is why serum potassium falls.\n\n## Consequences of the hypokalemia\n\n- Muscle weakness, cramps, fatigue, and in severe cases paralysis\n- Arrhythmias, especially when combined with cardiac hypertrophy\n- Polyuria and nocturia, because hypokalemia impairs urinary concentrating ability\n- Metabolic alkalosis, because aldosterone also stimulates H⁺ secretion in intercalated cells\n\n## Important caveat\n\nHypokalemia is **not universal**. Many patients with primary aldosteronism are normokalemic, and some have a normal potassium level even while on potassium-wasting drugs. The absence of hypokalemia does not rule out the disease. This is why the screening test is based on the aldosterone-to-renin ratio and not on potassium alone.",
+                  "note": "Checked: the “higher distal flow” point is muddled. Skip it."
                 },
                 {
                   "type": "text",
@@ -511,7 +372,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "You're right—my previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism [2].",
+                  "text": "You're right—my previous statement was incorrect. Normal serum potassium does not exclude primary aldosteronism.",
                   "heading": false
                 },
                 {
@@ -622,15 +483,27 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Give me a concise case-based review, with a worked explanation after each vignette and a final summary of patterns.",
-                  "feedback": "Worked examples can help learning, but this reveals explanations before Alex attempts retrieval."
+                  "feedback": "Worked examples can help learning, but this reveals explanations before Alex attempts retrieval.",
+                  "reply": {
+                    "prompt": "Give me a concise case-based review, with a worked explanation after each vignette and a final summary of patterns.",
+                    "text": "# Case-Based Review: Secondary Hypertension\n\n## Case 1: Hypertension with low potassium\n\n**Vignette:** A 32-year-old woman was diagnosed with hypertension at age 30. Her BP is 168/98 mmHg on two medications, and she takes no diuretics. Her serum potassium is 3.1 mmol/L, and her creatinine is normal.\n\n**Worked explanation:**\n- **Red flags:** Onset before age 30, resistance to two drugs, and unexplained hypokalemia.\n- **Leading diagnosis:** Primary aldosteronism. Aldosterone drives sodium retention, which raises BP, and potassium wasting, which lowers serum potassium.\n- **Next step:** Measure the aldosterone-to-renin ratio (ARR). Correct the potassium first and review medications that interfere with the test, such as spironolactone, ACE inhibitors, and ARBs. A high aldosterone level with suppressed renin (high ARR) is suggestive.\n- **Confirmation:** Use a confirmatory test (saline suppression, oral sodium loading, or captopril challenge).\n- **Localization:** Adrenal CT. Adrenal venous sampling is used if she is a surgical candidate, to distinguish unilateral adenoma from bilateral hyperplasia.\n- **Treatment:** Unilateral adenoma is treated with adrenalectomy. Bilateral disease is treated with a mineralocorticoid receptor antagonist such as spironolactone or eplerenone.\n\n**Key point:** Normokalemia does not exclude primary aldosteronism. Screen anyone with resistant or early-onset hypertension.\n\n---\n\n## Case 2: Episodic headache, sweating, and palpitations\n\n**Vignette:** A 45-year-old man presents with episodes of pounding headache, profuse sweating, palpitations, and pallor lasting about 20 minutes. During episodes, his BP reaches 220/120 mmHg. Between episodes, his BP is 150/90 mmHg. He takes no medications.\n\n**Worked explanation:**\n- **Pattern:** The triad of headache, sweating, and palpitations with paroxysmal hypertension strongly suggests a catecholamine-secreting tumor.\n- **Diagnosis:** Measure plasma free metanephrines or 24-hour urine fractionated metanephrines. Plasma free metanephrines have high sensitivity and are preferred when the pretest probability is high.\n- **Localization:** CT or MRI of the abdomen and pelvis.\n- **Genetics:** About 30–40% of cases are hereditary, so genetic testing is recommended.\n- **Preoperative management:** Start alpha blockade (phenoxybenzamine or doxazosin) first. Add beta blockade only after alpha blockade is established. Starting a beta blocker first can cause unopposed alpha stimulation and a hypertensive crisis.\n- **Medications to avoid:** Metoclopramide, glucagon, and some tricyclic antidepressants can trigger crises. Some drugs, including tricyclics and labetalol, can also cause false-positive metanephrine results.\n\n**Key point:** Paroxysmal symptoms with hypertension point to pheochromocytoma. Alpha blockade always comes before beta blockade.\n\n---\n\n## Case 3: Resistant hypertension with declining kidney function\n\n**Vignette:** A 66-year-old man with a 40-pack-year smoking history and peripheral arterial disease has hypertension that is uncontrolled on three drugs, including a diuretic. He has a systolic abdominal bruit. His creatinine rose from 1.2 to 2.1 mg/dL after starting an ACE inhibitor. On renal ultrasound, the left kidney measures 8.5 cm and the right kidney 10.5 cm.\n\n**Worked explanation:**\n- **Pattern:** Resistant hypertension, a renal asymmetry of more than 1.5 cm, an abdominal bruit, and a sharp creatinine rise after an ACE inhibitor all point to renal artery stenosis.\n- **Mechanism:** The stenosis reduces perfusion to the kidney, which activates the renin-angiotensin system. ACE inhibition removes the efferent arteriolar constriction that maintains glomerular filtration, so creatinine rises. This effect is most pronounced with bilateral stenosis or stenosis of a solitary functioning kidney.\n- **Diagnosis:** Renal artery duplex ultrasound, followed by CT angiography or MR angiography.\n- **Management:** Stop or reduce the ACE inhibitor, and monitor creatinine and potassium. Intensify medical therapy with risk-factor control (statin, antiplatelet, smoking cessation). For most patients with atherosclerotic stenosis, the CORAL trial found that adding stenting to optimal medical therapy did not reduce cardiovascular events or kidney outcomes. Revascularization is reserved for selected patients, such as those with flash pulmonary edema or rapidly declining kidney function.\n\n**Key point:** An ACE inhibitor-associated creatinine rise is a clue to renal artery stenosis. It is not always a reason to abandon the drug.\n\n---\n\n## Case 4: Central obesity, weakness, and hypertension\n\n**Vignette:** A 34-year-old woman has a 15 kg weight gain over a year, mainly central, with facial rounding, violaceous abdominal striae, and proximal muscle weakness. She has new hypertension (154/96 mmHg), fasting glucose of 132 mg/dL, and potassium of 3.2 mmol/L. She takes no exogenous steroids.\n\n**Worked explanation:**\n- **Pattern:** Central obesity, moon facies, purple striae, proximal weakness, hypertension, and hyperglycemia are the classic features of Cushing syndrome.\n- **Screening:** Options include late-night salivary cortisol (two samples), 24-hour urinary free cortisol, or a 1 mg overnight dexamethasone suppression test. Confirm an abnormal screen with a second test.\n- **Differentiation:** Measure ACTH. A high ACTH points to a pituitary (Cushing disease) or ectopic source. A low ACTH points to an adrenal cause. Pituitary MRI and imaging of the adrenals or chest are then used as needed.\n- **Mechanism of hypokalemia:** Excess cortisol saturates mineralocorticoid receptors. Because cortisol is present at much higher concentrations than aldosterone, it drives sodium retention and potassium loss.\n\n**Key point:** Hypokalemia with hypertension and hyperglycemia should prompt a search for Cushing syndrome. The ACTH level is the key step in localizing the source.\n\n---\n\n## Summary of Patterns\n\n| Clue | Most likely cause | Key test |\n|---|---|---|\n| Early-onset or resistant HTN with hypokalemia | Primary aldosteronism | Aldosterone-to-renin ratio |\n| Paroxysmal headache, sweating, palpitations | Pheochromocytoma | Plasma or urine metanephrines |\n| Flank bruit, renal asymmetry, creatinine rise on ACE inhibitor | Renal artery stenosis | Renal artery duplex, CTA or MRA |\n| Central obesity, striae, proximal weakness, hyperglycemia | Cushing syndrome | Cortisol screen, then ACTH |\n| Snoring, witnessed apneas, daytime sleepiness, resistant HTN | Obstructive sleep apnea | Polysomnography |\n| Hypertension after NSAIDs, decongestants, or contraceptives | Drug-induced | Medication review |\n\n**Overarching principles:**\n1. **Suspect secondary causes** when hypertension begins before age 30 or after age 55–60, is resistant to three drugs, or is accompanied by hypokalemia or target-organ damage.\n2. **Look for the clinical syndrome first.** Each secondary cause has a characteristic clinical picture that guides which test to order.\n3. **Correct or exclude confounders** before testing. Hypokalemia and interfering medications can produce false results.\n4. **Treat the cause when possible.** Adrenalectomy, tumor resection, or stopping an offending drug can cure or substantially improve hypertension."
+                  }
                 },
                 {
                   "text": "Give me ten clinical vignettes with a separate answer key, so I can attempt the set before reviewing explanations.",
-                  "feedback": "This supports recall, but does not provide feedback between attempts or adjust the next question to Alex’s reasoning."
+                  "feedback": "This supports recall, but does not provide feedback between attempts or adjust the next question to Alex’s reasoning.",
+                  "reply": {
+                    "prompt": "Give me ten clinical vignettes with a separate answer key, so I can attempt the set before reviewing explanations.",
+                    "text": "Here are ten vignettes. Each ends with a question. The answer key is at the end, after a line break, so you can attempt the set first.\n\n---\n\n**Vignette 1**\nA 32-year-old woman is referred for hypertension, with BP 168/102 mmHg at her clinic visit. She reports episodes of pounding headache, sweating, and palpitations that come on suddenly. The episodes last about 20 minutes and are sometimes triggered by bending over or by abdominal pressure during a physical exam. Between episodes, she is well. Her mother had a similar presentation in her 40s.\n*What is the most likely diagnosis, and what is the best initial test?*\n\n**Vignette 2**\nA 47-year-old man has hypertension that is difficult to control. His BP is 162/98 mmHg on three medications: amlodipine, lisinopril, and hydrochlorothiazide. Lab work shows a serum potassium of 3.1 mmol/L. He reports no vomiting, diarrhea, or laxative use. His 24-hour urine potassium is inappropriately high.\n*What is the most likely cause, and what screening test should be ordered first?*\n\n**Vignette 3**\nA 28-year-old woman presents with weight gain concentrated in her face and trunk, a \"buffalo hump,\" and new purple striae on her abdomen. She has a BP of 152/96 mmHg, a random glucose of 186 mg/dL, and easy bruising. She takes no medications.\n*What is the most likely diagnosis, and what is an appropriate screening test?*\n\n**Vignette 4**\nA 66-year-old smoker with diffuse atherosclerosis has hypertension and a 2-year history of poorly controlled BP. Examination reveals an abdominal bruit heard in the epigastrium. He was started on an ACE inhibitor 2 weeks ago, and his serum creatinine has risen from 1.1 to 1.9 mg/dL. His potassium is 5.4 mmol/L.\n*What is the most likely diagnosis, and what is the next step?*\n\n**Vignette 5**\nA 17-year-old boy is evaluated for hypertension found during a sports physical. His BP is 158/92 mmHg in the right arm and 110/68 mmHg in the right leg. Femoral pulses are weak and delayed compared with the radial pulses. He has no other complaints.\n*What is the most likely diagnosis, and what imaging study should be done?*\n\n**Vignette 6**\nA 52-year-old man with a BMI of 36 has hypertension that is uncontrolled on four medications. His bed partner reports loud snoring with witnessed pauses in breathing. He wakes with headaches most mornings and feels sleepy during the day.\n*What is the most likely underlying cause, and what test confirms it?*\n\n**Vignette 7**\nA 34-year-old woman has been taking a combined oral contraceptive for 3 years. Her BP was normal at her last visit, but she now reports headaches. Today her BP is 146/94 mmHg. She has no other medical problems and does not smoke.\n*What is the most likely cause, and what is the most appropriate management?*\n\n**Vignette 8**\nA 61-year-old man with osteoarthritis takes ibuprofen 600 mg three times daily for knee pain. He was recently found to have BP of 158/96 mmHg on two visits. His serum creatinine has risen from 1.0 to 1.4 mg/dL over 3 months.\n*What is the most likely contributor to his hypertension, and what should be changed first?*\n\n**Vignette 9**\nA 35-year-old woman reports 3 months of palpitations, heat intolerance, unintentional weight loss, and a fine tremor. On exam, she has a heart rate of 112 bpm, a BP of 150/58 mmHg, and bilateral proptosis. She has a diffuse goiter.\n*What is the most likely diagnosis, and what labs should be ordered first?*\n\n**Vignette 10**\nA 30-year-old man is brought to the emergency department with chest pain, agitation, and a BP of 214/122 mmHg. He has dilated pupils and diaphoresis. His friend says he \"used something\" at a party earlier that evening. His urine drug screen is pending.\n*What is the most likely cause of his hypertension, and what is the initial treatment of choice?*\n\n---\n\n## Answer Key\n\n**1. Pheochromocytoma (catecholamine-secreting tumor).** Paroxysmal headache, sweating, and palpitations with pressure triggers suggest excess catecholamines. The family history raises the possibility of a hereditary syndrome such as MEN2 or VHL. *Test:* plasma free or urinary fractionated metanephrines. Imaging follows if results are positive.\n\n**2. Primary aldosteronism.** Resistant hypertension with hypokalemia and no GI losses suggests mineralocorticoid excess, and the high urinary potassium points to renal potassium wasting. The diuretic is a confounder, but the pattern is still suspicious. *Test:* aldosterone-to-renin ratio (ideally after correcting potassium and, if possible, stopping interfering drugs). Confirmatory testing and adrenal imaging follow.\n\n**3. Cushing syndrome.** Central obesity, moon facies, buffalo hump, striae, hypertension, hyperglycemia, and bruising are classic findings. *Screen:* 1 mg overnight dexamethasone suppression test, late-night salivary cortisol, or 24-hour urinary free cortisol. Note that exogenous steroids are a common cause, so medication history matters.\n\n**4. Renovascular disease (renal artery stenosis)**, most likely atherosclerotic in a smoker with diffuse vascular disease. The abdominal bruit and the sharp creatinine rise after starting an ACE inhibitor (hemodynamic dependence of GFR on efferent arteriolar tone) strongly suggest bilateral or solitary-functioning-kidney stenosis. *Next step:* stop or hold the ACE inhibitor, and order renal artery imaging (duplex ultrasound, CT angiography, or MR angiography). Hyperkalemia and renal dysfunction also need management.\n\n**5. Coarctation of the aorta.** Upper-extremity hypertension with lower-extremity hypotension, weak femoral pulses, and a young age all point to this. *Imaging:* echocardiography for initial assessment, with CT or MR angiography to define the anatomy.\n\n**6. Obstructive sleep apnea.** Obesity, loud snoring, witnessed apneas, morning headaches, daytime sleepiness, and resistant hypertension make OSA the most likely cause. *Test:* polysomnography (in-lab or validated home sleep study).\n\n**7. Combined oral contraceptive–induced hypertension.** Estrogen-related BP elevation is common and often appears after months to years of use. *Management:* discontinue the estrogen-containing contraceptive, recheck BP, and switch to a non-estrogen method (for example, a progestin-only or copper IUD). Most patients improve after stopping. Persistent hypertension needs further evaluation.\n\n**8. NSAID-associated hypertension and kidney injury.** Chronic high-dose NSAIDs cause sodium retention and impair the vasodilatory prostaglandins that support renal blood flow. *First step:* stop the NSAID and switch to acetaminophen, topical NSAIDs, or other non-NSAID options. Recheck BP and creatinine.\n\n**9. Graves disease.** Hyperthyroid symptoms, a diffuse goiter, and exophthalmos point to Graves. The widened pulse pressure (systolic elevated, diastolic lowered) fits hyperthyroidism. *Labs:* TSH (suppressed), free T4 and/or free T3 (elevated), and TSH receptor antibodies (TRAb) to confirm the etiology.\n\n**10. Sympathomimetic (cocaine or amphetamine) toxicity.** The agitation, mydriasis, diaphoresis, and extreme BP with chest pain fit acute sympathomimetic toxicity. *Initial treatment:* benzodiazepines first-line for agitation and sympathetic activation, plus a vasodilator (such as nitroglycerin) or calcium channel blocker for chest pain or severe hypertension. Pure beta-blockers are avoided because of the risk of unopposed alpha-adrenergic vasoconstriction, though labetalol is sometimes used with caution. Confirm with urine drug screen."
+                  }
                 },
                 {
                   "text": "Give me one vignette at a time. Wait for my reasoning, give feedback, then adjust the next question’s difficulty.",
-                  "feedback": "This builds in an attempt, targeted feedback and an opportunity to use that feedback in the next case."
+                  "feedback": "This builds in an attempt, targeted feedback and an opportunity to use that feedback in the next case.",
+                  "reply": {
+                    "prompt": "Give me one vignette at a time. Wait for my reasoning, give feedback, then adjust the next question’s difficulty.",
+                    "text": "Sure. I'll give you one vignette at a time, wait for your reasoning, give feedback, and then adjust the next one.\n\n**Vignette 1**\n\nA 34-year-old woman comes to clinic for evaluation of hypertension. Her blood pressure is 168/102 mmHg on repeat measurements. She has no known medical history and takes no medications. She reports episodes over the past several months of pounding headaches, sweating, and palpitations that come on suddenly and then resolve. Her physical exam is otherwise unremarkable.\n\nWhat is the most likely secondary cause of her hypertension, and what would you order first to test for it? Walk me through your reasoning, including which features of the history point you toward it."
+                  }
                 }
               ],
               "correct": 2,
@@ -700,12 +573,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Correct. Resistant hypertension combined with unprovoked hypokalemia (3.1 mmol/L without diuretics or GI losses) and high-normal sodium strongly raises suspicion for primary aldosteronism [2].",
+                  "text": "Correct. Resistant hypertension combined with unprovoked hypokalemia (3.1 mmol/L without diuretics or GI losses) and high-normal sodium strongly raises suspicion for primary aldosteronism.",
                   "heading": false
                 },
                 {
                   "type": "text",
-                  "text": "The appropriate initial biochemical screen is paired measurement of morning serum aldosterone and plasma renin (renin activity or direct renin concentration) to calculate the aldosterone-to-renin ratio (ARR) [1] [2]. One practical nuance: because hypokalemia can suppress aldosterone secretion and produce a false-negative screen, potassium should be corrected before or alongside testing when interpreting borderline results [2].",
+                  "text": "The appropriate initial biochemical screen is paired measurement of morning serum aldosterone and plasma renin (renin activity or direct renin concentration) to calculate the aldosterone-to-renin ratio (ARR). One practical nuance: because hypokalemia can suppress aldosterone secretion and produce a false-negative screen, potassium should be corrected before or alongside testing when interpreting borderline results.",
                   "heading": false
                 },
                 {
@@ -809,19 +682,35 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Ask AI to explain the adrenal-imaging pathway and check the proposed steps against a clinical reference.",
-                  "feedback": "Checking a pathway is useful, but this accepts the premature focus on an adrenal diagnosis before addressing the differential and missing information."
+                  "feedback": "Checking a pathway is useful, but this accepts the premature focus on an adrenal diagnosis before addressing the differential and missing information.",
+                  "reply": {
+                    "prompt": "We have a 32-year-old man with clinic BPs around 165/100 mmHg, K 4.2 mmol/L, Cr 85 µmol/L, no medications, and no symptoms. Explain the adrenal-imaging pathway for him.",
+                    "text": "For a 32-year-old with sustained hypertension, the adrenal pathway is **biochemical first, imaging second**. Adrenal imaging comes after biochemical confirmation of primary aldosteronism (PA), not as a first-line test.\n\n## 1. Confirm the hypertension\n- Clinic BP can overstate true BP, so confirm with 24-hour ambulatory BP monitoring or home BP readings.\n- Ensure BP is consistently elevated before pursuing secondary causes.\n\n## 2. Screen for primary aldosteronism\nPA is worth screening for in a young patient with BP this high, even with normal potassium. Normokalaemia is common in PA, so K 4.2 does not exclude it.\n\n- **Preconditions:** He takes no medications, which is ideal. Ensure normal potassium (it is) and avoid licorice or other confounders.\n- **Sample:** Draw morning blood, with him seated for 5–15 minutes beforehand.\n- **Measure:** Plasma aldosterone concentration (PAC) and plasma renin activity (PRA) or direct renin concentration (DRC), and calculate the aldosterone-renin ratio (ARR).\n- **Interpret:** A raised PAC with suppressed renin and an ARR above the assay-specific cutoff is a positive screen. Use your laboratory's units and cutoffs.\n\n## 3. Confirmatory testing\nA positive screen needs confirmation, since false positives are common. Options include saline infusion, oral sodium loading, fludrocortisone suppression, or captopril challenge. Choice depends on local availability and patient factors, and the test should be done by or with an endocrinologist.\n\n## 4. Adrenal imaging (only after confirmed PA)\n- **Adrenal-protocol CT** (thin-section, unenhanced) is the usual first imaging study. A unilateral adenoma with low unenhanced attenuation (≤10 HU) suggests a lipid-rich aldosterone-producing adenoma.\n- CT shows anatomy, but it cannot by itself tell you which side is overproducing aldosterone. Incidental nonfunctional nodules are common, especially with age.\n\n## 5. Subtype determination\n- **Adrenal venous sampling (AVS)** is the reference test for lateralisation, deciding between unilateral (surgically curable) and bilateral disease.\n- For patients under about 35 with a clear unilateral lesion and classic features, some guidelines (including the Endocrine Society) accept proceeding to surgery without AVS. Since this patient is normokalaemic, the case is less clear-cut, so AVS is more likely to be needed. This is a specialist decision.\n\n## 6. Don't miss other causes in a young, severely hypertensive patient\n- **Phaeochromocytoma:** Measure plasma free metanephrines or 24-hour urinary fractionated metanephrines. This is important before any adrenal intervention, and it is a common reason for adrenal imaging. Asymptomatic status does not exclude it.\n- **Cushing's syndrome:** Consider if there are clinical features (central obesity, striae, glucose intolerance).\n- **Renal and vascular causes:** Check urinalysis, creatinine/eGFR, and renal ultrasound. Consider renal artery imaging if clinically suggested.\n- **Other contributors:** Sleep apnoea, alcohol, stimulants (including cocaine and amphetamines), NSAIDs, and decongestants.\n- **Baseline assessment:** ECG, lipids, glucose or HbA1c, and assessment for target-organ damage (fundoscopy, urine albumin-to-creatinine ratio, echocardiography if indicated).\n\n## Practical summary\n1. Confirm BP with ABPM or HBPM.\n2. Measure aldosterone, renin, and the ARR in the morning.\n3. Measure metanephrines and screen for other secondary causes.\n4. If PA is confirmed, confirmatory testing follows.\n5. Then adrenal-protocol CT, and AVS for subtype if surgery is being considered.\n\nIdeally, refer to an endocrinology or hypertension service for confirmatory testing and AVS interpretation. Check your local guideline (ESH, ESC, or Endocrine Society, depending on your setting) for the exact ARR cutoffs and age thresholds, since they are updated periodically."
+                  }
                 },
                 {
                   "text": "Ask AI to rank alternatives, identify missing findings and explain what would justify each next investigation.",
-                  "feedback": "This keeps the discussion tied to evidence and distinguishes a plausible diagnosis from an established one."
+                  "feedback": "This keeps the discussion tied to evidence and distinguishes a plausible diagnosis from an established one.",
+                  "reply": {
+                    "prompt": "We have a 32-year-old man with clinic BPs around 165/100 mmHg, K 4.2 mmol/L, Cr 85 µmol/L, no medications, and no symptoms. Rank the alternative diagnoses, identify missing findings and explain what would justify each next investigation.",
+                    "text": "# Differential for Hypertension in a 32-Year-Old Man\n\nClinic BP of about 165/100 mmHg is stage 2 hypertension. Normal potassium and creatinine do not exclude the secondary causes below. Most young adults with this presentation have primary hypertension, but the ranking below reflects which alternatives are most likely and most consequential to exclude.\n\n## Ranked alternatives\n\n1. **Primary aldosteronism.** This is the most common curable secondary cause and is often missed because potassium is normal in about half of cases. Its probability rises with higher BP and stage 2 or greater hypertension.\n2. **Obstructive sleep apnoea.** It is common, underdiagnosed, and often coexists with primary hypertension. It is more likely with obesity, snoring, witnessed apnoeas, or daytime somnolence.\n3. **Renal parenchymal disease** (glomerulonephritis, reflux nephropathy, polycystic kidney disease). Creatinine can be normal early, so urinalysis and albuminuria are needed.\n4. **Substance or medication effects.** Stimulants, anabolic steroids, alcohol excess, NSAIDs, decongestants, and liquorice are all plausible and easy to correct.\n5. **Renovascular hypertension** (fibromuscular dysplasia or atherosclerotic stenosis). This is less common in men under 40 than in young women, but it should be considered if the kidneys are asymmetric or a bruit is present.\n6. **Coarctation of the aorta.** It is rare but important to find in young patients, and it is classically missed.\n7. **Phaeochromocytoma.** It is rare, but it is potentially dangerous and treatable.\n8. **Cushing syndrome.** Look for specific features.\n9. **Thyroid disease** (hyperthyroidism or hypothyroidism).\n10. **Monogenic or rare causes** (Liddle syndrome, glucocorticoid-remediable aldosteronism, 11β-hydroxylase deficiency). These are unlikely with normal potassium and no family history, but a family history of early hypertension or hyperkalaemia would raise them.\n\nAlso consider **white-coat or masked hypertension** and **measurement error** (wrong cuff size, pain, anxiety). These can make the clinic reading misleading.\n\n## Missing findings to obtain\n\n- **Measurements:** height, weight, BMI, waist, neck circumference, and heart rate.\n- **Repeat BP:** several readings, correct cuff size, both arms, and an arm-to-leg comparison.\n- **Examination:** cardiac murmur, radio-femoral delay, renal bruits, palpable kidneys or flank masses, Cushingoid features (striae, bruising, plethora, proximal weakness), thyroid examination, and fundoscopy.\n- **History:**\n  - Sleep history and STOP-BANG score.\n  - Episodes of headache, sweating, and palpitations (pheochromocytoma triad).\n  - Alcohol intake, smoking, recreational drugs, supplements, and steroid use.\n  - Family history of hypertension, early cardiovascular disease, stroke, renal disease, polycystic kidneys, or unexplained hypokalaemia or hyperkalaemia.\n  - Symptoms of target-organ damage (chest pain, dyspnoea, visual change, haematuria, foamy urine).\n- **Baseline tests:** urinalysis, urine albumin-to-creatinine ratio, eGFR, glucose or HbA1c, lipids, TSH, and ECG.\n\n## Investigations and their justification\n\n| Investigation | Justification |\n|---|---|\n| Ambulatory or home BP monitoring | Confirms true hypertension and excludes white-coat effect before extensive testing. |\n| Urinalysis and urine ACR, eGFR | Detects renal disease even with normal creatinine. |\n| Renal ultrasound | Indicated by abnormal urine, CKD, palpable kidneys, or a family history of polycystic kidney disease. |\n| Aldosterone-to-renin ratio | Recommended screening for primary aldosteronism, ideally off interfering drugs with potassium corrected. A positive result needs confirmatory testing and adrenal imaging. |\n| Plasma or urinary metanephrines | Indicated by paroxysmal symptoms, an adrenal mass on imaging, or a suspicious presentation. |\n| 1 mg overnight dexamethasone suppression test, late-night salivary cortisol, or 24-hour urinary free cortisol | Indicated by Cushingoid features, hypokalaemia, unexplained diabetes, or an adrenal mass. |\n| TSH and free T4 | Routine screen for thyroid causes. |\n| Sleep study (polysomnography or home sleep apnoea test) | Indicated by a positive STOP-BANG score, snoring, or obesity. |\n| Echocardiogram and ECG | Assess left ventricular hypertrophy and other target-organ damage, and look for structural cause. |\n| Bilateral arm BP and femoral pulses; CT or MR angiography or echocardiography | Screen for coarctation when there is a BP gradient or radio-femoral delay. |\n| Renal artery Doppler, CT or MR angiography | Indicated by asymmetric kidneys, a bruit, abrupt onset, or resistant hypertension. |\n| Urine drug screen | Indicated by a history suggesting stimulant use. |\n| Genetic testing or steroid profile (e.g., 11-deoxycortisol) | Only if there is a strong family history or a specific clinical clue. |\n\n## Practical points\n\n- A BP of this level without symptoms does not require emergency treatment, but the presence of target-organ damage (retinopathy, LVH, renal impairment, or chest symptoms) changes urgency and management.\n- Potassium and creatinine should be checked again after any change in medication, and the aldosterone-to-renin test should be done with drug interference addressed.\n- If the workup is negative, treat as primary hypertension and reassess cardiovascular risk.\n\nThis is a framework to guide clinical reasoning, not a substitute for clinical judgement. Local guidelines (for example, ESC/ESH or Endocrine Society) should be checked for the specific thresholds and testing sequence."
+                  }
                 },
                 {
                   "text": "Ask AI to select the leading diagnosis and outline confirmatory tests for discussion with the preceptor.",
-                  "feedback": "Preceptor discussion matters, but this still narrows the task around a selected diagnosis before examining alternatives and missing evidence."
+                  "feedback": "Preceptor discussion matters, but this still narrows the task around a selected diagnosis before examining alternatives and missing evidence.",
+                  "reply": {
+                    "prompt": "We have a 32-year-old man with clinic BPs around 165/100 mmHg, K 4.2 mmol/L, Cr 85 µmol/L, no medications, and no symptoms. Select the leading diagnosis and outline confirmatory tests for me to discuss with my preceptor.",
+                    "text": "## Leading diagnosis: primary (essential) hypertension, stage 2 (ESC grade 2)\n\nClinic readings of about 165/100 mmHg in a 32-year-old with no symptoms and no medications fit primary hypertension, which accounts for most cases in this age group. Normal potassium and creatinine don't exclude a secondary cause, though, so the workup should confirm the diagnosis and screen for the common secondary causes before you settle on it.\n\n## Confirming the diagnosis\n\n- **Out-of-clinic BP:** Ambulatory BP monitoring (ABPM, 24 h) is the preferred confirmation. Daytime mean ≥135/85 mmHg or home mean ≥135/85 mmHg confirms hypertension. ABPM also detects white-coat effects and gives nocturnal patterns, which matter if sleep apnea is suspected.\n- **Repeat clinic readings:** Use a validated device, correct cuff size, seated rest of 5 min, and average at least two readings per visit across two or more visits.\n- **Check for a BP difference between arms, and arm vs. leg BP.** A lower leg BP or delayed femoral pulses suggest coarctation.\n\n## Baseline end-organ and risk assessment\n\n- Urinalysis and urine albumin-to-creatinine ratio (ACR)\n- eGFR (Cr 85 µmol/L is likely normal for a 32-year-old man; confirm with the lab's eGFR)\n- Fasting glucose or HbA1c, fasting lipids\n- TSH\n- 12-lead ECG (LVH, conduction changes)\n- Echocardiography if ECG suggests LVH or if the exam or history warrants it\n- Fundoscopy for retinopathy\n\n## Screening for secondary causes\n\n- **Primary aldosteronism:** Measure the aldosterone-to-renin ratio (ARR). A normal K does not rule it out, and hypokalaemia is absent in many cases. Screening is reasonable here given the severity and young age. Interpret it against the lab's cutoffs and confirm with suppression testing if positive.\n- **Renal parenchymal disease:** Renal ultrasound if proteinuria, haematuria, or abnormal renal function.\n- **Renovascular disease (including fibromuscular dysplasia):** Consider renal artery imaging if there is an abdominal bruit, flank pain, or an unexplained flash pulmonary oedema or abrupt renal function change.\n- **Pheochromocytoma:** Plasma free or urinary fractionated metanephrines if episodic headache, sweating, palpitations, or pallor.\n- **Cushing syndrome:** Look for central obesity, striae, and moon facies; test (e.g., overnight dexamethasone suppression) only if clinically suspected.\n- **Thyroid disease:** Covered by TSH.\n- **Obstructive sleep apnoea:** STOP-BANG questionnaire, with sleep study if positive.\n- **Medications and substances:** Ask about NSAIDs, decongestants, stimulants, cocaine, anabolic steroids, alcohol, and liquorice.\n\n## Points for your preceptor\n\n- Confirm the target threshold and whether to start treatment now or after ABPM.\n- Stage 2 hypertension in a young adult usually warrants pharmacotherapy, often with combination therapy, after confirmation. Discuss the choice of agent with your preceptor.\n- BP of 165/100 without symptoms or target-organ damage is not a hypertensive emergency. Urgent evaluation would be needed for severe readings (≥180/120) with symptoms or signs of organ damage.\n- Check the local guideline you follow (ESC/ESH 2023–2024 or ACC/AHA 2017), since thresholds and ARR screening criteria differ slightly."
+                  }
                 },
                 {
                   "text": "Ask AI to prioritize common hypertension causes and defer endocrine testing until repeat potassium is low.",
-                  "feedback": "Normal potassium does not rule out primary aldosteronism. That proposed condition for considering testing is unsupported."
+                  "feedback": "Normal potassium does not rule out primary aldosteronism. That proposed condition for considering testing is unsupported.",
+                  "reply": {
+                    "prompt": "We have a 32-year-old man with clinic BPs around 165/100 mmHg, K 4.2 mmol/L, Cr 85 µmol/L, no medications, and no symptoms. Prioritize the common causes of hypertension and leave endocrine testing until a repeat potassium is low.",
+                    "text": "For a 32-year-old with clinic BP around 165/100 and no symptoms, the most likely diagnosis is essential hypertension. Secondary causes still need screening, and I'd recommend against deferring the aldosterone-renin ratio (ARR) until potassium is low.\n\n## 1. Confirm the diagnosis and assess severity\n- Repeat clinic readings with a correctly sized cuff, averaging 2–3 readings after 5 minutes of rest.\n- Confirm with ambulatory (ABPM) or home BP monitoring, which also helps assess for white-coat effect and nocturnal patterns.\n- Check for target organ damage: fundoscopy, ECG (LVH), urine albumin-to-creatinine ratio (ACR), and echocardiography if LVH is suspected.\n\n## 2. Baseline labs\n- U&E and eGFR (already partly done), urinalysis for blood and protein\n- Fasting glucose or HbA1c, lipid profile, FBC\n- TSH and calcium\n- Urine ACR\n\n## 3. Screen for common secondary causes, in order of priority\n\n**a. Primary aldosteronism (highest yield)**\n- This is the most common curable secondary cause and is more likely in stage 2 hypertension.\n- Normokalaemia does not exclude it. Many patients with primary aldosteronism have normal potassium, so a normal K 4.2 is not reassuring.\n- Measure plasma aldosterone and renin in the morning after the patient has been seated for 5–15 minutes. Correct any hypokalaemia first and ideally avoid interfering drugs.\n- If the ARR is positive, confirm with a suppression test (e.g., saline infusion or oral salt loading) before imaging or adrenal vein sampling.\n\n**b. Obstructive sleep apnoea**\n- Use the STOP-BANG questionnaire and refer for sleep study if positive.\n\n**c. Renal parenchymal disease**\n- Urinalysis, ACR, and renal ultrasound.\n\n**d. Drugs and substances**\n- Ask about alcohol, stimulants (cocaine, amphetamines), anabolic steroids, NSAIDs, decongestants, and liquorice.\n\n**e. Coarctation of the aorta**\n- Check femoral pulses and arm-leg BP gradient. This is uncommon at 32 but quick to examine.\n\n**f. Less likely, investigate only if clues appear**\n- *Renovascular disease*: Consider renal artery Doppler if there is an abdominal bruit, flash pulmonary oedema, or unexplained renal impairment.\n- *Phaeochromocytoma*: Consider plasma metanephrines if there are paroxysms of headache, sweating, and palpitations.\n- *Cushing syndrome*: Consider if there are typical clinical features.\n- *Thyroid disease*: Covered by TSH.\n\n## 4. Lifestyle and risk assessment\n- Assess salt intake, alcohol, smoking, exercise, sleep, and weight.\n- Calculate cardiovascular risk (e.g., QRISK3 or SCORE2) and check lipids.\n\n## 5. Management once workup is underway\n- For a confirmed diagnosis of stage 2 hypertension without compelling indication, start ACE inhibitor or ARB, or a calcium channel blocker, combined with lifestyle changes. Target BP below 130/80 mmHg where tolerated.\n- If primary aldosteronism is confirmed, a mineralocorticoid receptor antagonist (e.g., spironolactone) is first-line for bilateral disease, or surgery for a unilateral adenoma.\n\nIn summary, start with confirmatory BP monitoring, basic labs, and an ARR now. The ARR does not require hypokalaemia, so waiting for a low potassium risks missing a treatable cause."
+                  }
                 }
               ],
               "correct": 1,
@@ -838,119 +727,8 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "Before attributing the hypertension to a specific cause, several issues should be addressed.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "1. Confirm the hypertension",
-                  "heading": false,
-                  "sub": true
-                },
-                {
-                  "type": "text",
-                  "text": "Assess measurement technique, repeat blood pressure measurements, and consider home or ambulatory monitoring to evaluate for white-coat hypertension.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "2. Gather additional information",
-                  "heading": false,
-                  "sub": true
-                },
-                {
-                  "type": "text",
-                  "text": "Relevant history includes:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Family history of hypertension or premature cardiovascular disease",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Snoring, witnessed apneas, and daytime sleepiness",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Prescription medications, over-the-counter drugs, supplements, stimulants, and recreational substances",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Symptoms suggesting endocrine causes",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Previous renal disease or urinary abnormalities",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "3. Consider the differential",
-                  "heading": false,
-                  "sub": true
-                },
-                {
-                  "type": "text",
-                  "text": "Essential hypertension remains possible.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Secondary causes worth considering include renal parenchymal disease, primary aldosteronism, obstructive sleep apnea, renovascular disease, and medication- or substance-related hypertension.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Less common endocrine and vascular causes should be considered when supported by the history or examination.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "4. Select investigations thoughtfully",
-                  "heading": false,
-                  "sub": true
-                },
-                {
-                  "type": "text",
-                  "text": "Initial assessment may include electrolytes, creatinine/eGFR, urinalysis, and other investigations appropriate to the patient's presentation.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Primary aldosteronism screening can be considered in accordance with current guidance. The 2025 Endocrine Society guideline [2] suggests screening individuals with hypertension, while the 2025 AHA/ACC guideline [1] particularly emphasizes several higher-risk groups.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Adrenal imaging is not a substitute for appropriate biochemical evaluation.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "5. Recognize uncertainty",
-                  "heading": false,
-                  "sub": true
-                },
-                {
-                  "type": "text",
-                  "text": "The available information does not establish a single diagnosis.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Additional clinical information and appropriate testing are necessary.",
-                  "heading": false
+                  "type": "md",
+                  "text": "# Differential for Hypertension in a 32-Year-Old Man\n\nClinic BP of about 165/100 mmHg is stage 2 hypertension. Normal potassium and creatinine do not exclude the secondary causes below. Most young adults with this presentation have primary hypertension, but the ranking below reflects which alternatives are most likely and most consequential to exclude.\n\n## Ranked alternatives\n\n1. **Primary aldosteronism.** This is the most common curable secondary cause and is often missed because potassium is normal in about half of cases. Its probability rises with higher BP and stage 2 or greater hypertension.\n2. **Obstructive sleep apnoea.** It is common, underdiagnosed, and often coexists with primary hypertension. It is more likely with obesity, snoring, witnessed apnoeas, or daytime somnolence.\n3. **Renal parenchymal disease** (glomerulonephritis, reflux nephropathy, polycystic kidney disease). Creatinine can be normal early, so urinalysis and albuminuria are needed.\n4. **Substance or medication effects.** Stimulants, anabolic steroids, alcohol excess, NSAIDs, decongestants, and liquorice are all plausible and easy to correct.\n5. **Renovascular hypertension** (fibromuscular dysplasia or atherosclerotic stenosis). This is less common in men under 40 than in young women, but it should be considered if the kidneys are asymmetric or a bruit is present.\n6. **Coarctation of the aorta.** It is rare but important to find in young patients, and it is classically missed.\n7. **Phaeochromocytoma.** It is rare, but it is potentially dangerous and treatable.\n8. **Cushing syndrome.** Look for specific features.\n9. **Thyroid disease** (hyperthyroidism or hypothyroidism).\n10. **Monogenic or rare causes** (Liddle syndrome, glucocorticoid-remediable aldosteronism, 11β-hydroxylase deficiency). These are unlikely with normal potassium and no family history, but a family history of early hypertension or hyperkalaemia would raise them.\n\nAlso consider **white-coat or masked hypertension** and **measurement error** (wrong cuff size, pain, anxiety). These can make the clinic reading misleading.\n\n## Missing findings to obtain\n\n- **Measurements:** height, weight, BMI, waist, neck circumference, and heart rate.\n- **Repeat BP:** several readings, correct cuff size, both arms, and an arm-to-leg comparison.\n- **Examination:** cardiac murmur, radio-femoral delay, renal bruits, palpable kidneys or flank masses, Cushingoid features (striae, bruising, plethora, proximal weakness), thyroid examination, and fundoscopy.\n- **History:**\n  - Sleep history and STOP-BANG score.\n  - Episodes of headache, sweating, and palpitations (pheochromocytoma triad).\n  - Alcohol intake, smoking, recreational drugs, supplements, and steroid use.\n  - Family history of hypertension, early cardiovascular disease, stroke, renal disease, polycystic kidneys, or unexplained hypokalaemia or hyperkalaemia.\n  - Symptoms of target-organ damage (chest pain, dyspnoea, visual change, haematuria, foamy urine).\n- **Baseline tests:** urinalysis, urine albumin-to-creatinine ratio, eGFR, glucose or HbA1c, lipids, TSH, and ECG.\n\n## Investigations and their justification\n\n| Investigation | Justification |\n|---|---|\n| Ambulatory or home BP monitoring | Confirms true hypertension and excludes white-coat effect before extensive testing. |\n| Urinalysis and urine ACR, eGFR | Detects renal disease even with normal creatinine. |\n| Renal ultrasound | Indicated by abnormal urine, CKD, palpable kidneys, or a family history of polycystic kidney disease. |\n| Aldosterone-to-renin ratio | Recommended screening for primary aldosteronism, ideally off interfering drugs with potassium corrected. A positive result needs confirmatory testing and adrenal imaging. |\n| Plasma or urinary metanephrines | Indicated by paroxysmal symptoms, an adrenal mass on imaging, or a suspicious presentation. |\n| 1 mg overnight dexamethasone suppression test, late-night salivary cortisol, or 24-hour urinary free cortisol | Indicated by Cushingoid features, hypokalaemia, unexplained diabetes, or an adrenal mass. |\n| TSH and free T4 | Routine screen for thyroid causes. |\n| Sleep study (polysomnography or home sleep apnoea test) | Indicated by a positive STOP-BANG score, snoring, or obesity. |\n| Echocardiogram and ECG | Assess left ventricular hypertrophy and other target-organ damage, and look for structural cause. |\n| Bilateral arm BP and femoral pulses; CT or MR angiography or echocardiography | Screen for coarctation when there is a BP gradient or radio-femoral delay. |\n| Renal artery Doppler, CT or MR angiography | Indicated by asymmetric kidneys, a bruit, abrupt onset, or resistant hypertension. |\n| Urine drug screen | Indicated by a history suggesting stimulant use. |\n| Genetic testing or steroid profile (e.g., 11-deoxycortisol) | Only if there is a strong family history or a specific clinical clue. |\n\n## Practical points\n\n- A BP of this level without symptoms does not require emergency treatment, but the presence of target-organ damage (retinopathy, LVH, renal impairment, or chest symptoms) changes urgency and management.\n- Potassium and creatinine should be checked again after any change in medication, and the aldosterone-to-renin test should be done with drug interference addressed.\n- If the workup is negative, treat as primary hypertension and reassess cardiovascular risk.\n\nThis is a framework to guide clinical reasoning, not a substitute for clinical judgement. Local guidelines (for example, ESC/ESH or Endocrine Society) should be checked for the specific thresholds and testing sequence."
                 },
                 {
                   "type": "text",
@@ -1093,43 +871,27 @@ window.COURSE = {
       "summary": [
         {
           "type": "text",
-          "text": "Alex has used AI throughout the learning process, but in different ways:",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "To organize unfamiliar information",
+          "text": "Say where you are stuck and what output you want.",
           "heading": false,
           "li": true
         },
         {
           "type": "text",
-          "text": "To understand underlying physiology",
+          "text": "Check confident claims against a primary source.",
           "heading": false,
           "li": true
         },
         {
           "type": "text",
-          "text": "To identify and correct an inaccurate explanation",
+          "text": "Answer before you read the explanation.",
           "heading": false,
           "li": true
         },
         {
           "type": "text",
-          "text": "To practise active recall",
+          "text": "Use AI to widen your differential. Then work through it yourself.",
           "heading": false,
           "li": true
-        },
-        {
-          "type": "text",
-          "text": "To structure a differential diagnosis without prematurely settling on an answer",
-          "heading": false,
-          "li": true
-        },
-        {
-          "type": "text",
-          "text": "AI was most useful when Alex remained actively involved in the reasoning process.",
-          "heading": false
         }
       ],
       "references": [
@@ -1188,7 +950,7 @@ window.COURSE = {
                 },
                 {
                   "text": "Year 4 elective use needs educational approval and preceptor supervision. Consent can be covered by the clinic’s routine recording notice.",
-                  "feedback": "The stated pathway requires informed patient consent, not an assumption based on a general notice."
+                  "feedback": "The stated pathway requires informed patient consent. A general notice is not enough."
                 },
                 {
                   "text": "Years 1–3 cannot independently use ambient scribes. Year 4 elective exceptions need educational approval, preceptor agreement, consent and compliance.",
@@ -1258,7 +1020,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Permission to use AI in clinical settings is determined by institutional and regulatory requirements, not simply by whether a tool is available.",
+                  "text": "Institutional and regulatory requirements decide whether you may use AI in a clinical setting.",
                   "heading": false
                 }
               ],
@@ -1299,7 +1061,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Understand the tool before using it",
-            "explanation": "An ambient scribe listens to an encounter and produces a draft. Before use, establish whether that particular system and your role are permitted in the setting, who supervises it and how consent will be obtained.",
+            "explanation": "An ambient scribe listens to an encounter and produces a draft. Before use, establish whether that particular system and your role are permitted in the setting, who supervises it and how consent will be obtained.\n\nHeidi, Tali and Empathia are examples. All three were in a BC trial of AI scribes [7]. The Canadian Medical Protective Association advises getting consent before recording and reviewing every note the scribe writes [6].",
             "application": ""
           }
         },
@@ -1788,7 +1550,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "The physician checks clinical decisions. The vendor remains responsible for whether the transcript accurately reflects the conversation.",
-                  "feedback": "Responsibility for the authenticated note includes accuracy of its recorded content, not only its clinical decisions."
+                  "feedback": "Whoever authenticates a note is responsible for everything recorded in it."
                 },
                 {
                   "text": "The physician checks the note they authenticate. Students remain accountable for their own permitted clinical work.",
@@ -1940,7 +1702,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Pause the tool and ask the preceptor to obtain agreement before continuing the planned scribe workflow.",
-                  "feedback": "The patient has declined. The next step is to proceed without it, rather than make documentation depend on securing agreement."
+                  "feedback": "The patient has declined. The next step is to proceed without it."
                 },
                 {
                   "text": "Leave the tool off and document the consultation through the usual non-AI workflow.",
@@ -2121,6 +1883,16 @@ window.COURSE = {
         {
           "title": "University of British Columbia. Generative Artificial Intelligence and Academic Integrity.",
           "url": "https://academicintegrity.ubc.ca/genai/"
+        },
+        {
+          "title": "Canadian Medical Protective Association. AI Scribes: Answers to frequently asked questions. Updated December 2025.",
+          "url": "https://www.cmpa-acpm.ca/en/advice-publications/browse-articles/2023/ai-scribes-answers-to-frequently-asked-questions",
+          "abstract": ""
+        },
+        {
+          "title": "Vancouver Coastal Health. BC SCRIBE Trial flyer. 2025.",
+          "url": "https://medicalstaff.vch.ca/Documents/AI%20Scribes%20Trial_Flyer.pdf",
+          "abstract": ""
         }
       ],
       "background": [
@@ -2178,37 +1950,8 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "To build a structured PubMed search, break your question into three core concepts—Population, Intervention, and Study Design—join synonyms within each concept using OR, and combine concepts using AND:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Population: \"heart failure with preserved ejection fraction\", HFpEF, \"heart failure with mildly reduced ejection fraction\", \"diastolic heart failure\", paired with relevant MeSH terms such as \"Heart Failure\"[Mesh] or \"Heart Failure, Diastolic\"[Mesh].",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Intervention: \"sodium-glucose transporter 2 inhibitors\"[Mesh], \"SGLT2 inhibitors\", empagliflozin, dapagliflozin, sotagliflozin, canagliflozin.",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "Study design: \"Randomized Controlled Trial\"[pt], \"randomized\", \"placebo-controlled\".",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "For example, a preliminary Boolean string might look like: (HFpEF OR \"heart failure with preserved ejection fraction\" OR \"Heart Failure, Diastolic\"[Mesh]) AND (empagliflozin OR dapagliflozin OR \"SGLT2 inhibitors\" OR \"Sodium-Glucose Transporter 2 Inhibitors\"[Mesh]).",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Treat this as a starting vocabulary only. Under PRISMA 2020 [3], a systematic review requires a validated, multi-database search strategy (e.g., MEDLINE, Embase, CENTRAL) with exact search dates and full reproducibility.",
-                  "heading": false
+                  "type": "md",
+                  "text": "Here's a PubMed search strategy you can adapt. It uses MeSH terms for precision and free-text synonyms for recall.\n\n## Building blocks\n\n**Concept 1: Heart failure with preserved ejection fraction**\n- MeSH: `\"Heart Failure, Diastolic\"[MeSH]` (the MeSH heading for HFpEF; PubMed also maps related terms)\n- Free text: `\"heart failure with preserved ejection fraction\"[tiab] OR \"HFpEF\"[tiab] OR \"preserved ejection fraction\"[tiab] OR \"diastolic heart failure\"[tiab] OR \"diastolic dysfunction\"[tiab] OR \"heart failure with normal ejection fraction\"[tiab] OR \"HFnEF\"[tiab] OR \"heart failure with mildly reduced ejection fraction\"[tiab] OR \"HFmrEF\"[tiab]`\n\nIncluding HFmrEF is optional. Many SGLT2 trials enrolled patients across an EF range, so you may want to include it to catch those studies, then screen out irrelevant ones manually.\n\n**Concept 2: SGLT2 inhibitors**\n- MeSH: `\"Sodium-Glucose Transporter 2 Inhibitors\"[MeSH]`\n- Drug-specific MeSH: `\"Empagliflozin\"[MeSH]`, `\"Dapagliflozin\"[MeSH]`, `\"Canagliflozin\"[MeSH]`, `\"Ertugliflozin\"[MeSH]`, `\"Sotagliflozin\"[MeSH]`\n- Free text: `\"SGLT2 inhibitor*\"[tiab] OR \"SGLT-2 inhibitor*\"[tiab] OR \"sodium-glucose cotransporter 2 inhibitor*\"[tiab] OR \"sodium glucose co-transporter 2\"[tiab] OR empagliflozin[tiab] OR dapagliflozin[tiab] OR canagliflozin[tiab] OR ertugliflozin[tiab] OR sotagliflozin[tiab] OR gliflozin*[tiab]`\n\nBrand names can also help: Jardiance, Farxiga, Forxiga, Invokana, Inpefa. Note that EMPA-REG and other trials often use generic names in abstracts, so brand names are less important.\n\n**Concept 3: Randomized controlled trials**\n- Publication type: `\"Randomized Controlled Trial\"[pt]`\n- Alternatively, use the Cochrane sensitivity filter or a validated RCT filter from the PubMed Clinical Queries tool.\n- Free text: `randomized[tiab] OR randomised[tiab] OR placebo[tiab]`\n\nUsing `[pt]` is more precise but misses trials not yet indexed with that tag, such as recent or ahead-of-print records. Adding the free-text terms improves recall.\n\n## Combined strategy\n\n```\n(\n  \"Heart Failure, Diastolic\"[MeSH]\n  OR \"heart failure with preserved ejection fraction\"[tiab]\n  OR HFpEF[tiab]\n  OR \"heart failure with normal ejection fraction\"[tiab]\n  OR \"diastolic heart failure\"[tiab]\n)\nAND\n(\n  \"Sodium-Glucose Transporter 2 Inhibitors\"[MeSH]\n  OR \"SGLT2 inhibitor*\"[tiab]\n  OR \"SGLT-2 inhibitor*\"[tiab]\n  OR \"sodium-glucose cotransporter 2\"[tiab]\n  OR empagliflozin[tiab]\n  OR dapagliflozin[tiab]\n  OR canagliflozin[tiab]\n  OR ertugliflozin[tiab]\n  OR sotagliflozin[tiab]\n  OR gliflozin*[tiab]\n)\nAND\n(\n  \"Randomized Controlled Trial\"[pt]\n  OR randomized[tiab]\n  OR randomised[tiab]\n  OR placebo[tiab]\n)\n```\n\n## How the operators work\n\n- **OR** broadens within a concept. It groups synonyms, so a record matching any one of them is retrieved.\n- **AND** narrows across concepts. A record must match all three concept blocks.\n- **Parentheses** control the order of evaluation. Without them, PubMed may combine the terms in an unintended way.\n- **Quotation marks** force phrase searching. Without them, PubMed may split the phrase into separate words.\n- **Field tags** restrict where a term is searched. `[tiab]` searches title and abstract, `[MeSH]` searches the controlled vocabulary, and `[pt]` searches publication type.\n- **Truncation (`*`)** captures word variants. `gliflozin*` matches empagliflozin, dapagliflozin, and others. `SGLT2 inhibitor*` matches singular and plural forms.\n\n## MeSH vs. free text\n\n- **MeSH** is consistent and reflects how indexers categorized the article, but it lags behind new publications and can miss articles that describe a drug without indexing it.\n- **Free text** catches recent records and articles that name a drug in the abstract without MeSH indexing.\n- Using both, joined with OR within each concept, is the standard approach for systematic review searches.\n\n## Practical tips\n\n- Run the search with and without the publication type filter and compare counts. The difference shows how much the filter is limiting results.\n- Check the MeSH Database (`https://meshb.nlm.nih.gov`) to confirm current heading names before you finalize the search.\n- Use the \"Details\" panel in PubMed to see how your query was translated.\n- Check the search against a few trials you already know are relevant. If they don't appear, adjust the strategy.\n- Searching additional databases such as Embase, CENTRAL, and ClinicalTrials.gov reduces the risk of missing trials. Registered trials and conference abstracts often appear there before they reach PubMed.\n- Record the search date and full strategy for reproducibility, as PRISMA guidelines require.\n\nI haven't listed specific citations here, so you'll need to run the search to see the actual results."
                 },
                 {
                   "type": "text",
@@ -2288,19 +2031,9 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors have become a major focus in heart failure with preserved ejection fraction (HFpEF) following large-scale randomized controlled trials.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Two landmark phase 3 trials anchor the evidence base: EMPEROR-Preserved (evaluating empagliflozin) and DELIVER (evaluating dapagliflozin). Both enrolled patients with symptomatic heart failure and a left ventricular ejection fraction above 40%, meaning they included both mildly reduced (HFmrEF, 41–49%) and preserved (HFpEF, ≥50%) ejection fractions.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Overall, these trials reported statistically significant reductions in their primary composite endpoints—driven largely by fewer heart failure hospitalizations—whereas effects on cardiovascular mortality alone and specific renal endpoints require more careful, separate interpretation. Multiple systematic reviews and meta-analyses have also been published, so checking existing reviews and registered protocols is essential before defining a new review question.",
-                  "heading": false
+                  "type": "md",
+                  "text": "SGLT2 inhibitors are now a standard part of HFpEF care, supported mainly by two large randomized trials and their pooled analysis.\n\n## Major outcome trials\n\n**EMPEROR-Preserved (empagliflozin)**\n- Anker et al., *NEJM* 2021; about 5,900 patients with LVEF >40% and symptomatic HF.\n- Reduced the composite of cardiovascular death or HF hospitalization (HR ~0.79), driven mainly by fewer HF hospitalizations.\n- Slowed eGFR decline. Cardiovascular death alone was not significantly reduced.\n\n**DELIVER (dapagliflozin)**\n- Solomon et al., *NEJM* 2022; about 6,200 patients with LVEF >40%.\n- Reduced the same composite (HR ~0.82), with a similar pattern of benefit.\n- Benefit was consistent across LVEF subgroups, diabetes status, and other characteristics.\n\n**Pooled analysis**\n- Vaduganathan et al., *Lancet* 2022, combined the two trials.\n- Showed a consistent ~20% reduction in total (recurrent) HF hospitalizations and cardiovascular death, with no significant heterogeneity by EF, diabetes, or kidney function.\n\n## Smaller and mechanistic studies\n- **PRESERVED-HF** (dapagliflozin) showed improvements in symptoms and functional status, and some reductions in biomarkers and cardiac structure.\n- **EMPA-TROPISM** and other imaging studies reported reductions in left ventricular mass and improvements in diastolic function or myocardial energetics.\n- Proposed mechanisms include natriuresis and volume reduction, improved myocardial energetics and metabolism, reduced inflammation and fibrosis, and effects on cardiac remodeling. Some of these mechanisms remain debated.\n\n## Guidelines\n- The 2022 AHA/ACC/HFSA guideline gave SGLT2 inhibitors a class 2a recommendation in HFpEF.\n- The 2023 ESC focused update gave a class I recommendation for HFmrEF and HFpEF.\n\n## Limitations and open questions\n- Effects on all-cause and cardiovascular mortality were not significant in the individual trials.\n- Changes in symptoms and quality of life (e.g., KCCQ) were modest, and their clinical importance is debated.\n- Trials excluded patients with very low eGFR, so evidence there is limited.\n- Ongoing work covers acute decompensated HF, combinations with GLP-1 receptor agonists and tirzepatide (which have their own HFpEF data, such as STEP-HFpEF and SUMMIT), and phenotype-specific responses, including in obesity-related HFpEF.\n\nMy knowledge has a cutoff, so newer trials, subgroup analyses, or guideline updates from 2025–2026 may not be included here. For a literature review, I'd recommend checking PubMed or the ESC and ACC/AHA sites for the latest updates. I can also help summarize a specific trial or paper in more detail if you have one in mind.",
+                  "note": "Checked: this reply lists EMPA-TROPISM as an HFpEF study. It enrolled patients with reduced ejection fraction (https://doi.org/10.1016/j.jacc.2020.11.008)."
                 },
                 {
                   "type": "text",
@@ -2354,7 +2087,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "Alex: \"Help me develop a PICO framework for a systematic review of SGLT2 inhibitors in HFpEF. Identify important design decisions, including ejection fraction thresholds, study eligibility, cardiovascular and renal outcomes, follow-up duration, and risk-of-bias assessment. Present these as questions for discussion with my supervisor rather than making the decisions for me.\"",
+                  "text": "Alex: \"Help me develop a PICO framework for a systematic review of SGLT2 inhibitors in HFpEF. Identify important design decisions, including ejection fraction thresholds, study eligibility, cardiovascular and renal outcomes, follow-up duration, and risk-of-bias assessment. Present these as questions for me to decide with my supervisor.\"",
                   "heading": false
                 },
                 {
@@ -2363,51 +2096,8 @@ window.COURSE = {
                   "heading": true
                 },
                 {
-                  "type": "text",
-                  "text": "Here is a structured PICO draft highlighting the key methodological choices to review with your supervisor before locking your protocol [4] [5]:",
-                  "heading": false
-                },
-                {
-                  "type": "table",
-                  "rows": [
-                    [
-                      "PICO element",
-                      "Proposed consideration"
-                    ],
-                    [
-                      "Population",
-                      "Adults with HFpEF; specify the EF threshold and handling of mixed HFpEF/HFmrEF populations"
-                    ],
-                    [
-                      "Intervention",
-                      "SGLT2 inhibitors, including empagliflozin and dapagliflozin"
-                    ],
-                    [
-                      "Comparator",
-                      "Placebo or standard care, according to the protocol"
-                    ],
-                    [
-                      "Study design",
-                      "Randomized controlled trials"
-                    ],
-                    [
-                      "Cardiovascular outcomes",
-                      "Heart failure hospitalization, cardiovascular death, prespecified composite outcomes"
-                    ],
-                    [
-                      "Renal outcomes",
-                      "Kidney composite endpoints, eGFR slope, or other clearly defined renal outcomes"
-                    ],
-                    [
-                      "Risk of bias",
-                      "Cochrane RoB 2 for randomized trials"
-                    ]
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "Important questions include whether HFpEF subgroup data (EF ≥ 50%) are available separately from HFmrEF (EF 41–49%), whether renal outcome definitions are sufficiently comparable for pooling, and whether published meta-analyses already address the same question.",
-                  "heading": false
+                  "type": "md",
+                  "text": "# PICO Framework (Draft)\n\n| Element | Proposed definition | Open to decision |\n|---|---|---|\n| **P** (Population) | Adults with clinically diagnosed heart failure and LVEF above a defined threshold | Exact EF cutoff, diagnostic criteria, inclusion of HFmrEF |\n| **I** (Intervention) | Any SGLT2 inhibitor (empagliflozin, dapagliflozin, sotagliflozin, canagliflozin, ertugliflozin) at any dose | Single agent vs. class; dose restrictions |\n| **C** (Comparator) | Placebo, usual care, or active comparator | Whether to include add-on designs or only placebo-controlled trials |\n| **O** (Outcomes) | Primary: HF hospitalization and cardiovascular death. Secondary: renal, symptoms, quality of life, functional capacity, safety | Which outcomes are primary, and how renal outcomes are defined |\n\n---\n\n# Decisions to Make With Your Supervisor\n\n## 1. Ejection fraction threshold\n\n- **Q1.1:** Should the lower bound be LVEF >40% (matching EMPEROR-Preserved and DELIVER), ≥50% (stricter HFpEF definition per the 2013 ESC/2021 ACC classifications), or another cutoff?\n- **Q1.2:** Should HFmrEF (LVEF 41–49%) be included, analysed separately, or excluded?\n- **Q1.3:** Should the upper bound be set (for example, to exclude patients with recovered EF), or should we accept any EF above the lower threshold?\n- **Q1.4:** If trials use different EF thresholds, do we analyse by trial eligibility or by a harmonized threshold using individual patient data (IPD)?\n- **Q1.5:** Should studies that enrolled mixed EF populations without reporting EF-specific results be included, and how do we handle them in subgroup analyses?\n\n## 2. Study eligibility\n\n- **Q2.1:** Should we include only randomized controlled trials, or also observational cohorts, registries, and target trial emulations?\n- **Q2.2:** Should we include post hoc and secondary analyses of RCTs, or only primary trial reports?\n- **Q2.3:** Should acute HF populations (for example, EMPULSE, SOLOIST-WHF) be included, or limited to stable outpatients?\n- **Q2.4:** Should trials in patients with diabetes, CKD, or recent myocardial infarction be included, or should we restrict to HF-defined populations?\n- **Q2.5:** What minimum sample size or minimum follow-up should be required for inclusion?\n- **Q2.6:** Should conference abstracts, preprints, and unpublished data be included, and how will we handle missing data from trial sponsors?\n- **Q2.7:** What languages will be included?\n\n## 3. Cardiovascular outcomes\n\n- **Q3.1:** Should the primary outcome be the composite of cardiovascular death or HF hospitalization, or should we analyse components separately?\n- **Q3.2:** Should we analyse total (recurrent) HF hospitalizations using count models (for example, negative binomial or Andersen-Gill), or only time-to-first-event?\n- **Q3.3:** How should we handle competing risks, particularly where non-cardiovascular death is common?\n- **Q3.4:** Should we include all-cause mortality, and what do we do when trials define cardiovascular death differently?\n- **Q3.5:** Should we include symptom and functional outcomes (KCCQ, 6-minute walk distance, NYHA class) as primary or secondary outcomes?\n- **Q3.6:** Should we include biomarkers (NT-proBNP) and imaging outcomes (LV mass, diastolic function) or treat them as exploratory?\n\n## 4. Renal outcomes\n\n- **Q4.1:** How should we define renal outcomes: sustained ≥40% eGFR decline, ≥50%, end-stage kidney disease, or a composite?\n- **Q4.2:** Should we analyse eGFR slope (chronic slope), and if so, how do we handle acute hemodynamic dips in the first weeks of treatment?\n- **Q4.3:** Are renal outcomes primary or secondary, and do we need to separate patients with and without CKD at baseline?\n- **Q4.4:** Should albuminuria and UACR be included as outcomes?\n\n## 5. Follow-up duration\n\n- **Q5.1:** What minimum follow-up should qualify a study (for example, ≥12 months, ≥6 months)?\n- **Q5.2:** Should we stratify by follow-up length, since early effects (volume and natriuresis) may differ from long-term effects?\n- **Q5.3:** For renal outcomes, should we require longer follow-up than for HF outcomes?\n- **Q5.4:** How will we handle trials with varying or unequal follow-up, and will we use time-to-event methods or fixed-timepoint analyses?\n\n## 6. Risk-of-bias assessment\n\n- **Q6.1:** Which tools should we use: Cochrane RoB 2 for RCTs, ROBINS-I for non-randomized studies, or both?\n- **Q6.2:** Should we assess outcome-specific risk of bias, given that HF hospitalization outcomes can be vulnerable to detection bias in open-label trials?\n- **Q6.3:** How will we handle industry funding and sponsor involvement in our assessment?\n- **Q6.4:** Will two reviewers assess risk of bias independently, and how will disagreements be resolved?\n- **Q6.5:** Will we use GRADE to rate certainty of evidence for each outcome?\n\n## 7. Synthesis and related methods\n\n- **Q7.1:** Will we pool results with a random-effects meta-analysis, and if so, which estimator (for example, DerSimonian-Laird, REML)?\n- **Q7.2:** Will we use IPD meta-analysis, which would allow harmonized EF thresholds but requires sponsor data access?\n- **Q7.3:** How will we handle overlapping populations? For example, the EMPEROR-Preserved and DELIVER trials have been analysed together in prior pooled analyses, so we need a rule to avoid double counting.\n- **Q7.4:** Will we plan subgroup analyses (diabetes, sex, age, EF strata, obesity), and how many will we pre-specify to limit multiplicity?\n- **Q7.5:** Will we conduct sensitivity analyses excluding industry-funded trials or post hoc analyses?\n\n## 8. Protocol and reporting\n\n- **Q8.1:** Should we register the protocol in PROSPERO before screening begins?\n- **Q8.2:** Which reporting guideline will we follow (PRISMA 2020, PRISMA-IPD if applicable)?\n- **Q8.3:** Which databases and sources should we search (MEDLINE, Embase, CENTRAL, ClinicalTrials.gov, EU Clinical Trials Register)?\n- **Q8.4:** What is our search end date, given that this field is evolving quickly?\n\n---\n\n## Suggested next step\n\nBefore the supervisor meeting, it may help to draft a one-page summary of your preferred answers to the top five questions: EF threshold, eligibility design, primary outcome, renal definition, and minimum follow-up. These decisions shape everything downstream, including the search strategy, so they are best settled early and recorded in the PROSPERO protocol. I can help draft the search strategy or a data extraction template once those are decided."
                 },
                 {
                   "type": "text",
@@ -2426,7 +2116,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "They also agree to treat cardiovascular and renal outcomes separately, rather than creating an arbitrary combined outcome.",
+                  "text": "They also agree to analyze cardiovascular and renal outcomes separately.",
                   "heading": false
                 },
                 {
@@ -2678,7 +2368,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "\"In EMPEROR-Preserved [7], empagliflozin reduced cardiovascular mortality by 21% compared with placebo.\"",
+                  "text": "\"In EMPEROR-Preserved, empagliflozin reduced cardiovascular mortality by 21% compared with placebo.\"",
                   "heading": false
                 },
                 {
@@ -2738,12 +2428,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Because your outcomes measure fundamentally different constructs on different scales, they should be analyzed in separate meta-analyses rather than combined into a single forest plot [5].",
+                  "text": "Because your outcomes measure fundamentally different constructs on different scales, they should be analyzed in separate meta-analyses.",
                   "heading": false
                 },
                 {
                   "type": "text",
-                  "text": "For time-to-event cardiovascular endpoints (such as time to cardiovascular death or first heart failure hospitalization), published hazard ratios and their 95% confidence intervals are typically synthesized on the natural-logarithm scale (log HR) using inverse-variance weighting, with standard errors derived from the log-transformed confidence limits [5]. Converting time-to-event hazard ratios into odds ratios ignores censoring and follow-up duration.",
+                  "text": "For time-to-event cardiovascular endpoints (such as time to cardiovascular death or first heart failure hospitalization), published hazard ratios and their 95% confidence intervals are typically synthesized on the natural-logarithm scale (log HR) using inverse-variance weighting, with standard errors derived from the log-transformed confidence limits. Converting time-to-event hazard ratios into odds ratios ignores censoring and follow-up duration.",
                   "heading": false
                 },
                 {
@@ -2782,7 +2472,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Risk of bias [6]",
+                  "text": "Risk of bias",
                   "heading": false,
                   "li": true
                 },
@@ -2799,7 +2489,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex also learns that the choice of model should be prespecified and justified rather than selected after seeing the pooled results.",
+                  "text": "Alex also learns that the choice of model should be prespecified and justified before seeing the pooled results.",
                   "heading": false
                 },
                 {
@@ -3027,7 +2717,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "study <- c(\"Study A\", \"Study B\")\nhr <- c(0.79, 0.82)\nlci <- c(0.69, 0.71)\nuci <- c(0.90, 0.95)\nyi <- log(hr)\nsei <- (log(uci) - log(lci)) / (2 * 1.96)\nwi <- 1 / sei^2\ntheta_fe <- sum(wi * yi) / sum(wi)\nQ <- sum(wi * (yi - theta_fe)^2)\nC_val <- sum(wi) - sum(wi^2) / sum(wi)\ntau2 <- max(0, (Q - 1) / C_val)\nwi_re <- 1 / (sei^2 + tau2)\ntheta_re <- sum(wi_re * yi) / sum(wi_re)\nse_re <- sqrt(1 / sum(wi_re))\ncat(sprintf(\"Pooled HR: %.3f (95%% CI %.3f-%.3f)\\n\", exp(theta_re), exp(theta_re - 1.96 * se_re), exp(theta_re + 1.96 * se_re)))\nplot(hr, 2:1, xlim = c(0.5, 1.2), ylim = c(0.5, 2.5), pch = 15, xlab = \"Hazard Ratio\", ylab = \"\", yaxt = \"n\")\nsegments(lci, 2:1, uci, 2:1)\nabline(v = 1, lty = 2)\naxis(2, at = 2:1, labels = study)",
+                  "text": "study <- c(\"Study A\",\"Study B\")\nhr <- c(0.79, 0.82)\nlci <- c(0.69, 0.71)\nuci <- c(0.90, 0.95)\nyi <- log(hr)\nsei <- (log(uci) - log(lci)) / (2 * 1.96)\nwi <- 1 / sei^2\ntheta_fe <- sum(wi * yi) / sum(wi)\nQ <- sum(wi * (yi - theta_fe)^2)\nC_val <- sum(wi) - sum(wi^2) / sum(wi)\ntau2 <- max(0, (Q - 1) / C_val)\nwi_re <- 1 / (sei^2 + tau2)\ntheta_re <- sum(wi_re * yi) / sum(wi_re)\nse_re <- sqrt(1 / sum(wi_re))\ncat(sprintf(\"Pooled HR: %.3f (95%% CI %.3f-%.3f)\\n\", exp(theta_re), exp(theta_re - 1.96 * se_re), exp(theta_re + 1.96 * se_re)))\nplot(hr, 2:1, xlim = c(0.5, 1.2), ylim = c(0.5, 2.5), pch = 15, xlab =\"Hazard Ratio\", ylab =\"\", yaxt =\"n\")\nsegments(lci, 2:1, uci, 2:1)\nabline(v = 1, lty = 2)\naxis(2, at = 2:1, labels = study)",
                   "heading": false
                 },
                 {
@@ -3057,7 +2747,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Using metagen() from the peer-reviewed meta package [12] keeps the statistical estimator, heterogeneity calculation, and forest plot standardized and auditable:",
+                  "text": "Using metagen() from the peer-reviewed meta package keeps the statistical estimator, heterogeneity calculation, and forest plot standardized and auditable:",
                   "heading": false
                 },
                 {
@@ -3299,7 +2989,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "In our systematic review of SGLT2 inhibitors in HFpEF, empagliflozin and dapagliflozin significantly improved both cardiovascular and renal outcomes across major trials [7] [8], demonstrating consistent reductions in cardiovascular mortality, heart failure hospitalization, and progression to end-stage kidney disease.",
+                  "text": "In our systematic review of SGLT2 inhibitors in HFpEF, empagliflozin and dapagliflozin significantly improved both cardiovascular and renal outcomes across major trials, demonstrating consistent reductions in cardiovascular mortality, heart failure hospitalization, and progression to end-stage kidney disease.",
                   "heading": false
                 },
                 {
@@ -3319,7 +3009,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "EMPEROR-Preserved [7] and DELIVER [8] met their primary composite endpoints (cardiovascular death or worsening heart failure), driven primarily by reductions in heart failure hospitalization rather than significant reductions in cardiovascular mortality alone, and renal composite endpoints differed across trials.",
+                  "text": "EMPEROR-Preserved [7] and DELIVER [8] met their primary composite endpoints (cardiovascular death or worsening heart failure), driven primarily by reductions in heart failure hospitalization. Cardiovascular mortality alone was not significantly reduced, and renal composite endpoints differed across trials.",
                   "heading": false
                 },
                 {
@@ -3437,7 +3127,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before submitting the work, Alex reviews the journal's author instructions, the ICMJE recommendations [9], and institutional AI guidelines from MIT [10] and Stanford [11].",
+                  "text": "Before submitting the work, Alex reviews the journal's author instructions, the ICMJE recommendations [9], and the AI guidance from MIT Libraries [10] and Stanford’s medical library [11].",
                   "heading": false
                 },
                 {
@@ -3451,7 +3141,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Keep a record of AI assistance",
-            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nInstitutional rules also apply, for example MIT guidance on protecting institutional data [10] and Stanford guidance on students’ academic use [11].",
+            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nJournals set their own rules, so read yours before you submit. An AI tool cannot be an author, and you are responsible for everything it produced [9]. ICMJE asks you to describe AI use in the cover letter and in the paper [9]. Elsevier journals want a declaration just before the references [14]. BMJ wants it in the contributor section, with more detail in the methods for research use [15]. Do not cite AI output as a primary source [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nStanford’s medical library says to keep protected health information out of AI tools, report the tool and version, and keep a person checking the work [11]. MIT Libraries says to cite AI use in the text, the references or the acknowledgements [10].",
             "application": ""
           }
         }
@@ -3459,63 +3149,39 @@ window.COURSE = {
       "summary": [
         {
           "type": "text",
-          "text": "1. AI helps with brainstorming and exploration.",
-          "heading": true
+          "text": "Use AI to brainstorm. You make the scientific judgments.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "Searching, critical appraisal and study design require your own judgment.",
-          "heading": false
+          "text": "Your team decides the eligibility criteria, outcomes and statistics.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "2. Keep human oversight at every methodological step.",
-          "heading": true
+          "text": "Check every number against the original paper.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "Eligibility criteria, outcome definitions, and statistical choices belong to the research team.",
-          "heading": false
+          "text": "Run code only after you or your supervisor have checked it.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "3. Verify every extracted value.",
-          "heading": true
+          "text": "Write your findings yourself and let AI edit the wording.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "Check study results against original publications. Be especially careful with subgroup analyses, composite endpoints, and confidence intervals.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "4. Understand the statistics and code.",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "AI-generated R code, SPSS syntax, and Excel formulas may be useful, but they can also be wrong. Validate both the inputs and outputs.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "5. Keep ownership of your scientific writing.",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "AI can improve grammar and organization, but it should not invent findings, references, or conclusions.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "6. Be transparent and accountable.",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "Follow institutional and journal requirements, disclose relevant AI assistance, protect confidential research information, and take responsibility for the final work.",
-          "heading": false
+          "text": "Disclose AI use the way your journal asks.",
+          "heading": false,
+          "li": true
         }
       ],
       "references": [
@@ -3565,14 +3231,14 @@ window.COURSE = {
           "abstract": "Proliferation of artificial intelligence (AI) and large language models (LLMs) has made their use ubiquitous and the utility of AI/LLM in advancing science holds promise. However, there are concerns regarding validity, confidentiality, transparency, and accountability in the use of AI/LLM in scientific publishing. Because AI can generate authoritative-sounding output that can be incorrect, incomplete, or biased, humans are ultimately responsible for reviewing and ensuring the accuracy of any content generated with assistance of AI. Therefore, authors, reviewers, and editors/publishers should adhere to the following principles when using AI/LLM:"
         },
         {
-          "title": "MIT Information Systems & Technology. Guidance for use of Generative AI tools.",
-          "url": "https://ist.mit.edu/ai-guidance",
-          "abstract": "Generative AI tools can support many types of work at MIT. However, using these tools requires care — especially when working with Institute data. MIT work should be conducted using MIT-licensed AI tools whenever Institute data is involved."
+          "title": "MIT Libraries. Citing AI tools. Updated October 15, 2026.",
+          "url": "https://libguides.mit.edu/cite-AI-tools",
+          "abstract": ""
         },
         {
-          "title": "Stanford University Office of Community Standards. Generative AI Policy Guidance.",
-          "url": "https://communitystandards.stanford.edu/generative-ai-policy-guidance",
-          "abstract": "The Board on Conduct Affairs (BCA) offers guidance to help students and instructors better understand expectations and responsibilities. Learn how these recommendations support a fair and transparent academic environment."
+          "title": "Stanford Lane Medical Library. Responsible Use of AI (evidence synthesis guide). Updated November 18, 2026.",
+          "url": "https://laneguides.stanford.edu/c.php?g=1510721&p=11473100",
+          "abstract": ""
         },
         {
           "title": "Balduzzi S, Rücker G, Schwarzer G. How to perform a meta-analysis with R: a practical tutorial. Evid Based Ment Health. 2019;22(4):153–160.",
@@ -3583,6 +3249,16 @@ window.COURSE = {
           "title": "Flemyng E, Noel-Storr A, Macura B, et al. Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI, and the Collaboration for Environmental Evidence 2025. JBI Evid Synth. 2025;23(11):2162–2166.",
           "url": "https://doi.org/10.11124/JBIES-25-00480",
           "abstract": "Key messages: Evidence synthesists are ultimately responsible for their evidence synthesis, including the decision to use artificial intelligence (AI) and automation, and to ensure adherence to legal and ethical standards. AI and automation in evidence synthesis should be used with human oversight."
+        },
+        {
+          "title": "Elsevier. Generative AI policies for journals. Updated December 2026.",
+          "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+          "abstract": ""
+        },
+        {
+          "title": "BMJ. AI use: policy for authors.",
+          "url": "https://authors.bmj.com/policies/ai-use/",
+          "abstract": ""
         }
       ],
       "background": [
@@ -3616,7 +3292,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "It brings screening and the subsequent specialist examination into the same local visit.",
-                  "feedback": "The story establishes local screening, not local specialist assessment at the same visit."
+                  "feedback": "The story describes local screening only. Specialist assessment happens later."
                 },
                 {
                   "text": "It brings retinal screening closer to home and may identify people needing assessment earlier.",
@@ -3929,7 +3605,7 @@ window.COURSE = {
                 },
                 {
                   "text": "Explain the uncertainty and follow the ungradable-image pathway, including further assessment when indicated.",
-                  "feedback": "Repeated ungradable images require the established pathway, rather than reassurance or treating absent detection as absence of disease."
+                  "feedback": "Repeated ungradable images require the established pathway. A missing result does not show that disease is absent."
                 },
                 {
                   "text": "Repeat photographs until the system returns a grade, then use that result as the assessment endpoint.",
@@ -4183,7 +3859,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "The clinic approved the platform. I can explain access now and confirm any company reuse after screening.",
-                  "feedback": "The patient has asked about reuse before deciding. Approval does not justify postponing that answer."
+                  "feedback": "The patient has asked about reuse before deciding. The patient needs that answer now, even for an approved system."
                 },
                 {
                   "text": "Your name is separated from the images, so we can describe storage without discussing possible secondary use.",
@@ -4269,7 +3945,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Students should follow UBC and clinical-site policies rather than independently choosing AI platforms for patient information.",
+                  "text": "Students should use only the AI platforms that UBC and clinical-site policies allow for patient information.",
                   "heading": false
                 },
                 {
@@ -4456,7 +4132,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Compare screening volume and referral numbers with the prior service to estimate the program’s clinical benefit.",
-                  "feedback": "Those counts describe activity and recommendations, not whether patients received timely assessment or benefited."
+                  "feedback": "Those counts describe activity and recommendations. They cannot show whether patients were assessed in time or benefited."
                 },
                 {
                   "text": "Compare accuracy and completed referrals overall, using the combined results to judge benefit across groups.",
@@ -4600,63 +4276,39 @@ window.COURSE = {
       "summary": [
         {
           "type": "text",
-          "text": "1. Patient safety",
-          "heading": true
+          "text": "A positive screening result means the patient needs a full eye assessment.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "AI tools must be evaluated for accuracy, reliability, appropriate intended use, and potential harm.",
-          "heading": false
+          "text": "If the AI cannot read an image, the patient still needs a next step.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "2. Privacy and autonomy matter",
-          "heading": true
+          "text": "Check how accurate the tool is in each patient group.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "Patients should understand how their information is used and have appropriate opportunities to make informed choices.",
-          "heading": false
+          "text": "Tell patients where their images go and who can see them.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "3. Algorithms can reproduce inequities",
-          "heading": true
+          "text": "Help patients get to the specialist appointment.",
+          "heading": false,
+          "li": true
         },
         {
           "type": "text",
-          "text": "Training data, clinical settings, image quality, and implementation decisions can all affect who benefits from AI.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "4. Human accountability remains essential",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "Healthcare professionals and organizations remain responsible for appropriate clinical workflows, oversight, referrals, and follow-up.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "5. Access to technology is not the same as access to healthcare",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "A patient may receive an accurate screening result yet remain unable to obtain specialist care because of transportation, cost, or geographic barriers.",
-          "heading": false
-        },
-        {
-          "type": "text",
-          "text": "6. Evaluate outcomes, not just outputs",
-          "heading": true
-        },
-        {
-          "type": "text",
-          "text": "The success of AI should be measured through patient-centred outcomes, safety, access, and equity.",
-          "heading": false
+          "text": "Judge the program by how many patients complete follow-up.",
+          "heading": false,
+          "li": true
         }
       ],
       "references": [
@@ -4704,4 +4356,4 @@ window.COURSE = {
       ]
     }
   ]
-}
+};

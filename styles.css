@@ -818,3 +818,14 @@ th,td { vertical-align:top; }
  .note-review>.encounter .chat-history-wrap { flex:1 1 0; min-height:0; }
  .note-review>.encounter .chat-history { position:absolute; inset:0; max-height:none; }
 }
+
+/* Real chatbot replies */
+.md h4{margin:1rem 0 .4rem;font-size:1rem}
+.md hr{border:0;border-top:1px solid var(--line);margin:1rem 0}
+.md li.md-sub{margin-left:1.2rem}
+.md code{overflow-wrap:anywhere}
+.model-note{color:var(--muted);font-size:.85rem}
+.reply-check{border-left:3px solid var(--border);padding-left:.75rem;overflow-wrap:anywhere}
+.prompt-reply{margin-top:.75rem}
+.prompt-reply summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.4rem}
+.prompt-reply .md{max-height:28rem;overflow:auto}
