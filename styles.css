@@ -811,3 +811,4 @@ th,td { vertical-align:top; }
 @media(min-width:1060px){ .note-review,.compare { width:996px; margin-left:calc(50% - 498px); } }
 
 .inline-icon { vertical-align:-3px; margin-left:2px; }
+.text-button.is-done { visibility:hidden; }

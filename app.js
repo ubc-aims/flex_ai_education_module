@@ -182,8 +182,10 @@ function noteSentenceHtml(segs,q){
  }).join(' ')}</p>`;
 }
 function noteHead(q){
+ return `<div class="note-task decision" tabindex="-1"><h2>${esc(q.question)}</h2><p>Tap or drag over a sentence in the draft to highlight it. Do it again to remove it.</p></div>`;
+}
+function noteResult(q){
  const ans=answers[q.id];
- if(ans===undefined)return `<div class="note-task decision" tabindex="-1"><h2>${esc(q.question)}</h2><p>Tap or drag over a sentence in the draft to highlight it. Do it again to remove it.</p></div>`;
  const caught=ans.filter(i=>q.correct.includes(i)).length,wrong=ans.length-caught,right=caught===q.correct.length&&!wrong;
  return `<div class="result ${right?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${right?'Correct':'Incorrect'}</h2><p>You caught ${caught} of ${q.correct.length} errors${wrong?` and highlighted ${wrong} accurate ${wrong===1?'sentence':'sentences'}`:''}. The explanations are in the note.</p></div>`;
 }
@@ -197,7 +199,7 @@ function noteReview(q){
  }).join('');
  const interactive=q&&q.multi&&answers[q.id]===undefined;
  const bar=interactive?noteBar(q):'';
- const check=interactive?`<button type="button" class="primary note-check" data-action="submit-note">${icon(ICONS.check)}<span>Check my review</span></button>`:'';
+ const check=interactive?`<button type="button" class="primary note-check" data-action="submit-note">${icon(ICONS.check)}<span>Check my review</span></button>`:q&&q.multi?noteResult(q):'';
  const views=`<div class="note-views" role="group" aria-label="Show"><button type="button" data-action="note-view" data-value="note" aria-pressed="true">Draft note</button><button type="button" data-action="note-view" data-value="transcript" aria-pressed="false">Transcript</button></div>`;
  return `${q?noteHead(q):''}${views}<div class="note-review"><section class="clinical-note"><h2>AI-generated draft note</h2>${bar}<div class="clinical-note-editor${interactive?` is-editable${noteTool==='erase'?' is-erasing':''}`:''}">${noteHtml}</div>${check}</section><section class="encounter"><h2>Encounter transcript</h2>${fullScene(all.slice(a+1,b))}</section></div>`;
 }
@@ -403,11 +405,16 @@ function lesson(m,sceneIndex,qIndex){
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
  const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)&&qIndex===0?evidence(m,s,sceneIndex,q):'';
  const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:storyHtml(q?q.before:s.reading);
- return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision <svg class="inline-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg></button>':''}</div>${story}${visual}</section>`:''}${answered&&q.multi?noteReview(q):''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
+ return `<h1>${esc(s.title)}</h1>${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button'+(answered?' is-done':'')+'" data-action="decision">Go to your decision <svg class="inline-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg></button>':''}</div>${story}${visual}</section>${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
 }
 function finish(m){return `<h1>What Alex learned</h1><div class="closing">${textBlocks(m.summary)}</div><div class="actions">${button('Review this module','go',m.id)}${modules.indexOf(m)<modules.length-1?button('Next module','go',modules[modules.indexOf(m)+1].id,true):''}</div>`;}
 function sources(m){return `<h1>Sources & about</h1><p>Made by Karanvir Gill, Arvin Zaker and Luka Vukovic.</p><p>Supervisors: Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc).</p><h2>Foundational curriculum literature</h2><section class="reference"><a href="https://doi.org/10.1038/s41746-024-01307-1" target="_blank" rel="noopener noreferrer">Singla R, Pupic N, Ghaffarizadeh SA, Kim C, Hu R, Forster BB, Hacihaliloglu I. Developing a Canadian artificial intelligence medical curriculum using a Delphi study. NPJ Digit Med. 2024;7:323.</a><p class="ref-note">Three survey rounds with 18 Canadian experts rated 82 of 107 proposed competencies essential, across ethics, law, theory, application, communication, collaboration and quality improvement.</p></section><section class="reference"><a href="https://doi.org/10.1038/s43856-022-00125-4" target="_blank" rel="noopener noreferrer">Hu R, Fan KY, Pandey P, Hu Z, Yau O, Teng M, Wang P, Li T, Ashraf M, Singla R. Insights from teaching artificial intelligence to medical students in Canada. Commun Med (Lond). 2022;2:63.</a><p class="ref-note">Reports a workshop series for three cohorts of medical students and recommends core competencies, AI case studies, experiential learning and multidisciplinary participants.</p></section><h2>${esc(m.label)} references</h2>${m.references.map((r,i)=>`<section class="reference"><span class="ref-num">[${i+1}]</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></section>`).join('')}${m.id==='education'?'<p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener noreferrer">Endocrine Society official guideline recommendations</a></p>':''}<div class="actions">${button('Back to module','go',m.id)}</div>`;}
-function render(focusFeedback=false){
+let pageKey='';
+function render(focusFeedback=false,from='.question-nav',to=from){
+ const key=location.hash.slice(1).split('/').slice(0,2).join('/'),same=key===pageKey;pageKey=key;
+ const y=window.scrollY,top=same?main.querySelector(from)?.getBoundingClientRect().top:undefined;
+ const opened=same?[...main.querySelectorAll('details')].map(d=>d.open):[];
+ main.style.minHeight=same?main.offsetHeight+'px':'';
  current=null;const [id,step,qraw='0']=location.hash.slice(1).split('/');const isIntro=!id||id==='intro';const m=modules.find(m=>m.id===id)||modules[0];activeModule=m;let html;
  if(isIntro)html=courseIntro();
  else if(step==='sources')html=sources(m);else if(step==='finish')html=finish(m);else if(step!==undefined&&/^\d+$/.test(step)&&Number(step)<m.scenes.length){const n=Number(step);const qi=/^\d+$/.test(qraw)&&Number(qraw)<Math.max(1,m.scenes[n].questions.length)?Number(qraw):0;html=lesson(m,n,qi);}else html=introduction(m);
@@ -417,8 +424,11 @@ function render(focusFeedback=false){
  else{sceneTabs.hidden=false;const sn=/^\d+$/.test(step)?Number(step):-1;const entries=[{label:'Overview',route:m.id,done:sn>=0||step==='finish'||step==='sources'||m.scenes.some(s=>completed.has(s.id)),cur:step===undefined},...m.scenes.map((sc,i)=>({label:`${i+1}. ${shortTitles[m.id]?.[i]||sc.title}`,route:`${m.id}/${i}`,done:completed.has(sc.id),cur:i===sn})),{label:'Summary',route:`${m.id}/finish`,done:m.scenes.every(s=>completed.has(s.id)),cur:step==='finish'},{label:'Sources',route:`${m.id}/sources`,done:false,cur:step==='sources'}];sceneTabs.innerHTML=`<ol class="case-track">${entries.map(e=>`<li class="station-stop"${e.done?' data-completed="true"':''}${e.cur?' aria-current="step"':''}><button type="button" class="track-label" data-action="go" data-value="${esc(e.route)}"${e.cur?' aria-current="page"':''}>${esc(e.label)}</button></li>`).join('')}</ol>`;const active=sceneTabs.querySelector('li[aria-current="step"]');if(active&&sceneTabs.scrollWidth>sceneTabs.clientWidth)sceneTabs.scrollLeft=active.offsetLeft-(sceneTabs.clientWidth-active.offsetWidth)/2;}
  if(isIntro)main.setAttribute('aria-labelledby','tab-intro');else main.setAttribute('aria-labelledby','tab-'+m.id);
  main.innerHTML=html;
+ main.querySelectorAll('details').forEach((d,i)=>{if(opened[i])d.open=true;});
  main.querySelectorAll('.chat-history').forEach(updateChatScrollButton);
- document.title=(isIntro?'Introduction':m.label)+' | Learning with AI';const target=pendingTabFocus?document.querySelector('#tab-'+pendingTabFocus):focusFeedback?document.querySelector('#feedback'):main;pendingTabFocus=null;target.focus({preventScroll:true});if(focusFeedback)target.scrollIntoView({block:'center'});else window.scrollTo(0,0);
+ document.title=(isIntro?'Introduction':m.label)+' | Learning with AI';const target=pendingTabFocus?document.querySelector('#tab-'+pendingTabFocus):focusFeedback?document.querySelector('#feedback'):main;pendingTabFocus=null;target?.focus({preventScroll:true});
+ window.scrollTo(0,same?y:0);
+ const now=top===undefined?null:main.querySelector(to);if(now)window.scrollBy(0,now.getBoundingClientRect().top-top);
 }
 function toggleNoteIndices(idxs){
  if(!current?.q?.multi||answers[current.q.id]!==undefined)return;
@@ -444,7 +454,7 @@ document.addEventListener('click',e=>{
  if(action==='clear-note'&&current?.q?.multi){(noteHistory[current.q.id]||=[]).push(selections[current.q.id]||[]);setNoteSelection([]);return;}
  if(action==='undo-note'&&current?.q?.multi){const previous=noteHistory[current.q.id]?.pop();if(previous)setNoteSelection(previous);return;}
  if(action==='note-tool'){noteTool=value;for(const v of main.querySelectorAll('[data-action="note-tool"]'))v.setAttribute('aria-pressed',String(v===b));main.querySelector('.clinical-note-editor')?.classList.toggle('is-erasing',value==='erase');return;}
- if(action==='submit-note'&&current?.q?.multi){answers[current.q.id]=[...(selections[current.q.id]||[])];render(true);return;}
+ if(action==='submit-note'&&current?.q?.multi){answers[current.q.id]=[...(selections[current.q.id]||[])];render(true,'.clinical-note h2');return;}
  if(action==='choose'&&current?.q){const n=Number(value);if(!current.q.choices[n])return;answers[current.q.id]=n;render(true);}
  else if(action==='retry'&&current?.q){delete answers[current.q.id];delete selections[current.q.id];delete noteHistory[current.q.id];delete order[current.q.id];render();}
  else if(action==='next'&&current){const {m,scene,sceneIndex,qIndex,q}=current;if(q&&answers[q.id]===undefined)return;if(qIndex<scene.questions.length-1)go(`${m.id}/${sceneIndex}/${qIndex+1}`);else{completed.add(scene.id);save();go(sceneIndex<m.scenes.length-1?`${m.id}/${sceneIndex+1}`:m.id+'/finish');}}
