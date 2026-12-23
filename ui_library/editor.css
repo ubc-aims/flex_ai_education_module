@@ -60,81 +60,234 @@
   margin-top: 0;
 }
 
-.note-hint {
-  font-size: .92rem;
+.note-task {
+  margin-top: 24px;
+}
+
+.note-task h2 {
+  font-size: 1.15rem;
+  margin: 0 0 4px;
+}
+
+.note-task p {
+  margin: 0;
   color: var(--text2);
-  margin: 0 0 var(--space-sm);
-}
-
-.editor-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 10px;
-  margin-bottom: 14px;
-  border-bottom: 1px solid var(--line);
-}
-
-.editor-title {
-  font-family: var(--font-mono);
-  font-size: .82rem;
-  color: var(--muted);
-}
-
-.editor-clear {
-  padding: 4px 8px;
-  min-height: 32px;
 }
 
 .clinical-note-editor {
-  font-family: var(--font-mono);
-  font-size: .88rem;
-  line-height: 1.7;
-  cursor: text;
+  font-size: .95rem;
+  line-height: 1.9;
   user-select: text;
 }
 
 .clinical-note-editor h3 {
-  font-family: var(--font-sans);
-  margin-top: 1.2rem;
+  font-size: .8rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin: 16px 0 6px;
 }
 
 .note-span {
-  display: inline;
   border-radius: 3px;
-  padding: 1px 0;
-  transition: background .15s;
+  padding: 2px 1px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
-.note-span:hover {
+.is-editable .note-span {
+  cursor: pointer;
+  text-decoration: underline dotted var(--border);
+  text-underline-offset: 4px;
+}
+
+.is-editable .note-span:hover {
   background: var(--tint);
 }
 
-.note-span.selected {
+.is-editable .note-span.selected {
   background: var(--highlight-bg);
   color: var(--highlight-text);
+  text-decoration: none;
 }
 
 .note-span.matched {
   background: var(--ok-bg);
+}
+
+.note-span.missed {
+  background: var(--bad-bg);
+}
+
+.note-span.false-positive {
+  background: var(--highlight-bg);
+  color: var(--highlight-text);
+}
+
+.note-why {
+  display: block;
+  margin: 6px 0 12px;
+  padding: 8px 12px;
+  border-left: 4px solid;
+  background: var(--tint);
+  font-size: .9rem;
+  line-height: 1.55;
+}
+
+.note-why b {
+  display: block;
+}
+
+.note-why.matched {
+  border-color: var(--ok);
+}
+
+.note-why.missed {
+  border-color: var(--bad);
+}
+
+.note-why.false-positive {
+  border-color: var(--accent);
+}
+
+.note-bar {
+  position: sticky;
+  top: 8px;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.note-tool,
+.note-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  font: inherit;
+  font-size: .86rem;
+  cursor: pointer;
+}
+
+.note-tool {
+  border: 1px solid var(--line);
+  background: var(--surface);
   color: var(--text);
 }
 
-.note-span.missed,
-.note-span.false-positive {
-  background: var(--bad-bg);
-  color: var(--bad-text);
+.note-tool:hover:not(:disabled) {
+  background: var(--tint);
 }
 
-.selection-count {
-  font-size: .92rem;
+.note-tool[aria-pressed="true"] {
+  background: var(--highlight-bg);
+  border-color: var(--accent);
+  color: var(--highlight-text);
+  font-weight: 700;
+}
+
+.note-tool:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.note-bar .selection-count {
+  margin: 0 auto 0 4px;
+  font-size: .86rem;
   color: var(--muted);
-  margin-bottom: var(--space-sm);
+}
+
+.note-check {
+  border: 0;
+  margin-top: 14px;
+}
+
+.is-erasing .note-span {
+  cursor: cell;
+}
+
+@media (max-width: 600px) {
+  .note-tool {
+    flex: 1 1 0;
+    flex-direction: column;
+    gap: 2px;
+    padding: 4px;
+    font-size: .74rem;
+  }
+
+  .note-bar .selection-count {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+}
+
+.note-views {
+  display: none;
 }
 
 @media (min-width: 1000px) {
   .note-review {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 999px) {
+  .note-bar {
+    top: 56px;
+  }
+
+  .note-check {
+    width: 100%;
+  }
+
+  .note-views {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 6px 0;
+    background: var(--bg);
+  }
+
+  .note-views button {
+    min-height: 44px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .note-views button[aria-pressed="true"] {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--on-green);
+  }
+
+  .note-review > .encounter,
+  .note-review.show-transcript > .clinical-note {
+    display: none;
+  }
+
+  .note-review.show-transcript > .encounter {
+    display: flex;
   }
 }
 

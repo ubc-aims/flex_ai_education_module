@@ -149,33 +149,57 @@ function buildNoteSentences(){
  }
  return items;
 }
+// Highlighter toolbar: Highlight adds or removes, Erase only removes, Undo steps back.
+let noteTool='highlight';
+const noteHistory={};
+const icon=d=>`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ICONS={highlight:'<path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/>',erase:'<path d="M21 21H8a2 2 0 0 1-1.42-.587l-3.994-3.999a2 2 0 0 1 0-2.828l10-10a2 2 0 0 1 2.829 0l5.999 6a2 2 0 0 1 0 2.828L12.834 21"/><path d="m5.082 11.09 8.828 8.828"/>',undo:'<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/>',clear:'<path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',check:'<path d="M20 6 9 17l-5-5"/>'}; // Lucide, ISC licence
+function noteBar(q){
+ const count=(selections[q.id]||[]).length,undo=(noteHistory[q.id]||[]).length;
+ const tool=(id,label)=>`<button type="button" class="note-tool" data-action="note-tool" data-value="${id}" aria-pressed="${noteTool===id}">${icon(ICONS[id])}<span>${label}</span></button>`;
+ const act=(action,id,label,off)=>`<button type="button" class="note-tool" data-action="${action}"${off?' disabled':''}>${icon(ICONS[id])}<span>${label}</span></button>`;
+ return `<div class="note-bar" role="toolbar" aria-label="Highlighter tools">${tool('highlight','Highlight')}${tool('erase','Erase')}${act('undo-note','undo','Undo',!undo)}${act('clear-note','clear','Clear',!count)}<span class="selection-count" aria-live="polite">${count} highlighted</span></div>`;
+}
+function setNoteSelection(next){
+ const id=current.q.id;selections[id]=next;
+ for(const el of main.querySelectorAll('.note-span[data-note-idx]')){const on=next.includes(Number(el.dataset.noteIdx));el.classList.toggle('selected',on);el.setAttribute('aria-pressed',String(on));}
+ const bar=main.querySelector('.note-bar');if(!bar)return;
+ bar.querySelector('.selection-count').textContent=`${next.length} highlighted`;
+ bar.querySelector('[data-action="undo-note"]').disabled=!(noteHistory[id]||[]).length;
+ bar.querySelector('[data-action="clear-note"]').disabled=!next.length;
+}
+const NOTE_SECTIONS=new Set(['Subjective','Objective','Assessment','Plan']);
 function noteSentenceHtml(segs,q){
- const interactive=q&&q.multi;
- if(!interactive)return `<p>${segs.map(s=>esc(s.text)).join(' ')}</p>`;
- const sel=selections[q.id]||[],ans=answers[q.id];
- const html=segs.map(seg=>{
-  const idx=seg.idx;
-  const isSel=ans!==undefined?ans.includes(idx):sel.includes(idx);
-  const isTarget=idx<100;
-  const isCorr=isTarget&&q.correct.includes(idx);
-  let cls='note-span';
-  if(ans!==undefined){
-   if(isSel&&isCorr)cls+=' matched';
-   else if(!isSel&&isCorr)cls+=' missed';
-   else if(isSel&&!isCorr)cls+=' false-positive';
-  }else if(isSel)cls+=' selected';
-  return `<span class="${cls}" data-note-idx="${idx}"${ans===undefined?' tabindex="0" role="button" aria-pressed="'+isSel+'"':''}>${esc(seg.text)}</span>`;
- }).join(' ');
- return `<p>${html}</p>`;
+ if(!(q&&q.multi))return `<p>${segs.map(s=>esc(s.text)).join(' ')}</p>`;
+ const ans=answers[q.id],sel=ans??selections[q.id]??[];
+ return `<p>${segs.map(seg=>{
+  const idx=seg.idx,on=sel.includes(idx),error=q.correct.includes(idx);
+  if(ans===undefined)return `<span class="note-span${on?' selected':''}" data-note-idx="${idx}" tabindex="0" role="button" aria-pressed="${on}">${esc(seg.text)}</span>`;
+  const state=error?(on?'matched':'missed'):on?'false-positive':'';
+  const label={matched:'Caught',missed:'Missed','false-positive':'Not an error'}[state];
+  const why=state?`<span class="note-why ${state}"><b>${label}</b> ${esc(q.choices[idx]?.feedback||'This matches the encounter.')}</span>`:'';
+  return `<span class="note-span ${state}">${esc(seg.text)}</span>${why}`;
+ }).join(' ')}</p>`;
+}
+function noteHead(q){
+ const ans=answers[q.id];
+ if(ans===undefined)return `<div class="note-task decision" tabindex="-1"><h2>${esc(q.question)}</h2><p>Tap or drag over a sentence in the draft to highlight it. Do it again to remove it.</p></div>`;
+ const caught=ans.filter(i=>q.correct.includes(i)).length,wrong=ans.length-caught,right=caught===q.correct.length&&!wrong;
+ return `<div class="result ${right?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${right?'Correct':'Incorrect'}</h2><p>You caught ${caught} of ${q.correct.length} errors${wrong?` and highlighted ${wrong} accurate ${wrong===1?'sentence':'sentences'}`:''}. The explanations are in the note.</p></div>`;
 }
 function noteReview(q){
  const s=modules.find(m=>m.id==='scribes').scenes[2];
  const all=s.reading;const a=all.findIndex(b=>b.text==='Patient consultation'),b=all.findIndex(b=>b.text==='Story continues');
- const items=buildNoteSentences();
- const noteHtml=items.map(it=>it.heading?`<h3>${esc(it.text)}</h3>`:noteSentenceHtml(it.segs,q)).join('');
+ const noteHtml=buildNoteSentences().map(it=>{
+  if(it.heading)return `<h3>${esc(it.text)}</h3>`;
+  const text=it.segs.map(s=>s.text).join(' ');
+  return NOTE_SECTIONS.has(text)?`<h3>${text}</h3>`:noteSentenceHtml(it.segs,q);
+ }).join('');
  const interactive=q&&q.multi&&answers[q.id]===undefined;
- const hint=interactive?'<p class="note-hint">Tap a sentence, or drag across text, to highlight it. Do the same again to remove it.</p>':'';
- return `<div class="note-review"><section class="clinical-note"><div class="editor-bar"><span class="editor-title">draft_note.txt</span>${interactive?'<button type="button" class="text-button editor-clear" data-action="clear-note">Clear highlights</button>':''}</div>${hint}<h2>AI-generated draft note</h2><div class="clinical-note-editor">${noteHtml}</div></section><section class="encounter"><h2>Encounter transcript</h2>${fullScene(all.slice(a+1,b))}</section></div>`;
+ const bar=interactive?noteBar(q):'';
+ const check=interactive?`<button type="button" class="primary note-check" data-action="submit-note">${icon(ICONS.check)}<span>Check my review</span></button>`:'';
+ const views=`<div class="note-views" role="group" aria-label="Show"><button type="button" data-action="note-view" data-value="note" aria-pressed="true">Draft note</button><button type="button" data-action="note-view" data-value="transcript" aria-pressed="false">Transcript</button></div>`;
+ return `${q?noteHead(q):''}${views}<div class="note-review"><section class="clinical-note"><h2>AI-generated draft note</h2>${bar}<div class="clinical-note-editor${interactive?` is-editable${noteTool==='erase'?' is-erasing':''}`:''}">${noteHtml}</div>${check}</section><section class="encounter"><h2>Encounter transcript</h2>${fullScene(all.slice(a+1,b))}</section></div>`;
 }
 function calgaryFlow(m,n){
  const maps={
@@ -266,12 +290,12 @@ function shuffled(q){
 }
 function questionView(q){
  const answer=answers[q.id];
- if(answer===undefined){if(q.multi){const count=(selections[q.id]||[]).length;return `<section class="decision" tabindex="-1"><p class="eyebrow">Your turn · Highlight errors in the draft note above</p><h2>${esc(q.question)}</h2><p class="selection-count">${count} ${count===1?'selection':'selections'} highlighted</p><div class="actions"><button type="button" class="primary" data-action="submit-note">Check my review</button></div></section>`;}
+ if(q.multi)return answer===undefined?'':`${continuation(q)}<div class="actions">${button('Continue','next')}${button('Try again','retry','',true)}</div>`;
+ if(answer===undefined){
  return `<section class="decision" tabindex="-1"><p class="eyebrow">Your turn · Choose one response</p><h2>${esc(q.question)}</h2><div class="choices">${shuffled(q).map(i=>button(q.choices[i].text,'choose',i,true)).join('')}</div></section>`;}
- const correct=q.multi?q.correct.length===answer.length&&q.correct.every(i=>answer.includes(i)):answer===q.correct;
- const extraCount=q.multi?answer.filter(i=>i>=100).length:0;
- const why=q.multi?q.choices.map((c,i)=>{const matched=answer.includes(i)===q.correct.includes(i);const isError=q.correct.includes(i);const title=isError?(matched?'You caught this error':'You missed this error'):(matched?'Accurate, and you left it':'Accurate, but you highlighted it');return `<div class="review-item ${matched?'matched':'missed'}"><h3>${title}</h3><p>${esc(c.feedback)}</p></div>`;}).join('')+(extraCount?`<div class="review-item missed"><h3>Other accurate text you highlighted</h3><p>You also highlighted ${extraCount} accurate ${extraCount===1?'sentence':'sentences'} from the draft note that matched the encounter.</p></div>`:''):`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>${choiceReply(q,answer)}`;
- return `<p class="asked">${esc(q.question)}</p><section class="result ${correct?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${correct?'Correct':'Incorrect'}</h2>${why}${!correct&&!q.multi?`<p><b>Best approach</b><br>${esc(q.choices[q.correct].text)}</p>`:''}</section>${continuation(q)}<div class="actions">${button('Continue','next')}${button('Try again','retry','',true)}</div>`;
+ const correct=answer===q.correct;
+ const why=`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>${choiceReply(q,answer)}`;
+ return `<p class="asked">${esc(q.question)}</p><section class="result ${correct?'correct':'incorrect'}" id="feedback" tabindex="-1" role="status"><h2>${correct?'Correct':'Incorrect'}</h2>${why}${!correct?`<p><b>Best approach</b><br>${esc(q.choices[q.correct].text)}</p>`:''}</section>${continuation(q)}<div class="actions">${button('Continue','next')}${button('Try again','retry','',true)}</div>`;
 }
 const SPEAKER_SIDES={
  'Alex':'right',
@@ -379,7 +403,7 @@ function lesson(m,sceneIndex,qIndex){
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
  const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)&&qIndex===0?evidence(m,s,sceneIndex,q):'';
  const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:storyHtml(q?q.before:s.reading);
- return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${story}${visual}</section>`:''}${answered&&q.multi?`<details open><summary>Compare the draft note and encounter again</summary>${noteReview(q)}</details>`:''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
+ return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${story}${visual}</section>`:''}${answered&&q.multi?noteReview(q):''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
 }
 function finish(m){return `<h1>What Alex learned</h1><div class="closing">${textBlocks(m.summary)}</div><div class="actions">${button('Review this module','go',m.id)}${modules.indexOf(m)<modules.length-1?button('Next module','go',modules[modules.indexOf(m)+1].id,true):''}</div>`;}
 function sources(m){return `<h1>Sources & about</h1><p>Made by Karanvir Gill, Arvin Zaker and Luka Vukovic.</p><p>Supervisors: Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc).</p><h2>Foundational curriculum literature</h2><section class="reference"><a href="https://doi.org/10.1038/s41746-024-01307-1" target="_blank" rel="noopener noreferrer">Singla R, Pupic N, Ghaffarizadeh SA, Kim C, Hu R, Forster BB, Hacihaliloglu I. Developing a Canadian artificial intelligence medical curriculum using a Delphi study. NPJ Digit Med. 2024;7:323.</a><p class="ref-note">Three survey rounds with 18 Canadian experts rated 82 of 107 proposed competencies essential, across ethics, law, theory, application, communication, collaboration and quality improvement.</p></section><section class="reference"><a href="https://doi.org/10.1038/s43856-022-00125-4" target="_blank" rel="noopener noreferrer">Hu R, Fan KY, Pandey P, Hu Z, Yau O, Teng M, Wang P, Li T, Ashraf M, Singla R. Insights from teaching artificial intelligence to medical students in Canada. Commun Med (Lond). 2022;2:63.</a><p class="ref-note">Reports a workshop series for three cohorts of medical students and recommends core competencies, AI case studies, experiential learning and multidisciplinary participants.</p></section><h2>${esc(m.label)} references</h2>${m.references.map((r,i)=>`<section class="reference"><span class="ref-num">[${i+1}]</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></section>`).join('')}${m.id==='education'?'<p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener noreferrer">Endocrine Society official guideline recommendations</a></p>':''}<div class="actions">${button('Back to module','go',m.id)}</div>`;}
@@ -398,17 +422,12 @@ function render(focusFeedback=false){
 }
 function toggleNoteIndices(idxs){
  if(!current?.q?.multi||answers[current.q.id]!==undefined)return;
- let cur=selections[current.q.id]||[];
- for(const idx of new Set(idxs)){cur=cur.includes(idx)?cur.filter(x=>x!==idx):[...cur,idx];}
- selections[current.q.id]=cur;
- for(const el of main.querySelectorAll('.note-span[data-note-idx]')){
-  const i=Number(el.dataset.noteIdx);
-  const on=cur.includes(i);
-  el.classList.toggle('selected',on);
-  el.setAttribute('aria-pressed',String(on));
- }
- const sc=main.querySelector('.selection-count');
- if(sc){const c=cur.length;sc.textContent=`${c} ${c===1?'selection':'selections'} highlighted`;}
+ const before=selections[current.q.id]||[];
+ let cur=before;
+ for(const idx of new Set(idxs)){cur=cur.includes(idx)?cur.filter(x=>x!==idx):noteTool==='erase'?cur:[...cur,idx];}
+ if(cur.length===before.length&&cur.every(x=>before.includes(x)))return;
+ (noteHistory[current.q.id]||=[]).push(before);
+ setNoteSelection(cur);
 }
 document.addEventListener('click',e=>{
  const scrollBtn=e.target.closest('.chat-scroll-bottom');
@@ -417,14 +436,17 @@ document.addEventListener('click',e=>{
  if(refBtn){e.preventDefault();openRefPanel(refBtn.dataset.mod,refBtn.dataset.ref);return;}
  if(e.target.closest('[data-action="close-ref"]')){closeRefPanel();return;}
  const b=e.target.closest('[data-action]');if(!b)return;const {action,value}=b.dataset;
+ if(action==='note-view'){const r=main.querySelector('.note-review');r.classList.toggle('show-transcript',value==='transcript');for(const v of main.querySelectorAll('.note-views button'))v.setAttribute('aria-pressed',String(v===b));return;}
  if(action==='decision'){const target=main.querySelector('.decision');target?.focus();target?.scrollIntoView({block:'start',behavior:'smooth'});return;}
  if(action==='tab'||action==='go'){closeRefPanel();go(value);return;}
  if(action==='prev-q'&&current&&current.qIndex>0){go(`${current.m.id}/${current.sceneIndex}/${current.qIndex-1}`);return;}
  if(action==='next-q'&&current&&current.qIndex<current.scene.questions.length-1){go(`${current.m.id}/${current.sceneIndex}/${current.qIndex+1}`);return;}
- if(action==='clear-note'&&current?.q?.multi){selections[current.q.id]=[];toggleNoteIndices([]);return;}
+ if(action==='clear-note'&&current?.q?.multi){(noteHistory[current.q.id]||=[]).push(selections[current.q.id]||[]);setNoteSelection([]);return;}
+ if(action==='undo-note'&&current?.q?.multi){const previous=noteHistory[current.q.id]?.pop();if(previous)setNoteSelection(previous);return;}
+ if(action==='note-tool'){noteTool=value;for(const v of main.querySelectorAll('[data-action="note-tool"]'))v.setAttribute('aria-pressed',String(v===b));main.querySelector('.clinical-note-editor')?.classList.toggle('is-erasing',value==='erase');return;}
  if(action==='submit-note'&&current?.q?.multi){answers[current.q.id]=[...(selections[current.q.id]||[])];render(true);return;}
  if(action==='choose'&&current?.q){const n=Number(value);if(!current.q.choices[n])return;answers[current.q.id]=n;render(true);}
- else if(action==='retry'&&current?.q){delete answers[current.q.id];delete selections[current.q.id];delete order[current.q.id];render();}
+ else if(action==='retry'&&current?.q){delete answers[current.q.id];delete selections[current.q.id];delete noteHistory[current.q.id];delete order[current.q.id];render();}
  else if(action==='next'&&current){const {m,scene,sceneIndex,qIndex,q}=current;if(q&&answers[q.id]===undefined)return;if(qIndex<scene.questions.length-1)go(`${m.id}/${sceneIndex}/${qIndex+1}`);else{completed.add(scene.id);save();go(sceneIndex<m.scenes.length-1?`${m.id}/${sceneIndex+1}`:m.id+'/finish');}}
 });
 document.addEventListener('mouseup',e=>{
@@ -450,7 +472,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('submit',e=>{if(e.target.id!=='note-form'||!current?.q)return;e.preventDefault();answers[current.q.id]=[...new FormData(e.target).getAll('note-error')].map(Number);render(true);});
 document.addEventListener('change',e=>{if(e.target.name==='note-error'&&current?.q)selections[current.q.id]=[...document.querySelectorAll('[name="note-error"]:checked')].map(x=>Number(x.value));});
 tabs.addEventListener('keydown',e=>{const list=[...tabs.querySelectorAll('[role="tab"]')];const routes=['intro',...modules.map(m=>m.id)];const i=list.indexOf(document.activeElement);if(i<0)return;let n;if(e.key==='ArrowRight')n=(i+1)%list.length;else if(e.key==='ArrowLeft')n=(i+list.length-1)%list.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=list.length-1;else return;e.preventDefault();pendingTabFocus=routes[n];go(routes[n]);});
-document.querySelector('#reset').addEventListener('click',()=>{for(const s of activeModule.scenes){completed.delete(s.id);for(const q of s.questions){delete answers[q.id];delete selections[q.id];delete order[q.id];}}save();go(activeModule.id);});
+document.querySelector('#reset').addEventListener('click',()=>{for(const s of activeModule.scenes){completed.delete(s.id);for(const q of s.questions){delete answers[q.id];delete selections[q.id];delete noteHistory[q.id];delete order[q.id];}}save();go(activeModule.id);});
 function syncTheme(){const dark=document.documentElement.dataset.theme==='dark',b=document.querySelector('#theme-toggle'),label=dark?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.title=label;document.querySelector('meta[name="theme-color"]').content=dark?'#111715':'#173e35';}
 document.querySelector('#theme-toggle').addEventListener('click',()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('learning-with-ai-theme',t);}catch{/* Theme still switches without storage. */}syncTheme();});
 syncTheme();
