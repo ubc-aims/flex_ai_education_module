@@ -258,10 +258,16 @@ function continuation(q){
  if(better)body=renderItems(better.before)+columns('First prompt','Better prompt',renderItems(first.pair),renderItems(better.pair))+renderItems(better.after);
  return `<section class="continuation">${title?`<h2>${title}</h2>`:''}${body}</section>`;
 }
+// Choices show in a new random order on each visit; answers keep their original index.
+const order={};
+function shuffled(q){
+ if(!order[q.id]){const o=q.choices.map((c,i)=>i);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}order[q.id]=o;}
+ return order[q.id];
+}
 function questionView(q){
  const answer=answers[q.id];
  if(answer===undefined){if(q.multi){const count=(selections[q.id]||[]).length;return `<section class="decision" tabindex="-1"><p class="eyebrow">Your turn · Highlight errors in the draft note above</p><h2>${esc(q.question)}</h2><p class="selection-count">${count} ${count===1?'selection':'selections'} highlighted</p><div class="actions"><button type="button" class="primary" data-action="submit-note">Check my review</button></div></section>`;}
- return `<section class="decision" tabindex="-1"><p class="eyebrow">Your turn · Choose one response</p><h2>${esc(q.question)}</h2><div class="choices">${q.choices.map((c,i)=>button(c.text,'choose',i,true)).join('')}</div></section>`;}
+ return `<section class="decision" tabindex="-1"><p class="eyebrow">Your turn · Choose one response</p><h2>${esc(q.question)}</h2><div class="choices">${shuffled(q).map(i=>button(q.choices[i].text,'choose',i,true)).join('')}</div></section>`;}
  const correct=q.multi?q.correct.length===answer.length&&q.correct.every(i=>answer.includes(i)):answer===q.correct;
  const extraCount=q.multi?answer.filter(i=>i>=100).length:0;
  const why=q.multi?q.choices.map((c,i)=>{const matched=answer.includes(i)===q.correct.includes(i);const isError=q.correct.includes(i);const title=isError?(matched?'You caught this error':'You missed this error'):(matched?'Accurate, and you left it':'Accurate, but you highlighted it');return `<div class="review-item ${matched?'matched':'missed'}"><h3>${title}</h3><p>${esc(c.feedback)}</p></div>`;}).join('')+(extraCount?`<div class="review-item missed"><h3>Other accurate text you highlighted</h3><p>You also highlighted ${extraCount} accurate ${extraCount===1?'sentence':'sentences'} from the draft note that matched the encounter.</p></div>`:''):`<p class="chosen"><b>Your choice</b><br>${esc(q.choices[answer].text)}</p><p>${esc(q.choices[answer].feedback)}</p>${choiceReply(q,answer)}`;
@@ -364,7 +370,7 @@ function lesson(m,sceneIndex,qIndex){
  const learn=s.teaching;
  const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2>${learn.explanation.split('\n\n').map(p=>`<p>${referenceText(p)}</p>`).join('')}${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}</section>`;
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
- const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)?evidence(m,s,sceneIndex,q):'';
+ const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)&&qIndex===0?evidence(m,s,sceneIndex,q):'';
  const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:storyHtml(q?q.before:s.reading);
  return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${story}${visual}</section>`:''}${answered&&q.multi?`<details open><summary>Compare the draft note and encounter again</summary>${noteReview(q)}</details>`:''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
 }
@@ -411,7 +417,7 @@ document.addEventListener('click',e=>{
  if(action==='clear-note'&&current?.q?.multi){selections[current.q.id]=[];toggleNoteIndices([]);return;}
  if(action==='submit-note'&&current?.q?.multi){answers[current.q.id]=[...(selections[current.q.id]||[])];render(true);return;}
  if(action==='choose'&&current?.q){const n=Number(value);if(!current.q.choices[n])return;answers[current.q.id]=n;render(true);}
- else if(action==='retry'&&current?.q){delete answers[current.q.id];delete selections[current.q.id];render();}
+ else if(action==='retry'&&current?.q){delete answers[current.q.id];delete selections[current.q.id];delete order[current.q.id];render();}
  else if(action==='next'&&current){const {m,scene,sceneIndex,qIndex,q}=current;if(q&&answers[q.id]===undefined)return;if(qIndex<scene.questions.length-1)go(`${m.id}/${sceneIndex}/${qIndex+1}`);else{completed.add(scene.id);save();go(sceneIndex<m.scenes.length-1?`${m.id}/${sceneIndex+1}`:m.id+'/finish');}}
 });
 document.addEventListener('mouseup',e=>{
@@ -437,7 +443,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('submit',e=>{if(e.target.id!=='note-form'||!current?.q)return;e.preventDefault();answers[current.q.id]=[...new FormData(e.target).getAll('note-error')].map(Number);render(true);});
 document.addEventListener('change',e=>{if(e.target.name==='note-error'&&current?.q)selections[current.q.id]=[...document.querySelectorAll('[name="note-error"]:checked')].map(x=>Number(x.value));});
 tabs.addEventListener('keydown',e=>{const list=[...tabs.querySelectorAll('[role="tab"]')];const routes=['intro',...modules.map(m=>m.id)];const i=list.indexOf(document.activeElement);if(i<0)return;let n;if(e.key==='ArrowRight')n=(i+1)%list.length;else if(e.key==='ArrowLeft')n=(i+list.length-1)%list.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=list.length-1;else return;e.preventDefault();pendingTabFocus=routes[n];go(routes[n]);});
-document.querySelector('#reset').addEventListener('click',()=>{for(const s of activeModule.scenes){completed.delete(s.id);for(const q of s.questions){delete answers[q.id];delete selections[q.id];}}save();go(activeModule.id);});
+document.querySelector('#reset').addEventListener('click',()=>{for(const s of activeModule.scenes){completed.delete(s.id);for(const q of s.questions){delete answers[q.id];delete selections[q.id];delete order[q.id];}}save();go(activeModule.id);});
 function syncTheme(){const dark=document.documentElement.dataset.theme==='dark',b=document.querySelector('#theme-toggle'),label=dark?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.title=label;document.querySelector('meta[name="theme-color"]').content=dark?'#111715':'#173e35';}
 document.querySelector('#theme-toggle').addEventListener('click',()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('learning-with-ai-theme',t);}catch{/* Theme still switches without storage. */}syncTheme();});
 syncTheme();

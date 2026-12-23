@@ -778,9 +778,6 @@ table,.journey span,.flow-steps span,.eyebrow,.chat-label,.video-caption,.text-b
 .clinical-note .clinical-note-editor p { font-size:.95rem; line-height:1.8; }
 .application { color:var(--text); font-weight:600; }
 
-/* Taller conversation window, so long replies need less scrolling inside a box. */
-.scenario .chat-history,.continuation .chat-history { max-height:max(440px,75vh); }
-
 /* Tables inside a chat reply use the full width and stop scrolling sideways on desktop. */
 .conversation-turn:has(.table-wrap) { width:100%; max-width:100%; }
 .conversation .table-wrap table { min-width:560px; }
@@ -816,7 +813,7 @@ th,td { vertical-align:top; }
 .encounter h2 { margin:0; font-size:1.15rem; }
 @media(min-width:1000px){
  .note-review>.encounter .chat-history-wrap { flex:1 1 0; min-height:0; }
- .note-review>.encounter .chat-history { position:absolute; inset:0; max-height:none; }
+ .note-review>.encounter .chat-history { position:absolute; inset:0; overflow-y:auto; }
 }
 
 /* Real chatbot replies */
@@ -828,4 +825,8 @@ th,td { vertical-align:top; }
 .reply-check{border-left:3px solid var(--border);padding-left:.75rem;overflow-wrap:anywhere}
 .prompt-reply{margin-top:.75rem}
 .prompt-reply summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.4rem}
-.prompt-reply .md{max-height:28rem;overflow:auto}
+
+/* Number tables in the story fit a phone screen. */
+.conversation .scene-narration .table-wrap table { min-width:0; }
+.scene-narration :is(th,td) { overflow-wrap:break-word; }
+@media(max-width:600px){ .scene-narration :is(th,td) { padding-left:4px; padding-right:4px; } }

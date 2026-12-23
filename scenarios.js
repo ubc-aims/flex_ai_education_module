@@ -3368,6 +3368,42 @@ window.COURSE = {
                   "heading": false
                 }
               ]
+            },
+            {
+              "id": "ethics-1-2",
+              "question": "What should Alex do for Mrs. Bell?",
+              "choices": [
+                {
+                  "text": "Photograph her today and act on whatever the screening system reports.",
+                  "feedback": "She already has a diagnosis and a specialist following her. A screening result adds nothing to that plan."
+                },
+                {
+                  "text": "Skip the screening photographs and make sure she keeps her spring visit.",
+                  "feedback": "Screening looks for people who need an eye assessment. She has had one and has the next one booked."
+                },
+                {
+                  "text": "Send a new referral today so that she is seen before the spring.",
+                  "feedback": "Nothing has changed since her examination, and the specialist has already set the interval."
+                },
+                {
+                  "text": "Replace her spring visit with yearly photographs closer to home.",
+                  "feedback": "The clinic cannot swap a specialist plan for screening, which does not replace an eye examination."
+                }
+              ],
+              "correct": 1,
+              "multi": false,
+              "after": [],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Mrs. Bell, 66, who has type 2 diabetes, asks to be photographed. Her vision has not changed. She mentions that an ophthalmologist examined her dilated eyes two months ago, found mild retinopathy and booked her to return in the spring."
+                }
+              ]
             }
           ],
           "reading": [],
@@ -3408,33 +3444,24 @@ window.COURSE = {
               "before": [
                 {
                   "type": "text",
-                  "text": "Estimated duration: 2–3 minutes",
-                  "heading": false
-                },
-                {
-                  "type": "text",
                   "text": "Story",
                   "heading": true
                 },
                 {
                   "type": "text",
-                  "text": "Alex meets Mr. Singh, a 63-year-old patient with type 2 diabetes who has not had retinal screening in several years.",
-                  "heading": false
+                  "text": "The first patient Alex books into the new program is Mr. Singh, 63, who has type 2 diabetes and has not had retinal screening in several years."
                 },
                 {
                   "type": "text",
-                  "text": "Mr. Singh works at a local lumber mill and lives outside town.",
-                  "heading": false
+                  "text": "Mr. Singh works at a local lumber mill and lives outside town."
                 },
                 {
                   "type": "text",
-                  "text": "He agrees to have retinal photographs taken.",
-                  "heading": false
+                  "text": "Mr. Singh: \"I see fine. I only came in because Dr. Chen asked me to.\""
                 },
                 {
                   "type": "text",
-                  "text": "The AI analyzes the images and produces the following result:",
-                  "heading": false
+                  "text": "The photographs take a few minutes. Then the AI produces its result:"
                 },
                 {
                   "type": "text",
@@ -3458,16 +3485,54 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex: \"The system flagged his images. Does that mean he definitely has vision-threatening diabetic retinopathy?\"",
-                  "heading": false
+                  "text": "Mr. Singh: \"Referral? I told you I see fine. Am I going blind?\""
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen: \"Not necessarily. We need to understand what the result means and follow the recommended referral pathway.\"",
-                  "heading": false
+                  "text": "Alex: \"The system flagged his images. Does that mean he definitely has vision-threatening diabetic retinopathy?\""
+                },
+                {
+                  "type": "text",
+                  "text": "Dr. Chen: \"Not necessarily. We need to understand what the result means and follow the recommended referral pathway.\""
                 }
               ],
-              "after": []
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Dr. Chen: \"Mr. Singh, the camera found changes that an eye specialist needs to look at. It cannot tell us how serious they are.\""
+                },
+                {
+                  "type": "text",
+                  "text": "Mr. Singh: \"All right. I will see what I can do about getting there.\""
+                },
+                {
+                  "type": "text",
+                  "text": "Dr. Chen sends the referral that afternoon."
+                },
+                {
+                  "type": "text",
+                  "text": "Outside the trial",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Researchers watched nurses use a diabetic eye disease system in eleven clinics in Thailand. The quality of images the model required was at odds with what busy clinics with limited resources could produce, and this affected nurses and patients [9]."
+                },
+                {
+                  "type": "text",
+                  "text": "Key takeaway",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "A positive screen is a reason to examine the eyes. The examination decides the diagnosis."
+                }
+              ]
             },
             {
               "id": "ethics-2-2",
@@ -3579,6 +3644,46 @@ window.COURSE = {
                   "type": "text",
                   "text": "NNT and NNH are 1 divided by the absolute difference between two groups. Cochrane writes them as NNTB (benefit) and NNTH (harm) [8].",
                   "heading": false
+                }
+              ]
+            },
+            {
+              "id": "ethics-2-4",
+              "question": "About what chance should Mr. Singh be given that he has referable retinopathy?",
+              "choices": [
+                {
+                  "text": "About 2 in 10.",
+                  "feedback": "34 of 200 is how common the disease was before anyone had a result."
+                },
+                {
+                  "text": "About 6 in 10.",
+                  "feedback": "30 of the 50 flagged people had the disease. This is the positive predictive value."
+                },
+                {
+                  "text": "About 8 in 10.",
+                  "feedback": "Agreement over all 200 people or the published accuracy does not say what a positive result means for him."
+                },
+                {
+                  "text": "About 9 in 10.",
+                  "feedback": "30 of 34 is the sensitivity: how many people with the disease were flagged."
+                }
+              ],
+              "correct": 1,
+              "multi": false,
+              "after": [],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Before leaving, Mr. Singh asks what the chances are that he really has it."
+                },
+                {
+                  "type": "text",
+                  "text": "A clinic in the next valley has used the same system for a year, with similar patients, and examined the eyes of all 200 people it screened. The system flagged 50 of them. Referable retinopathy was present in 34 people, and 30 of those 34 had been flagged."
                 }
               ]
             }
@@ -3695,6 +3800,42 @@ window.COURSE = {
                   "type": "text",
                   "text": "The patient asks whether this means their eyes are healthy.",
                   "heading": false
+                }
+              ]
+            },
+            {
+              "id": "ethics-3-2",
+              "question": "What should the technician do next?",
+              "choices": [
+                {
+                  "text": "Take another photograph of the left eye today.",
+                  "feedback": "The cause of the blur was found and fixed. If the eye still cannot be graded, it goes to an examination."
+                },
+                {
+                  "text": "Arrange an eye examination of the left eye without more photographs.",
+                  "feedback": "This is the next step when images stay ungradable. Here a fixable cause has just been found."
+                },
+                {
+                  "text": "Record this visit as referral not indicated.",
+                  "feedback": "Only the right eye was graded. It says nothing about the left."
+                },
+                {
+                  "text": "Book screening of both eyes again in six months.",
+                  "feedback": "The left eye would go six months with no result."
+                }
+              ],
+              "correct": 0,
+              "multi": false,
+              "after": [],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "For the next patient, the system grades the right eye as referral not indicated, but both photographs of the left eye are too blurred to grade. The technician then finds a fingerprint on the lens and cleans it. The patient is still in the chair."
                 }
               ]
             }
@@ -3837,6 +3978,72 @@ window.COURSE = {
                   "type": "text",
                   "text": "Dr. Chen: \"That's an important question. Validation in one population doesn't guarantee equivalent performance in another.\"",
                   "heading": false
+                }
+              ]
+            },
+            {
+              "id": "ethics-4-2",
+              "question": "Which group should the clinic help first?",
+              "choices": [
+                {
+                  "text": "Town patients under 65.",
+                  "feedback": "98% got a result and 80% of those referred attended."
+                },
+                {
+                  "text": "Town patients aged 65 and over.",
+                  "feedback": "25 of 100 got neither a result nor an exam, which matters. 70% of those referred attended."
+                },
+                {
+                  "text": "Village patients under 65.",
+                  "feedback": "Only 5 of 20 referred patients attended, so 15 people with a flagged result have not been examined."
+                },
+                {
+                  "text": "Village patients aged 65 and over.",
+                  "feedback": "95% got a result or exam and 65% of those referred attended."
+                }
+              ],
+              "correct": 2,
+              "multi": false,
+              "after": [],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "The clinic splits six months of screening by age and home."
+                },
+                {
+                  "type": "table",
+                  "rows": [
+                    [
+                      "Group",
+                      "Got a result or an eye exam",
+                      "Referred who attended"
+                    ],
+                    [
+                      "Town, under 65",
+                      "98 of 100",
+                      "16 of 20"
+                    ],
+                    [
+                      "Town, 65 and over",
+                      "75 of 100",
+                      "14 of 20"
+                    ],
+                    [
+                      "Villages, under 65",
+                      "96 of 100",
+                      "5 of 20"
+                    ],
+                    [
+                      "Villages, 65 and over",
+                      "95 of 100",
+                      "13 of 20"
+                    ]
+                  ]
                 }
               ]
             }
@@ -3991,6 +4198,61 @@ window.COURSE = {
                   "heading": false
                 }
               ]
+            },
+            {
+              "id": "ethics-5-2",
+              "question": "What can Alex accurately tell Ms. Williams?",
+              "choices": [
+                {
+                  "text": "No, unless you tick the consent box. You are screened either way.",
+                  "feedback": "This matches the sheet: copies go only with consent, and screening does not depend on it."
+                },
+                {
+                  "text": "Yes, without your name, unless you tick the refusal box. You are screened either way.",
+                  "feedback": "The sheet asks for consent. A blank form sends nothing to the company."
+                },
+                {
+                  "text": "No. Your pictures stay in your medical record and can go nowhere else.",
+                  "feedback": "Copies can go to the company if she ticks the consent box."
+                },
+                {
+                  "text": "Yes, without your name, because the company needs them to screen you.",
+                  "feedback": "The sheet says the copies are for improving the system and that screening does not depend on them."
+                }
+              ],
+              "correct": 0,
+              "multi": false,
+              "after": [],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "The approved information sheet says:"
+                },
+                {
+                  "type": "text",
+                  "text": "Original images are kept in the medical record.",
+                  "li": true
+                },
+                {
+                  "type": "text",
+                  "text": "Copies with name and health number removed go to the software company to improve its system, only if the patient ticks the consent box.",
+                  "li": true
+                },
+                {
+                  "type": "text",
+                  "text": "Leaving the box blank does not affect screening.",
+                  "li": true
+                },
+                {
+                  "type": "text",
+                  "text": "Ms. Williams: \"Does the company get my pictures?\""
+                }
+              ]
             }
           ],
           "reading": [],
@@ -4110,6 +4372,62 @@ window.COURSE = {
                   "type": "text",
                   "text": "Mr. Singh: \"That's part of it. My wife doesn't drive, and I can't afford to miss another day of work. I want to go, but it's not that simple.\"",
                   "heading": false
+                }
+              ]
+            },
+            {
+              "id": "ethics-6-2",
+              "question": "Which plan should Dr. Chen arrange?",
+              "choices": [
+                {
+                  "text": "Book the visiting ophthalmologist, so that he loses no pay and has no travel.",
+                  "feedback": "Four months is well past the four weeks the referral asks for."
+                },
+                {
+                  "text": "Book the volunteer driver, since it is the earliest examination in person.",
+                  "feedback": "It falls on a weekday he cannot miss, so he is unlikely to attend."
+                },
+                {
+                  "text": "Book the Saturday list and reserve his seat on the patient bus.",
+                  "feedback": "It is within four weeks, needs no weekday off and solves the transport problem."
+                },
+                {
+                  "text": "Book the video visit and count the referral as complete.",
+                  "feedback": "Without a retinal examination the referral is not complete."
+                }
+              ],
+              "correct": 2,
+              "multi": false,
+              "after": [],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "The referral asks for Mr. Singh to be examined within four weeks. He cannot miss a weekday of work this month. The coordinator finds these options:"
+                },
+                {
+                  "type": "text",
+                  "text": "A visiting ophthalmologist comes to town in four months.",
+                  "li": true
+                },
+                {
+                  "type": "text",
+                  "text": "A volunteer driver can take him to the eye clinic on a Tuesday in two weeks.",
+                  "li": true
+                },
+                {
+                  "type": "text",
+                  "text": "The eye clinic has a Saturday list in three weeks, and a patient bus runs that day.",
+                  "li": true
+                },
+                {
+                  "type": "text",
+                  "text": "An ophthalmologist can see him by video next week, without retinal examination.",
+                  "li": true
                 }
               ]
             }
@@ -4263,6 +4581,72 @@ window.COURSE = {
                   "heading": false
                 }
               ]
+            },
+            {
+              "id": "ethics-7-2",
+              "question": "Which statement can the clinic put in its report?",
+              "choices": [
+                {
+                  "text": "Follow-up completion rose from 40% to 60%, and ungradable results rose from 8% to 16%.",
+                  "feedback": "24 of 60 and 27 of 45 give completion. 30 of 400 and 40 of 250 give ungradable results."
+                },
+                {
+                  "text": "Follow-up completion rose from 40% to 45%, and ungradable results rose from 8% to 11%.",
+                  "feedback": "27 of 60 uses the earlier number of referrals. The second period had 45."
+                },
+                {
+                  "text": "Follow-up completion rose from 6% to 11%, and ungradable results rose from 8% to 16%.",
+                  "feedback": "27 of 250 divides by everyone screened. Completion is a share of those referred."
+                },
+                {
+                  "text": "Follow-up completion rose from 40% to 60%, and ungradable results fell from 16% to 8%.",
+                  "feedback": "The ungradable figures are reversed."
+                }
+              ],
+              "correct": 0,
+              "multi": false,
+              "after": [],
+              "before": [
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "In the next six months the clinic adds transport support and, after a staff vacancy, screens fewer people."
+                },
+                {
+                  "type": "table",
+                  "rows": [
+                    [
+                      "Measure",
+                      "First six months",
+                      "Next six months"
+                    ],
+                    [
+                      "Patients screened",
+                      "400",
+                      "250"
+                    ],
+                    [
+                      "Referral recommended",
+                      "60",
+                      "45"
+                    ],
+                    [
+                      "Completed specialist follow-up",
+                      "24",
+                      "27"
+                    ],
+                    [
+                      "Images ungradable",
+                      "30",
+                      "40"
+                    ]
+                  ]
+                }
+              ]
             }
           ],
           "reading": [],
@@ -4349,6 +4733,11 @@ window.COURSE = {
           "title": "Schünemann HJ, Vist GE, Higgins JPT, et al. Chapter 15: Interpreting results and drawing conclusions. Cochrane Handbook for Systematic Reviews of Interventions.",
           "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15",
           "abstract": "Section 15.4.2: the number needed to treat is the expected number of people who need to receive the experimental rather than the comparator intervention for one additional person to either incur or avoid an event."
+        },
+        {
+          "title": "Beede E, Baylor E, Hersch F, et al. A human-centered evaluation of a deep learning system deployed in clinics for the detection of diabetic retinopathy. CHI 2020.",
+          "url": "https://doi.org/10.1145/3313831.3376718",
+          "abstract": ""
         }
       ],
       "background": [
