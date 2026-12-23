@@ -24,7 +24,7 @@ function openRefPanel(modId,refIdx){
  const panel=document.querySelector('#ref-panel');
  if(!ref||!panel)return;
  const abs=ref.abstract?`<div class="ref-abstract"><h3>Abstract</h3><p>${esc(ref.abstract)}</p></div>`:`<p class="ref-no-abstract">No abstract is stored for this reference. Use the source link below to read the full document.</p>`;
- panel.innerHTML=`<div class="ref-panel-head"><p class="eyebrow">Reference [${Number(refIdx)+1}]</p><button type="button" class="ref-close" data-action="close-ref" aria-label="Close reference panel">×</button></div><h2>${esc(ref.title)}</h2>${abs}<p class="ref-external"><a href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">Open full source ↗</a></p>`;
+ panel.innerHTML=`<div class="ref-panel-head"><p class="eyebrow">Reference [${Number(refIdx)+1}]</p><button type="button" class="ref-close" data-action="close-ref" aria-label="Close reference panel">×</button></div><h2>${esc(ref.title)}</h2>${abs}<p class="ref-external"><a href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">Open full source <svg class="inline-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg></a></p>`;
  panel.hidden=false;
  document.body.classList.add('has-ref-panel');
  panel.focus({preventScroll:true});
@@ -204,28 +204,28 @@ function noteReview(q){
 function calgaryFlow(m,n){
  const maps={
   'education-0':{title:'Using AI as a study partner',steps:[
-   ['1. Start from your lecture notes','Identify concepts or mechanisms that feel fragmented.'],
-   ['2. Prompt for structure or causality','Ask for comparison tables or step-by-step pathophysiology.'],
-   ['3. Verify against primary sources','Check numbers, thresholds and claims in clinical guidelines or textbooks [1][2].'],
-   ['4. Practise active recall','Test yourself one question at a time before reading explanations [4].']
+   ['Start from your lecture notes','Identify concepts or mechanisms that feel fragmented.'],
+   ['Prompt for structure or causality','Ask for comparison tables or step-by-step pathophysiology.'],
+   ['Verify against primary sources','Check numbers, thresholds and claims in clinical guidelines or textbooks [1][2].'],
+   ['Practise active recall','Test yourself one question at a time before reading explanations [4].']
   ]},
   'scribes-0':{title:'Clinical AI scribe workflow',steps:[
-   ['1. Confirm institutional and preceptor approval','Verify whether ambient AI scribing is permitted for your training level and clinical site [1][3].'],
-   ['2. Obtain informed patient consent','Explain how audio is processed and document patient consent before recording [1].'],
-   ['3. Audit the AI draft note','Read the draft note first, then compare every claim against the encounter [2].'],
-   ['4. Author and sign off','Write or revise your own note and verify it with your preceptor [2][3].']
+   ['Confirm institutional and preceptor approval','Verify whether ambient AI scribing is permitted for your training level and clinical site [1][3].'],
+   ['Obtain informed patient consent','Explain how audio is processed and document patient consent before recording [1].'],
+   ['Audit the AI draft note','Read the draft note first, then compare every claim against the encounter [2].'],
+   ['Author and sign off','Write or revise your own note and verify it with your preceptor [2][3].']
   ]},
   'ethics-0':{title:'How AI screening works',steps:[
-   ['1. Photograph','A trained healthcare worker captures retinal photographs.'],
-   ['2. Analyze','The AI analyzes the images for features associated with diabetic retinopathy.'],
-   ['3. Result','The system produces a screening result, such as referral recommended, referral not indicated, or insufficient image quality.'],
-   ['4. Follow up','The clinic communicates the result and arranges appropriate follow-up.']
+   ['Photograph','A trained healthcare worker captures retinal photographs.'],
+   ['Analyze','The AI analyzes the images for features associated with diabetic retinopathy.'],
+   ['Result','The system produces a screening result, such as referral recommended, referral not indicated, or insufficient image quality.'],
+   ['Follow up','The clinic communicates the result and arranges appropriate follow-up.']
   ]},
   'research-0':{title:'PRISMA-aligned AI research workflow',steps:[
-   ['1. Brainstorm search terms','Use AI to explore vocabulary. Build reproducible PRISMA 2020 searches with a librarian [1][3].'],
-   ['2. Lock PICO and protocol','Pre-specify inclusion criteria and outcomes under PRISMA-P with supervisor review [4].'],
-   ['3. Verify extracted data','Check every trial endpoint and confidence interval against published primary tables [5].'],
-   ['4. Use established libraries & disclose','Prompt peer-reviewed R packages, verify with a supervisor, and disclose AI use [9].']
+   ['Brainstorm search terms','Use AI to explore vocabulary. Build reproducible PRISMA 2020 searches with a librarian [1][3].'],
+   ['Lock PICO and protocol','Pre-specify inclusion criteria and outcomes under PRISMA-P with supervisor review [4].'],
+   ['Verify extracted data','Check every trial endpoint and confidence interval against published primary tables [5].'],
+   ['Use established libraries & disclose','Prompt peer-reviewed R packages, verify with a supervisor, and disclose AI use [9].']
   ]}
  };
  const item=maps[`${m.id}-${n}`];
@@ -403,7 +403,7 @@ function lesson(m,sceneIndex,qIndex){
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
  const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)&&qIndex===0?evidence(m,s,sceneIndex,q):'';
  const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:storyHtml(q?q.before:s.reading);
- return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision ↓</button>':''}</div>${story}${visual}</section>`:''}${answered&&q.multi?noteReview(q):''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
+ return `<h1>${esc(s.title)}</h1>${!answered?`${teaching}<section class="scenario" aria-label="Apply in the scenario"><div class="scenario-heading"><h2>Apply it: Alex’s story</h2>${q?'<button type="button" class="text-button" data-action="decision">Go to your decision <svg class="inline-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg></button>':''}</div>${story}${visual}</section>`:''}${answered&&q.multi?noteReview(q):''}${qNav}${q?questionView(q):`<div class="actions">${button('Continue','next')}</div>`}<div class="back">${button('Back','go',qIndex?`${m.id}/${sceneIndex}/${qIndex-1}`:sceneIndex?`${m.id}/${sceneIndex-1}/${Math.max(0,m.scenes[sceneIndex-1].questions.length-1)}`:m.id,true)}</div>`;
 }
 function finish(m){return `<h1>What Alex learned</h1><div class="closing">${textBlocks(m.summary)}</div><div class="actions">${button('Review this module','go',m.id)}${modules.indexOf(m)<modules.length-1?button('Next module','go',modules[modules.indexOf(m)+1].id,true):''}</div>`;}
 function sources(m){return `<h1>Sources & about</h1><p>Made by Karanvir Gill, Arvin Zaker and Luka Vukovic.</p><p>Supervisors: Dr. Rohit Singla (MD, PhD), Dr. Ilker Hacihaliloglu (PhD) and Dr. Ricky Hu (MD, MASc).</p><h2>Foundational curriculum literature</h2><section class="reference"><a href="https://doi.org/10.1038/s41746-024-01307-1" target="_blank" rel="noopener noreferrer">Singla R, Pupic N, Ghaffarizadeh SA, Kim C, Hu R, Forster BB, Hacihaliloglu I. Developing a Canadian artificial intelligence medical curriculum using a Delphi study. NPJ Digit Med. 2024;7:323.</a><p class="ref-note">Three survey rounds with 18 Canadian experts rated 82 of 107 proposed competencies essential, across ethics, law, theory, application, communication, collaboration and quality improvement.</p></section><section class="reference"><a href="https://doi.org/10.1038/s43856-022-00125-4" target="_blank" rel="noopener noreferrer">Hu R, Fan KY, Pandey P, Hu Z, Yau O, Teng M, Wang P, Li T, Ashraf M, Singla R. Insights from teaching artificial intelligence to medical students in Canada. Commun Med (Lond). 2022;2:63.</a><p class="ref-note">Reports a workshop series for three cohorts of medical students and recommends core competencies, AI case studies, experiential learning and multidisciplinary participants.</p></section><h2>${esc(m.label)} references</h2>${m.references.map((r,i)=>`<section class="reference"><span class="ref-num">[${i+1}]</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></section>`).join('')}${m.id==='education'?'<p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener noreferrer">Endocrine Society official guideline recommendations</a></p>':''}<div class="actions">${button('Back to module','go',m.id)}</div>`;}
