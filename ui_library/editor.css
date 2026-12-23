@@ -32,11 +32,10 @@
   flex: 1 1 auto;
 }
 
-@media (min-width: 1000px) {
-  .note-review > .encounter .chat-history {
-    max-height: 720px;
-    overflow-y: auto;
-  }
+/* The transcript shows at full length: the page has the only scrollbar. */
+.note-review > .encounter .chat-history {
+  max-height: none;
+  overflow: visible;
 }
 
 .encounter p {

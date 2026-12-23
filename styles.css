@@ -807,12 +807,7 @@ th,td { vertical-align:top; }
 .compare .chat-history { flex:1; }
 @media(min-width:1000px){ .compare { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
-/* The transcript fills the same height as the draft note and scrolls inside it. */
 .encounter h2 { margin:0; font-size:1.15rem; }
-@media(min-width:1000px){
- .note-review>.encounter .chat-history-wrap { flex:1 1 0; min-height:0; }
- .note-review>.encounter .chat-history { position:absolute; inset:0; max-height:none; }
-}
 
 /* Real chatbot replies */
 .md h4{margin:1rem 0 .4rem;font-size:1rem}
