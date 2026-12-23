@@ -30,12 +30,12 @@
 
 .encounter .chat-history {
   flex: 1 1 auto;
-  max-height: 460px;
 }
 
 @media (min-width: 1000px) {
   .note-review > .encounter .chat-history {
     max-height: 720px;
+    overflow-y: auto;
   }
 }
 

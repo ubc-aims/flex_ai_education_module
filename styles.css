@@ -410,7 +410,6 @@ legend { font-size: 1.15rem; font-weight: 600; line-height: 1.5; margin-bottom: 
 .journey { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; margin: 26px 0; }
 .journey li { margin: 0; padding: 16px; background: var(--tint); border-radius: 7px; font-size: .9rem; }.journey span { display: block; margin-top: 8px; font-size: .82rem; }.journey .barrier { background: var(--warm); }
 .dashboard { background: var(--tint); border-radius: 7px; padding: 20px; margin: 24px 0; }.dashboard>div { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 20px 0; }.dashboard strong { display: block; font-size: 1.8rem; line-height: 1.4; }.dashboard p { font-size: .85rem; }
-@media(min-width:1000px){.page:has(.note-review) { max-width: 1060px; }}
 @media(max-width:600px){.module-tabs { padding: 16px 22px 0; grid-template-columns: repeat(2,minmax(0,1fr)); }.module-tabs button { font-size: .83rem; min-height: 76px; padding: 12px; }.journey { grid-template-columns: 1fr; }.dashboard>div { grid-template-columns: 1fr; }.dashboard>div p { display: flex; align-items: center; gap: 16px; margin: 0; }.dashboard strong { font-size: 1.5rem; min-width: 90px; }}
 .incorrect-code { border-left: 3px solid var(--bad); background: var(--bad-bg); }
 .correct-code { border-left: 3px solid var(--ok); background: var(--ok-bg); }
@@ -791,7 +790,7 @@ th,td { vertical-align:top; }
 .example-code summary { color:var(--link); font-weight:600; }
 
 /* Boxes share the width of the column; the text inside them keeps its line length. */
-.teaching,.result,.policy,.objectives-box,.intro-note,.intro-modules { max-width:none; }
+.teaching,.result,.policy,.objectives-box,.intro-note,.intro-modules,.dev-notice { max-width:none; }
 /* All steps of a module fit on a laptop screen. */
 .scene-tabs .case-track .track-label { font-size:.86rem; padding:6px 8px; }
 .scene-tabs .case-track li:not(:last-child)::after { flex:1 0 4px; }
@@ -807,13 +806,13 @@ th,td { vertical-align:top; }
 .compare h3 { margin:0 0 8px; font-size:1.05rem; }
 .compare .chat-history-wrap { flex:1; margin:0; }
 .compare .chat-history { flex:1; }
-@media(min-width:1000px){ .compare { grid-template-columns:repeat(2,minmax(0,1fr)); } .page:has(.compare) { max-width:1060px; } }
+@media(min-width:1000px){ .compare { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
 /* The transcript fills the same height as the draft note and scrolls inside it. */
 .encounter h2 { margin:0; font-size:1.15rem; }
 @media(min-width:1000px){
  .note-review>.encounter .chat-history-wrap { flex:1 1 0; min-height:0; }
- .note-review>.encounter .chat-history { position:absolute; inset:0; overflow-y:auto; }
+ .note-review>.encounter .chat-history { position:absolute; inset:0; max-height:none; }
 }
 
 /* Real chatbot replies */
@@ -830,3 +829,14 @@ th,td { vertical-align:top; }
 .conversation .scene-narration .table-wrap table { min-width:0; }
 .scene-narration :is(th,td) { overflow-wrap:break-word; }
 @media(max-width:600px){ .scene-narration :is(th,td) { padding-left:4px; padding-right:4px; } }
+
+/* Phones: every step visible in four equal columns, no sideways scrolling. */
+@media(max-width:600px){
+ .scene-tabs { overflow:visible; }
+ .scene-tabs .case-track { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; min-width:0; }
+ .scene-tabs .case-track li::after { display:none; }
+ .scene-tabs .case-track .track-label { width:100%; height:100%; min-height:48px; padding:4px 1px; white-space:normal; line-height:1.25; border-radius:12px; font-size:.75rem; }
+}
+
+/* Side-by-side blocks sit centred, wider than the reading column. */
+@media(min-width:1060px){ .note-review,.compare { width:996px; margin-left:calc(50% - 498px); } }

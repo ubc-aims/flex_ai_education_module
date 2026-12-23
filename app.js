@@ -46,7 +46,7 @@ function referenceText(text){
  ['UBC Library FLEX AI Guide','UBC Library. MD Program: FLEX (MEDD'],['UBC Library FLEX Research Guide','UBC Library. MD Program: FLEX Project'],['PRISMA 2020','Page MJ'],['PRISMA-P','Shamseer L'],['Cochrane RoB 2','Sterne JAC'],['Cochrane Handbook','Higgins JPT'],['Anker et al., EMPEROR-Preserved, 2021','Anker SD'],['Solomon et al., DELIVER, 2022','Solomon SD'],['ICMJE Recommendations on AI Use in Publishing','International Committee'],['ICMJE recommendations','International Committee'],['MIT Libraries','MIT Libraries'],['Stanford’s medical library','Stanford Lane'],
  ['Michael Smith Health Research BC, National Tele-ophthalmology Research Program','Michael Smith'],['Michael Smith Health Research BC','Michael Smith'],['Abràmoff et al., 2018','Abràmoff MD'],['World Health Organization, Ethics and Governance of AI for Health','World Health Organization'],['WHO','World Health Organization'],['Office of the Privacy Commissioner of Canada','Office of the Privacy'],['Health Canada, National Strategy for Eye Care','Health Canada.']
  ];
- const renderCites=str=>esc(str).replace(/\[(\d+)\]/g,(m,num)=>{
+ const renderCites=str=>esc(str).replace(/ ?\[(\d+)\]/g,(m,num)=>{
   const idx=Number(num)-1;
   const r=activeModule?.references?.[idx];
   if(r)return `<sup class="cite"><a href="${esc(r.url)}" class="cite-link" data-action="open-ref" data-mod="${esc(activeModule.id)}" data-ref="${idx}" aria-label="View reference ${num}">[${num}]</a></sup>`;
@@ -360,8 +360,14 @@ function renderItems(items){
   const side=speakerSide(it.speaker,hasPatient);
   convParts.push(chatTurnHtml(it.speaker,textBlocks(it.blocks),side));
  }
+ // A story with no speakers is plain text; headings after the last turn sit below the chat.
+ const turns=items.filter(it=>it.kind==='turn').length;
+ if(!turns)return convParts.join('')+refParts.join('');
+ const shown=items.filter(it=>it.kind!=='reference'),lastTurn=shown.map(it=>it.kind).lastIndexOf('turn');
+ const cut=shown.findIndex((it,i)=>i>lastTurn&&it.blocks[0]?.heading);
+ const after=cut<0?'':convParts.splice(cut).join('');
  const conv=convParts.length?`<div class="chat-history-wrap"><div class="conversation chat-history" tabindex="0" role="log" aria-label="Scenario conversation">${convParts.join('')}</div><button type="button" class="chat-scroll-bottom hidden" aria-label="Scroll to newest message" title="Scroll to bottom"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></button></div>`:'';
- return conv+refParts.join('');
+ return conv+after+refParts.join('');
 }
 function lesson(m,sceneIndex,qIndex){
  const s=m.scenes[sceneIndex],q=s.questions[qIndex];current={m,scene:s,sceneIndex,qIndex,q};
