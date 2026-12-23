@@ -101,28 +101,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex has just finished a lecture on hypertension. The professor discussed renal, endocrine, vascular, and medication-related causes of secondary hypertension.",
-                  "heading": false
+                  "text": "Alex leaves a lecture on secondary hypertension with slides full of causes: kidney, endocrine, vascular and medication-related. They are spread across so many pages that Alex can’t see how they fit together, so Alex opens an AI chatbot."
                 },
                 {
                   "type": "text",
-                  "text": "Looking at the lecture slides, Alex realizes that the information is scattered across multiple sections and is difficult to organize.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex opens an AI chatbot.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex types:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "\"Can you explain secondary hypertension?\"",
-                  "heading": false
+                  "text": "Alex: \"Can you explain secondary hypertension?\""
                 },
                 {
                   "type": "text",
@@ -140,17 +123,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex already recognizes most of these terms.",
-                  "heading": false
+                  "text": "Most of the terms in the reply are familiar. What Alex still can’t do is link each cause to how it raises blood pressure, how it shows up and which test finds it."
                 },
                 {
                   "type": "text",
-                  "text": "The missing link is from each cause to its physiology, clinical features and tests.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Check this reply against: Jones et al., 2025, Section 3.2.3 [1].",
+                  "text": "To check the AI’s answer, see: Jones et al., 2025, section 3.2.3 (Secondary Forms of Hypertension) [1].",
                   "heading": false
                 }
               ]
@@ -248,23 +225,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex now has a much clearer overview of secondary hypertension.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "However, one diagnosis remains confusing: primary aldosteronism.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex understands that excess aldosterone causes hypertension but isn't entirely sure why it can also cause hypokalemia.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex asks the chatbot:",
-                  "heading": false
+                  "text": "The table helps, but one row still puzzles Alex: primary aldosteronism. Alex knows that too much aldosterone raises blood pressure, yet can’t say why it also lowers potassium."
                 },
                 {
                   "type": "text",
@@ -288,12 +249,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex understands the individual facts but still struggles to connect them.",
-                  "heading": false
+                  "text": "Each fact in the reply makes sense on its own. Alex still can’t follow the chain from one to the next."
                 },
                 {
                   "type": "text",
-                  "text": "Check this reply against: Endocrine Society, 2025 [2].",
+                  "text": "To check the AI’s answer, see: Endocrine Society, 2025 [2].",
                   "heading": false
                 }
               ]
@@ -357,8 +317,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex then asks:",
-                  "heading": false
+                  "text": "Alex takes this back to the chatbot."
                 },
                 {
                   "type": "text",
@@ -424,8 +383,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "While reviewing primary aldosteronism, Alex asks:",
-                  "heading": false
+                  "text": "Later, while revising primary aldosteronism, Alex goes back to the chatbot."
                 },
                 {
                   "type": "text",
@@ -454,12 +412,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "During the lecture, the professor mentioned that many patients with primary aldosteronism have normal potassium levels.",
-                  "heading": false
+                  "text": "Something is off. In the lecture, the professor said that many patients with primary aldosteronism have normal potassium."
                 },
                 {
                   "type": "text",
-                  "text": "Check this reply against: Endocrine Society, 2025 [2].",
+                  "text": "To check the AI’s answer, see: Endocrine Society, 2025 [2].",
                   "heading": false
                 }
               ]
@@ -521,18 +478,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The material now seems familiar.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Recognizing it differs from recalling and applying it.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex decides to test their understanding.",
-                  "heading": false
+                  "text": "By now the material looks familiar. Alex knows that recognizing it on a slide is different from recalling it with a patient in front of you, and decides to find out which of the two this is."
                 }
               ],
               "after": []
@@ -658,7 +604,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Check this reply against: Endocrine Society, 2025 [2].",
+                  "text": "To check the AI’s answer, see: Endocrine Society, 2025 [2].",
                   "heading": false
                 }
               ]
@@ -759,28 +705,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A few days later, Alex attends a case-based learning session.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The group is discussing a patient:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Patient: 32-year-old man",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Presentation: Hypertension discovered during a routine assessment.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Clinical findings:",
-                  "heading": false
+                  "text": "A few days later, in a case-based learning session, the group meets a 32-year-old man whose high blood pressure was found at a routine visit. He feels well and takes no medication."
                 },
                 {
                   "type": "text",
@@ -791,7 +716,6 @@ window.COURSE = {
                 {
                   "type": "text",
                   "text": "Potassium: 4.2 mmol/L",
-                  "heading": false,
                   "li": true
                 },
                 {
@@ -802,25 +726,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "No current medications",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "No significant symptoms reported",
-                  "heading": false,
-                  "li": true
-                },
-                {
-                  "type": "text",
-                  "text": "The tutor asks the group to develop a differential diagnosis and identify important additional history, examination findings, and investigations.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex considers using AI to help organize the reasoning process.",
-                  "heading": false
+                  "text": "The tutor asks for a differential diagnosis, plus the history, examination and tests the group still needs. Alex turns to AI to organize the thinking."
                 },
                 {
                   "type": "text",
@@ -849,12 +755,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The group hasn't yet discussed whether the blood pressure has been confirmed outside the clinic, whether there is a family history, whether the patient snores, or whether there are relevant medication or substance exposures.",
-                  "heading": false
+                  "text": "The reply jumps ahead. Nobody has asked yet whether his pressure is also high outside the clinic, whether it runs in his family, whether he snores, or what else he takes."
                 },
                 {
                   "type": "text",
-                  "text": "Check this reply against: Jones et al., 2025 [1]; Endocrine Society, 2025 [2].",
+                  "text": "To check the AI’s answer, see: Jones et al., 2025 [1]; Endocrine Society, 2025 [2].",
                   "heading": false
                 }
               ]
@@ -1000,18 +905,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "In this scenario, Dr. Chen explains that the relevant educational lead has already approved an exceptional, supervised Year 4 learning experience involving the clinic's authorized ambient scribe.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic has confirmed that its platform meets applicable privacy and regulatory requirements.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex will observe Dr. Chen's workflow and practise reviewing an AI-generated note.",
-                  "heading": false
+                  "text": "Dr. Chen has good news: the educational lead has approved a supervised Year 4 exception for the clinic’s authorized scribe, and the clinic has confirmed that it meets privacy and regulatory requirements. Today Alex will watch how she works and practise checking a note it drafts."
                 },
                 {
                   "type": "text",
@@ -1037,13 +931,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex arrives at the clinic at 8:30 AM.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Chen is preparing to see her first patient.",
-                  "heading": false
+                  "text": "It is 8:30 in the morning, and Dr. Chen is getting ready for her first patient."
                 },
                 {
                   "type": "text",
@@ -1101,23 +989,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen answers Mr. Patel's questions using the clinic's approved patient information and consent process.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "She explains how the platform handles and keeps the audio and data.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Mr. Patel agrees to its use.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Chen documents consent according to clinic policy and activates the scribe.",
-                  "heading": false
+                  "text": "Dr. Chen takes his questions one at a time, using the clinic’s approved information, and explains how the audio and data are handled and kept. Mr. Patel agrees. She records his consent and turns the scribe on."
                 },
                 {
                   "type": "text",
@@ -1182,13 +1054,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The first patient is Mr. Patel, a 58-year-old man attending a follow-up appointment for hypertension and type 2 diabetes.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Before the encounter, Dr. Chen explains that the clinic sometimes uses an AI documentation assistant.",
-                  "heading": false
+                  "text": "First in is Mr. Patel, 58, here to follow up on his blood pressure and type 2 diabetes. Before they start, Dr. Chen tells him about the scribe."
                 },
                 {
                   "type": "text",
@@ -1197,8 +1063,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Mr. Patel looks uncertain.",
-                  "heading": false
+                  "text": "Mr. Patel hesitates."
                 },
                 {
                   "type": "text",
@@ -1233,8 +1098,7 @@ window.COURSE = {
             },
             {
               "type": "text",
-              "text": "Dr. Chen begins the appointment while Alex observes.",
-              "heading": false
+              "text": "Alex sits in while Dr. Chen starts the visit."
             },
             {
               "type": "text",
@@ -1313,18 +1177,11 @@ window.COURSE = {
             },
             {
               "type": "text",
-              "text": "After the appointment, the scribe produces a draft note.",
-              "heading": false
+              "text": "When Mr. Patel has left, the scribe’s draft is waiting. Dr. Chen turns the screen toward Alex."
             },
             {
               "type": "text",
-              "text": "Dr. Chen asks Alex to examine the draft note and compare it with the consultation.",
-              "heading": false
-            },
-            {
-              "type": "text",
-              "text": "\"Don't assume the note is correct just because it looks professional. What do you notice?\"",
-              "heading": false
+              "text": "Dr. Chen: \"Don't assume the note is correct just because it looks professional. What do you notice?\""
             },
             {
               "type": "text",
@@ -1526,8 +1383,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The draft note looks polished. It uses appropriate headings, medical terminology, and a familiar SOAP structure.",
-                  "heading": false
+                  "text": "At first glance the draft looks excellent, with tidy SOAP headings and the right medical words. Alex reads it again, line by line, against what was actually said."
                 }
               ]
             }
@@ -1580,8 +1436,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex points out the errors.",
-                  "heading": false
+                  "text": "Alex starts with what stood out."
                 },
                 {
                   "type": "text",
@@ -1600,18 +1455,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen corrects the draft against the encounter and her own clinical assessment before finalizing the documentation.",
-                  "heading": false
+                  "text": "Dr. Chen fixes the draft against the visit and her own assessment before she signs it. Alex has one more question."
                 },
                 {
                   "type": "text",
-                  "text": "Alex asks:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "\"If the AI makes a mistake that nobody catches, who is responsible?\"",
-                  "heading": false
+                  "text": "Alex: \"If the AI makes a mistake that nobody catches, who is responsible?\""
                 }
               ],
               "after": []
@@ -1648,38 +1496,32 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen explains that she has developed a review routine:",
-                  "heading": false
+                  "text": "Dr. Chen walks Alex through the routine she uses on every draft:"
                 },
                 {
                   "type": "text",
                   "text": "Compare the history with what the patient actually reported.",
-                  "heading": false,
-                  "ol": true
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Confirm that examination findings were performed and accurately documented.",
-                  "heading": false,
-                  "ol": true
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Check medication names, doses, allergies, and relevant results.",
-                  "heading": false,
-                  "ol": true
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Verify that the assessment and plan reflect her own decisions.",
-                  "heading": false,
-                  "ol": true
+                  "li": true
                 },
                 {
                   "type": "text",
                   "text": "Correct omissions or fabricated information before authenticating the note.",
-                  "heading": false,
-                  "ol": true
+                  "li": true
                 }
               ]
             }
@@ -1727,23 +1569,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen documents the encounter using the clinic's usual process.",
-                  "heading": false
+                  "text": "Dr. Chen writes the visit up the usual way. Afterwards she asks whether Alex thinks every clinic should use AI scribes one day."
                 },
                 {
                   "type": "text",
-                  "text": "Afterward, she asks Alex whether they think AI scribes should eventually become standard in every clinic.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex considers the potential benefits: less time spent typing, reduced documentation burden, and more opportunity for clinicians to focus on patients.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "But Alex also recognizes the limitations: inaccurate documentation, privacy concerns, consent requirements, cost, unequal access, and the possibility that students may lose opportunities to develop essential documentation skills.",
-                  "heading": false
+                  "text": "Alex can see the appeal: less typing and more time looking at the patient. Alex can also see the costs, from wrong notes and privacy and consent problems to money, unequal access and students who never learn to write a good note."
                 },
                 {
                   "type": "text",
@@ -1769,23 +1599,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Later in the afternoon, Dr. Chen sees another patient.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "This patient has concerns about the privacy of their health information and declines use of the AI scribe.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic is busy, and Dr. Chen is already running behind.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex wonders whether the scribe could still be used if the patient were not named in the generated note.",
-                  "heading": false
+                  "text": "That afternoon another patient says no to the scribe, worried about who will see their health information. The clinic is busy and Dr. Chen is already behind. Alex wonders: could the scribe still run if the note left out the patient’s name?"
                 }
               ]
             }
@@ -1960,23 +1774,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex takes the preliminary terms to a UBC medical librarian.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The librarian helps expand the search, identify relevant controlled vocabulary, and adapt the strategy for MEDLINE, Embase, and other appropriate sources.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex also searches for existing reviews and relevant registered protocols.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The search strategy, databases, search dates, and results are documented.",
-                  "heading": false
+                  "text": "Alex takes the draft terms to a UBC medical librarian, who widens the search, adds controlled vocabulary and adapts it for MEDLINE, Embase and other sources. Alex checks for existing reviews and registered protocols, and writes down the strategy, databases, dates and results."
                 },
                 {
                   "type": "text",
@@ -2007,8 +1805,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex meets with Dr. Lee to discuss the FLEX project.",
-                  "heading": false
+                  "text": "Alex’s FLEX project starts with a meeting with Dr. Lee."
                 },
                 {
                   "type": "text",
@@ -2017,8 +1814,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex opens an AI chatbot.",
-                  "heading": false
+                  "text": "Back at a desk, Alex opens an AI chatbot."
                 },
                 {
                   "type": "text",
@@ -2042,12 +1838,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "This reply is not a reproducible literature search.",
-                  "heading": false
+                  "text": "The reply reads well, but nobody could repeat it: there is no database, search string or date."
                 },
                 {
                   "type": "text",
-                  "text": "Check this reply against: Anker et al., EMPEROR-Preserved, 2021 [7]; Solomon et al., DELIVER, 2022 [8].",
+                  "text": "To check the AI’s answer, see: Anker et al., EMPEROR-Preserved, 2021 [7]; Solomon et al., DELIVER, 2022 [8].",
                   "heading": false
                 }
               ]
@@ -2106,23 +1901,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Lee reviews Alex's proposed design.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "They agree that the protocol must specify whether the review concerns EF of at least 50%, EF above 40%, or a broader population with planned subgroup analyses.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "They also agree to analyze cardiovascular and renal outcomes separately.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex learns about prospective protocol registration, such as PROSPERO where eligible, and the importance of documenting planned analyses before screening and extraction.",
-                  "heading": false
+                  "text": "Alex brings the design to Dr. Lee. They agree that the protocol has to say which ejection fraction group the review is about, and that heart and kidney outcomes will be analyzed separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
                 },
                 {
                   "type": "text",
@@ -2153,23 +1932,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "After reviewing the literature, Alex realizes that the original research question is broad.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Some studies include patients with ejection fraction above 40%, while others include populations with ejection fraction of 50% or greater.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The trials also report different cardiovascular and renal outcomes.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex asks AI:",
-                  "heading": false
+                  "text": "The reading shows Alex that the question is too broad. Some trials enrolled patients with an ejection fraction above 40%, others only 50% or higher, and they report different heart and kidney outcomes."
                 },
                 {
                   "type": "text",
@@ -2198,17 +1961,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The original question concerns HFpEF, but an ejection fraction threshold above 40% includes some patients with mildly reduced ejection fraction.",
-                  "heading": false
+                  "text": "The advice has two problems. A cut-off above 40% lets in patients with mildly reduced ejection fraction, who are outside the HFpEF question. And cardiovascular death, hospitalization and eGFR change are different things that can’t be pooled into one number."
                 },
                 {
                   "type": "text",
-                  "text": "Furthermore, cardiovascular mortality, heart failure hospitalization, and eGFR change are not interchangeable outcomes.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Check this reply against: PRISMA-P [4]; Cochrane Handbook [5].",
+                  "text": "To check the AI’s answer, see: PRISMA-P [4]; Cochrane Handbook [5].",
                   "heading": false
                 }
               ]
@@ -2258,18 +2015,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex and another student begin screening titles and abstracts.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "They identify potentially relevant randomized controlled trials and retrieve the full texts.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex wonders whether AI could save time by screening all the papers and extracting the results automatically.",
-                  "heading": false
+                  "text": "Alex and a classmate start screening titles and abstracts and pull the full texts of the trials that might qualify. It is slow work, and Alex wonders whether AI could just do all of it."
                 },
                 {
                   "type": "text",
@@ -2298,12 +2044,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "An AI system might confuse subgroup results with overall trial results, extract the wrong follow-up period, or mistake a composite outcome for an individual endpoint.",
-                  "heading": false
+                  "text": "It sounds easy. But a chatbot can take a subgroup result for the whole trial, pick the wrong follow-up period, or report a combined outcome as if it were a single one."
                 },
                 {
                   "type": "text",
-                  "text": "Check this reply against: Cochrane Handbook [5]; evidence synthesis position statement [13].",
+                  "text": "To check the AI’s answer, see: Cochrane Handbook [5]; evidence synthesis position statement [13].",
                   "heading": false
                 }
               ],
@@ -2373,8 +2118,12 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex checks the original paper [7] and discovers that the approximately 21% relative reduction (HR 0.79; 95% CI, 0.69 to 0.90) refers to the trial's primary composite outcome of cardiovascular death or hospitalization for heart failure—not cardiovascular mortality alone.",
-                  "heading": false
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Alex opens the original paper [7]. The 21% reduction (HR 0.79; 95% CI, 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
                 },
                 {
                   "type": "text",
@@ -2489,13 +2238,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex also learns that the choice of model should be prespecified and justified before seeing the pooled results.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "For renal outcomes, Dr. Lee emphasizes that an improvement in eGFR slope is not the same as demonstrating a reduction in clinical kidney failure events.",
-                  "heading": false
+                  "text": "Dr. Lee adds two points. The model is chosen and justified before anyone sees the pooled results, and a better eGFR slope does not prove that fewer patients reach kidney failure."
                 },
                 {
                   "type": "text",
@@ -2526,13 +2269,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex has completed the initial data extraction and meets with Dr. Lee to discuss the analysis.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The dataset contains several kinds of outcomes:",
-                  "heading": false
+                  "text": "With the first round of data extracted, Alex has to plan the analysis with Dr. Lee. The outcomes are a mixed set:"
                 },
                 {
                   "type": "text",
@@ -2566,13 +2303,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex asks AI:",
-                  "heading": false
+                  "text": "Before the meeting, Alex asks the chatbot."
                 },
                 {
                   "type": "text",
-                  "text": "\"Which statistical tests should I use for my meta-analysis?\"",
-                  "heading": false
+                  "text": "Alex: \"Which statistical tests should I use for my meta-analysis?\""
                 },
                 {
                   "type": "text",
@@ -2596,12 +2331,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The trials report time-to-event outcomes using hazard ratios, while eGFR slope is a continuous outcome. Renal composite endpoints may differ between studies.",
-                  "heading": false
+                  "text": "That would mix unlike numbers. The trials report time-to-event outcomes as hazard ratios, eGFR slope is a continuous measure, and the kidney composites are not defined the same way in every trial."
                 },
                 {
                   "type": "text",
-                  "text": "Check this reply against: Cochrane Handbook [5].",
+                  "text": "To check the AI’s answer, see: Cochrane Handbook [5].",
                   "heading": false
                 }
               ]
@@ -2687,13 +2421,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex has never written statistical code before and does not want to rely on debugging custom formulas by hand.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex runs the same task twice, without and then with a named R library [12].",
-                  "heading": false
+                  "text": "Alex has never written statistical code and has no wish to debug formulas by hand. To see what difference the prompt makes, Alex asks for the same analysis twice, first without naming an R library and then with one [12]."
                 },
                 {
                   "type": "text",
@@ -2727,8 +2455,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Because no package was specified, the model wrote raw DerSimonian-Laird math and a manual base-R plot. Alex would have to verify every formula, heterogeneity estimator, and confidence-interval calculation by hand.",
-                  "heading": false
+                  "text": "With no package named, the chatbot wrote the statistics and the plot from scratch. Alex would have to check every formula by hand."
                 },
                 {
                   "type": "text",
@@ -2922,18 +2649,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex compares the two paragraphs against the trial abstracts [7] [8].",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The revised version is clearer and more concise without altering the verified findings or overstating mortality or renal claims.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Lee reminds Alex that journal and institutional rules about AI-assisted writing vary, and that AI use may need to be disclosed [9].",
-                  "heading": false
+                  "text": "Alex checks both paragraphs against the abstracts [7] [8]. The edit is shorter and clearer, and it claims nothing more about death or kidneys than the original did. Dr. Lee adds that journals and institutions differ on AI writing help, and that it may need to be disclosed [9]."
                 },
                 {
                   "type": "text",
@@ -2964,23 +2680,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "After completing the analysis, Alex begins drafting the manuscript.",
-                  "heading": false
+                  "text": "The analysis is done and the writing begins. The methods won’t come together and the discussion keeps repeating itself, so Alex asks the chatbot."
                 },
                 {
                   "type": "text",
-                  "text": "The methods section is difficult to organize, and the discussion feels repetitive.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex asks AI:",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "\"Write the results and discussion for my systematic review.\"",
-                  "heading": false
+                  "text": "Alex: \"Write the results and discussion for my systematic review.\""
                 },
                 {
                   "type": "text",
@@ -3004,18 +2708,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex clicks the cited trial abstracts [7] [8] to check whether the AI's claims actually match the published results.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "EMPEROR-Preserved [7] and DELIVER [8] met their primary composite endpoints (cardiovascular death or worsening heart failure), driven primarily by reductions in heart failure hospitalization. Cardiovascular mortality alone was not significantly reduced, and renal composite endpoints differed across trials.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex also realizes that the chatbot has not been given the actual results of the systematic review.",
-                  "heading": false
+                  "text": "It sounds convincing, so Alex opens the two trial abstracts [7] [8]. EMPEROR-Preserved [7] and DELIVER [8] did meet their main combined endpoints, mostly through fewer heart failure hospitalizations. Cardiovascular death on its own was not significantly lower, and the kidney outcomes differed. The chatbot had also never seen the review’s results."
                 }
               ]
             }
@@ -3081,13 +2774,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex has finished the FLEX project.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "AI helped with several stages:",
-                  "heading": false
+                  "text": "The FLEX project is finished, and AI had a hand in several stages of it:"
                 },
                 {
                   "type": "text",
@@ -3127,13 +2814,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before submitting the work, Alex reviews the journal's author instructions, the ICMJE recommendations [9], and the AI guidance from MIT Libraries [10] and Stanford’s medical library [11].",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex wonders whether AI use needs to be disclosed.",
-                  "heading": false
+                  "text": "Before submitting, Alex reads the journal’s author instructions, the ICMJE recommendations [9] and the AI guidance from MIT Libraries [10] and Stanford’s medical library [11]. Does any of this need to be disclosed?"
                 }
               ]
             }
@@ -3288,26 +2969,26 @@ window.COURSE = {
           "questions": [
             {
               "id": "ethics-1-1",
-              "question": "What is the most important potential benefit of introducing this technology in a rural community?",
+              "question": "From that trial week, how many patients still need to travel for an eye assessment?",
               "choices": [
                 {
-                  "text": "It brings screening and the subsequent specialist examination into the same local visit.",
-                  "feedback": "The story describes local screening only. Specialist assessment happens later."
+                  "text": "2",
+                  "feedback": "The 5 who were flagged need one too."
                 },
                 {
-                  "text": "It brings retinal screening closer to home and may identify people needing assessment earlier.",
-                  "feedback": "This is the potential access benefit described. Subsequent assessment still needs a functioning pathway."
+                  "text": "5",
+                  "feedback": "Two more were sent for an examination because of a symptom the screen does not check."
                 },
                 {
-                  "text": "It reduces travel for screening and therefore resolves the main barriers to specialist follow-up.",
-                  "feedback": "Screening access can improve while travel and other referral barriers remain."
+                  "text": "7",
+                  "feedback": "5 flagged by the system and 2 with blurred vision. A negative screen is not a full eye examination."
                 },
                 {
-                  "text": "It reduces specialist demand by reserving referrals for patients with a confirmed eye diagnosis.",
-                  "feedback": "The screening result recommends further assessment. It does not establish a confirmed diagnosis for every referred patient."
+                  "text": "25",
+                  "feedback": "These were not flagged. Only 2 of them had another reason to be examined."
                 }
               ],
-              "correct": 1,
+              "correct": 2,
               "multi": false,
               "after": [
                 {
@@ -3339,13 +3020,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex arrives at the rural family medicine clinic.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Chen, the supervising family physician, introduces a new diabetic retinopathy screening program.",
-                  "heading": false
+                  "text": "Alex’s new placement is a rural family medicine clinic. On the first morning Dr. Chen, the supervising family physician, shows off something new: screening for diabetic eye disease."
                 },
                 {
                   "type": "text",
@@ -3364,8 +3039,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The system is intended to detect signs of diabetic retinopathy that warrant referral. It does not replace a comprehensive eye examination or assess every possible eye disease.",
-                  "heading": false
+                  "text": "She adds a caution. The system looks for diabetic retinopathy that needs referral. It is not a full eye examination and it does not check for every eye disease."
+                },
+                {
+                  "type": "text",
+                  "text": "Last week they tried it on 30 patients. The system recommended referral for 5 and not for 25. Two of those 25 mentioned that far-off signs had become blurry, so Dr. Chen sent them for a full eye examination as well."
                 }
               ]
             },
@@ -3420,26 +3098,26 @@ window.COURSE = {
           "questions": [
             {
               "id": "ethics-2-1",
-              "question": "Which interpretation is most appropriate?",
+              "question": "What should Alex tell Mr. Singh?",
               "choices": [
                 {
-                  "text": "It establishes retinopathy, while the specialist visit determines its severity and treatment.",
-                  "feedback": "The result is a screening recommendation, not a definitive diagnosis that leaves only staging to be resolved."
+                  "text": "Your left eye needs a specialist to look at it. We don’t yet know how serious it is.",
+                  "feedback": "The report points to the left eye and recommends assessment. It gives no severity."
                 },
                 {
-                  "text": "It supports further assessment, while the diagnosis and management still require evaluation.",
-                  "feedback": "This interprets the referral recommendation without treating it as a complete diagnostic or treatment assessment."
+                  "text": "Your right eye needs a specialist to look at it. We don’t yet know how serious it is.",
+                  "feedback": "The report found no referable findings in the right eye."
                 },
                 {
-                  "text": "It should be confirmed by another AI screen before the clinic initiates a specialist referral.",
-                  "feedback": "The stated pathway recommends referral. Adding a model confirmation step could defer the indicated assessment."
+                  "text": "Your left eye has disease that threatens your sight. The specialist will choose the treatment.",
+                  "feedback": "The report does not say how severe the findings are."
                 },
                 {
-                  "text": "It establishes a high chance of sight-threatening disease, although the exact stage remains uncertain.",
-                  "feedback": "The supplied result alone does not establish that specific probability or severity."
+                  "text": "Only your left eye will need checking. Your right eye has been cleared.",
+                  "feedback": "Screening does not clear an eye. A specialist examination covers both."
                 }
               ],
-              "correct": 1,
+              "correct": 0,
               "multi": false,
               "before": [
                 {
@@ -3482,6 +3160,10 @@ window.COURSE = {
                   "type": "text",
                   "text": "This is a screening result, not a definitive diagnosis or treatment plan.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Under the result, the report lists each eye: right eye, no referable findings; left eye, findings suggest referable retinopathy."
                 },
                 {
                   "type": "text",
@@ -3702,23 +3384,23 @@ window.COURSE = {
           "questions": [
             {
               "id": "ethics-3-1",
-              "question": "What is the most appropriate response?",
+              "question": "What happens next for Mr. Dhillon?",
               "choices": [
                 {
-                  "text": "Explain the technical limitation and arrange routine rescreening at the next scheduled interval.",
-                  "feedback": "Ungradable is not a reassuring negative result. Default routine rescreening can miss the required assessment pathway."
+                  "text": "He is referred to the eye clinic today.",
+                  "feedback": "The clinic rule allows one more try with dilating drops first."
                 },
                 {
-                  "text": "Explain the uncertainty and follow the ungradable-image pathway, including further assessment when indicated.",
-                  "feedback": "Repeated ungradable images require the established pathway. A missing result does not show that disease is absent."
+                  "text": "He gets dilating drops and one more photograph, then a referral if that fails.",
+                  "feedback": "This follows the rule Dr. Chen described."
                 },
                 {
-                  "text": "Repeat photographs until the system returns a grade, then use that result as the assessment endpoint.",
-                  "feedback": "Repeated attempts alone do not replace escalation when images remain ungradable."
+                  "text": "He is booked to be photographed again at his yearly visit.",
+                  "feedback": "He has no result, so he cannot wait a year."
                 },
                 {
-                  "text": "Use the absence of an AI disease flag to choose a lower-priority follow-up appointment.",
-                  "feedback": "No reliable interpretation was produced. Absent flags cannot establish lower disease risk or urgency."
+                  "text": "The technician keeps photographing until the system gives a grade.",
+                  "feedback": "The rule stops the attempts after one dilated try."
                 }
               ],
               "correct": 1,
@@ -3731,18 +3413,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen explains that image quality can be affected by cataracts, small pupils, media opacity, camera technique, and other factors.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex realizes that the program needs a plan for patients whose images cannot be interpreted.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Otherwise, some patients could leave without meaningful screening or follow-up.",
-                  "heading": false
+                  "text": "Dr. Chen explains that a cataract, small pupils, other cloudiness in the eye or the way the camera was used can all spoil an image. Alex sees why the clinic has a rule: without a plan for unreadable photographs, patients like Mr. Dhillon could go home without ever being screened."
                 },
                 {
                   "type": "text",
@@ -3768,18 +3439,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Later that morning, another patient undergoes screening.",
-                  "heading": false
+                  "text": "Dr. Chen: \"Before we start, our rule here: after two failed photographs, we use drops to widen the pupil and try once more. If that fails too, I refer.\""
                 },
                 {
                   "type": "text",
-                  "text": "The first set of retinal photographs is blurry.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The technician repeats the imaging, but the system returns:",
-                  "heading": false
+                  "text": "Later that morning it is Mr. Dhillon’s turn. His first photographs come out blurry. The technician takes them again and the screen shows:"
                 },
                 {
                   "type": "text",
@@ -3788,18 +3452,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Insufficient image quality.",
-                  "heading": false
+                  "text": "Insufficient image quality. Unable to provide a reliable screening result."
                 },
                 {
                   "type": "text",
-                  "text": "Unable to provide a reliable screening result.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The patient asks whether this means their eyes are healthy.",
-                  "heading": false
+                  "text": "Mr. Dhillon: \"So does that mean my eyes are fine?\""
                 }
               ]
             },
@@ -3854,23 +3511,23 @@ window.COURSE = {
           "questions": [
             {
               "id": "ethics-4-1",
-              "question": "What would be the most appropriate way to evaluate whether the screening program is equitable?",
+              "question": "How many of the older patients with cataracts have had neither a screening result nor an eye examination?",
               "choices": [
                 {
-                  "text": "Compare diagnostic accuracy by group, using only patients whose images the AI could grade.",
-                  "feedback": "Excluding ungradable images can hide an important source of unequal screening performance and access."
+                  "text": "3",
+                  "feedback": "These 3 are the ones who did get an examination."
                 },
                 {
-                  "text": "Compare performance, ungradable rates, screening access and follow-up across relevant patient groups.",
-                  "feedback": "This examines multiple points where unequal benefit may arise, using appropriate reliable data and privacy safeguards."
+                  "text": "9",
+                  "feedback": "12 had no result and 3 of them were examined, so 9 have had nothing."
                 },
                 {
-                  "text": "Compare referral rates by group and use similar rates as evidence that the program is equitable.",
-                  "feedback": "Similar referral rates need not imply similar disease burden, access, diagnostic performance or completed follow-up."
+                  "text": "12",
+                  "feedback": "3 of these have since been examined."
                 },
                 {
-                  "text": "Compare screening participation by group and assess diagnostic quality using the overall validated accuracy.",
-                  "feedback": "Local subgroup performance and follow-up can differ even when participation is similar and overall validation looks good."
+                  "text": "28",
+                  "feedback": "These 28 are the ones who got a result."
                 }
               ],
               "correct": 1,
@@ -3951,23 +3608,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "After several weeks, the clinic reviews the screening program.",
-                  "heading": false
+                  "text": "A few weeks in, the clinic looks back at how screening is going. Alex notices a pattern: older patients with cataracts get more ungradable results. The clinic also serves people from several communities and backgrounds."
                 },
                 {
                   "type": "text",
-                  "text": "Alex notices that the system produces more ungradable results among older patients with cataracts.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic also serves patients from several different communities and backgrounds.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex asks Dr. Chen:",
-                  "heading": false
+                  "text": "So far 40 older patients with cataracts have been screened. For 12 of them the system could not grade the images, and 3 of those 12 have since had an eye examination."
                 },
                 {
                   "type": "text",
@@ -4062,26 +3707,26 @@ window.COURSE = {
           "questions": [
             {
               "id": "ethics-5-1",
-              "question": "What is the most appropriate response?",
+              "question": "What should Alex say to Ms. Williams first?",
               "choices": [
                 {
-                  "text": "The clinic approved the platform. I can explain access now and confirm any company reuse after screening.",
-                  "feedback": "The patient has asked about reuse before deciding. The patient needs that answer now, even for an approved system."
+                  "text": "Your name is taken off before the software sees the pictures, so they can’t be traced to you.",
+                  "feedback": "Retinal images can remain identifiable or linkable."
                 },
                 {
-                  "text": "Your name is separated from the images, so we can describe storage without discussing possible secondary use.",
-                  "feedback": "Removing a name does not resolve the questions about access, retention or reuse."
+                  "text": "The clinic approved this system, so your pictures stay private. The company can answer about training.",
+                  "feedback": "Approval does not answer her question, and the clinic owes her that answer."
                 },
                 {
-                  "text": "Let’s check the approved information about access, storage, reuse and your choices before you decide.",
-                  "feedback": "This addresses the actual questions without inventing assurances about arrangements the team has not checked."
+                  "text": "Let’s take the pictures now and go through storage and reuse when your result is ready.",
+                  "feedback": "She needs the answer before she decides."
                 },
                 {
-                  "text": "You can decline company reuse later. For today, we can proceed under the clinic’s general screening consent.",
-                  "feedback": "The story does not establish that later opt-out or general consent covers the proposed uses."
+                  "text": "Your pictures are health information that can be linked to you. Let’s check where they go before you decide.",
+                  "feedback": "It is honest about identifiability and answers her before anything is taken."
                 }
               ],
-              "correct": 2,
+              "correct": 3,
               "multi": false,
               "after": [
                 {
@@ -4091,13 +3736,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen uses the clinic's approved patient information materials to explain the system.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Ms. Williams is given an opportunity to ask questions and make an informed decision.",
-                  "heading": false
+                  "text": "Dr. Chen goes through the clinic’s approved patient information with her, and Ms. Williams gets time to ask questions before she decides."
                 },
                 {
                   "type": "text",
@@ -4174,13 +3813,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A patient named Ms. Williams arrives for screening.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "She is comfortable having retinal photographs taken but becomes concerned when she learns that AI will analyze the images.",
-                  "heading": false
+                  "text": "Ms. Williams is happy to have her eyes photographed until she hears that AI will read the pictures."
                 },
                 {
                   "type": "text",
@@ -4189,13 +3822,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex initially considers reassuring her that the images are anonymous.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "However, Dr. Chen explains that retinal images are health information and may remain identifiable or linkable to a patient.",
-                  "heading": false
+                  "text": "Alex nearly tells her not to worry, the pictures are anonymous. Dr. Chen stops that: retinal images are health information and can stay linked to the person."
                 }
               ]
             },
@@ -4269,26 +3896,26 @@ window.COURSE = {
           "questions": [
             {
               "id": "ethics-6-1",
-              "question": "What is the most appropriate next step?",
+              "question": "Which offer removes both problems Mr. Singh named?",
               "choices": [
                 {
-                  "text": "Keep the referral open and send reminders, allowing the patient to book once transport becomes available.",
-                  "feedback": "Reminders do not address the identified transport and work barriers or assess clinical urgency."
+                  "text": "A weekday appointment, with money for gas.",
+                  "feedback": "It still costs him a workday, and his wife cannot drive him."
                 },
                 {
-                  "text": "Explain the risks again and ask the patient to prioritize attendance before discussing practical arrangements.",
-                  "feedback": "He already wants to attend. Repeating risk information does not resolve the barriers or identify a feasible pathway."
+                  "text": "A weekday appointment, with a volunteer driver.",
+                  "feedback": "The ride is solved but he still loses a day of work."
                 },
                 {
-                  "text": "Discuss barriers and clinical urgency, then coordinate feasible transport, navigation or outreach support.",
-                  "feedback": "This responds to the reason the referral is not reachable and links support to the needed timing of care."
+                  "text": "An appointment on his day off, with money for gas.",
+                  "feedback": "Money for gas does not help with a long trip his wife cannot drive."
                 },
                 {
-                  "text": "Offer repeat local screening while he arranges travel, deferring referral coordination until symptoms develop.",
-                  "feedback": "Repeat screening does not replace indicated assessment, and symptom onset is not established as a safe trigger for follow-up."
+                  "text": "An appointment on his day off, with a seat on a patient bus.",
+                  "feedback": "No lost pay and no need for a driver."
                 }
               ],
-              "correct": 2,
+              "correct": 3,
               "multi": false,
               "after": [
                 {
@@ -4298,13 +3925,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen contacts the referral coordinator to explore available options.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Depending on the patient's clinical needs and available local resources, possibilities may include transportation support, coordinated appointments, visiting ophthalmology services, or other appropriate referral arrangements.",
-                  "heading": false
+                  "text": "Dr. Chen calls the referral coordinator. Depending on how urgent his eyes are and what exists locally, the answer might be help with transport, appointments booked together or a visiting eye service."
                 },
                 {
                   "type": "text",
@@ -4335,28 +3956,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Two weeks later, Alex reviews the screening program with Dr. Chen.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Mr. Singh, the patient from Scene 2, was referred for further ophthalmic assessment after his positive AI screening result.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "However, he has not attended the appointment.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Alex initially assumes that Mr. Singh forgot or did not understand the importance of follow-up.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "Dr. Chen calls him to ask what happened.",
-                  "heading": false
+                  "text": "Two weeks later, going over the program with Dr. Chen, Alex finds that Mr. Singh never went to his eye appointment. Did he forget, or not grasp that it mattered? Dr. Chen phones him to find out."
                 },
                 {
                   "type": "text",
@@ -4446,23 +4046,23 @@ window.COURSE = {
           "questions": [
             {
               "id": "ethics-7-1",
-              "question": "How should the clinic evaluate the program's success?",
+              "question": "What share of the patients who needed a specialist have seen one so far?",
               "choices": [
                 {
-                  "text": "Compare screening volume and referral numbers with the prior service to estimate the program’s clinical benefit.",
-                  "feedback": "Those counts describe activity and recommendations. They cannot show whether patients were assessed in time or benefited."
+                  "text": "6%",
+                  "feedback": "That is 24 out of all 400 screened."
                 },
                 {
-                  "text": "Compare accuracy and completed referrals overall, using the combined results to judge benefit across groups.",
-                  "feedback": "Overall figures can conceal differences in access and outcomes between groups and omit follow-up timing."
+                  "text": "15%",
+                  "feedback": "That is the share of screened patients who were referred, 60 of 400."
                 },
                 {
-                  "text": "Assess reach, performance, timely follow-up, patient barriers, group differences and subsequent clinical outcomes.",
-                  "feedback": "This evaluates the pathway beyond screening throughput and recognizes both access and downstream outcomes."
+                  "text": "40%",
+                  "feedback": "24 of the 60 referred. This belongs beside the 400 in the report."
                 },
                 {
-                  "text": "Compare completion among patients who accepted appointments, excluding those unable to arrange travel.",
-                  "feedback": "Excluding people who cannot travel hides the access failure the program needs to evaluate."
+                  "text": "60%",
+                  "feedback": "That is the share still waiting, 36 of 60."
                 }
               ],
               "correct": 2,
@@ -4475,28 +4075,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex and Dr. Chen propose several improvements.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The program should monitor how many patients receive screening, how many require referral, how many complete follow-up, and how long patients wait.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic should also examine whether travel distance, income-related barriers, disability, language needs, and other relevant factors affect access, using appropriate privacy safeguards and community engagement.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The team discusses whether more outreach clinics, transportation support, or coordinated referral services could improve outcomes.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "They also recognize that a screening program should be evaluated for unintended consequences, including unnecessary referrals, missed disease, and the diversion of resources from other needed services.",
-                  "heading": false
+                  "text": "Alex and Dr. Chen suggest changes. Track how many people are screened, referred and seen, and how long they wait. Ask whether distance, income, disability or language keeps some of them away, with privacy protections and the community involved. Consider more outreach clinics, transport help or coordinated referrals. And watch for harm, such as needless referrals, missed disease and money pulled from other services."
                 },
                 {
                   "type": "text",
@@ -4522,13 +4101,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "At the end of the initiative, the clinic prepares a report for its regional health authority.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The initial results look encouraging.",
-                  "heading": false
+                  "text": "Six months in, the clinic has to report to its regional health authority, and the first numbers look good."
                 },
                 {
                   "type": "text",
@@ -4567,18 +4140,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Follow-up completion depends partly on the time elapsed and the urgency of the referral.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "The clinic administrator is pleased that 400 patients received screening without needing to travel to an ophthalmology clinic.",
-                  "heading": false
-                },
-                {
-                  "type": "text",
-                  "text": "However, only 24 of the 60 patients with referral-recommended results (40%) have completed specialist follow-up.",
-                  "heading": false
+                  "text": "The administrator is delighted: 400 people were screened without travelling to an eye clinic. Alex looks further down the table, at what happened to the people who were told they needed a specialist. Some of them may not be due yet."
                 }
               ]
             },

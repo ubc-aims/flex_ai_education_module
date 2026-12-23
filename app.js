@@ -280,10 +280,11 @@ const SPEAKER_SIDES={
  'Mr. Patel':'left',
  'Mr. Singh':'left',
  'Ms. Williams':'left',
+ 'Mr. Dhillon':'left',
  'AI chatbot':'left',
  'AI screening system':'left'
 };
-const PATIENT_SPEAKERS=new Set(['Mr. Patel','Mr. Singh','Ms. Williams']);
+const PATIENT_SPEAKERS=new Set(['Mr. Dhillon','Mr. Patel','Mr. Singh','Ms. Williams']);
 function speakerSide(speaker,hasPatient){
  if(!Object.prototype.hasOwnProperty.call(SPEAKER_SIDES,speaker))throw new Error('Unmapped speaker: '+speaker);
  if(speaker==='Dr. Chen'&&hasPatient)return 'right';
@@ -303,7 +304,7 @@ function parseSceneItems(blocks){
  for(let i=0;i<blocks.length;i++){
   const b=blocks[i],t=b.text||'';
   if(/^Estimated duration:/.test(t))continue;
-  if(/^(References?|Check this reply against):/.test(t)){flush();items.push({kind:'reference',text:t});continue;}
+  if(/^(References?|To check the AI’s answer, see):/.test(t)){flush();items.push({kind:'reference',text:t});continue;}
   const named=t.match(/^([^:]{1,40}):\s*["“](.*)/);
   if(named&&Object.prototype.hasOwnProperty.call(SPEAKER_SIDES,named[1])){flush();speaker=named[1];pending=[{type:'text',text:named[2].replace(/["”]$/,'')}];flush();continue;}
   if(/^(Alex types:|Alex then asks:|Alex asks the chatbot:|Alex asks:|Alex asks AI:)$/.test(t)){
