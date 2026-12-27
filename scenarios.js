@@ -991,7 +991,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Understand the tool before using it",
-            "explanation": "An ambient scribe listens to an encounter and produces a draft. Liking the idea does not mean you may use it. First find out whether this particular system and your role are permitted in this setting, who supervises you and how consent will be obtained.\n\nHeidi, Tali and Empathia are examples. All three were in a BC trial of AI scribes [7]. The Canadian Medical Protective Association advises getting consent before recording and reviewing every note the scribe writes [6].",
+            "explanation": "UBC limits who may use an ambient scribe, when and with whose agreement. Read its guidelines [1][2] before you decide what is allowed here.\n\nHeidi, Tali and Empathia are examples. All three were in a BC trial of AI scribes [7]. The Canadian Medical Protective Association advises getting consent before recording and reviewing every note the scribe writes [6].",
             "application": "",
             "terms": [
               [
@@ -1045,7 +1045,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen takes his questions one at a time, using the clinic’s approved information, and explains what is recorded, who can open it, how the data are handled and how long they are kept. It adds a few minutes to a busy morning. Mr. Patel agrees. She records his consent, turns the scribe on, and his shoulders drop an inch."
+                  "text": "Dr. Chen takes his questions one at a time, using the clinic’s approved information, and explains what is recorded, who can open it, how the data are handled and how long they are kept. Mr. Patel agrees. She documents his consent and starts the scribe."
                 },
                 {
                   "type": "text",
@@ -1110,7 +1110,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Mr. Patel, 58, has come about his blood pressure and his type 2 diabetes. He sits down, sets his cap on his knee and notices the small microphone on the desk. Dr. Chen gets to it before he can ask."
+                  "text": "Mr. Patel, 58, has come about his blood pressure and his type 2 diabetes. He sits down, sets his cap on his knee and notices the small microphone on the desk. Dr. Chen explains the scribe before turning it on."
                 },
                 {
                   "type": "text",
@@ -1332,7 +1332,7 @@ window.COURSE = {
           ],
           "teaching": {
             "title": "Review against what actually happened",
-            "explanation": "A fluent draft invites a quick skim. Read the encounter before you judge the note, and keep hold of the symptoms, the medication use, what was examined and what was agreed. A statement belongs in the note only if it accurately reflects the encounter.",
+            "explanation": "A fluent draft invites a quick skim. Read the encounter before you judge the note, and keep hold of the symptoms, the medication use, what was examined and what was agreed. Check encounter details against the visit, and the assessment and plan against your clinical judgment.",
             "application": "",
             "terms": [
               [
@@ -1471,7 +1471,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Look for additions, omissions and changed meaning",
-            "explanation": "The errors that matter rarely look like errors. A symptom goes missing, a missed dose becomes good adherence, an examination appears that nobody performed, or a plan turns up that nobody agreed to. Look for additions, omissions and changed meaning.",
+            "explanation": "A symptom goes missing, a missed dose becomes good adherence, an examination appears that nobody performed, or a plan turns up that nobody agreed to. Look for additions, omissions and changed meaning.",
             "application": ""
           }
         },
@@ -1665,7 +1665,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex thinks of Dr. Chen watching Mr. Patel while the scribe did the typing, and of the 10 mg that nobody prescribed. Less typing and more attention for the patient are real gains. The costs are real too, from wrong notes and privacy and consent problems to money, unequal access and students who never learn to write a good note."
+                  "text": "Alex thinks of Dr. Chen watching Mr. Patel while the scribe did the typing, and of the 10 mg that nobody prescribed. Less typing is the appeal. The worries are wrong notes, privacy and consent, money, unequal access and students who never learn to write a good note."
                 },
                 {
                   "type": "text",
@@ -1809,7 +1809,7 @@ window.COURSE = {
       "id": "research",
       "label": "AI for Research",
       "title": "From research question to manuscript",
-      "description": "Alex has a FLEX project, a supervisor named Dr. Lee and a question about SGLT2 inhibitors in heart failure with preserved ejection fraction (HFpEF).",
+      "description": "Alex has a FLEX project and a supervisor named Dr. Lee. The question is how SGLT2 inhibitors affect heart and kidney outcomes in heart failure with preserved ejection fraction (HFpEF).",
       "duration": "Estimated 15–20 minutes",
       "sourceTab": "t.furte4vj53l4",
       "objectives": [
@@ -2007,7 +2007,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. The protocol will say so, define HFpEF that way and analyze heart and kidney outcomes separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off and analyze heart and kidney outcomes separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
                 },
                 {
                   "type": "text",
@@ -2591,7 +2591,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "With no package named, the chatbot wrote the statistics and the plot from scratch. It may well run. Alex cannot tell whether every line is right, and would have to check each formula by hand."
+                  "text": "With no package named, the chatbot wrote the statistics and the plot from scratch. It may run without an error, which is no proof that the estimator and the weights match the plan."
                 },
                 {
                   "type": "text",
@@ -2850,7 +2850,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. EMPEROR-Preserved [7] and DELIVER [8] did lower their main combined endpoint of cardiovascular death or worsening heart failure, mostly through fewer heart failure events. Cardiovascular death on its own was not significantly lower, and the kidney outcomes differed. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Both drugs did lower the main combined endpoint of cardiovascular death or worsening heart failure compared with placebo, mostly through fewer heart failure events. Neither result shows that cardiovascular death on its own fell. In DELIVER its hazard ratio was 0.88 (95% CI 0.74 to 1.05), and the EMPEROR-Preserved effect came mainly from fewer hospitalizations. The two trials also defined kidney outcomes differently. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -3085,8 +3085,8 @@ window.COURSE = {
         }
       ],
       "background": [
-        "A systematic review answers a defined research question using explicit methods for finding, selecting and evaluating studies. SGLT2 inhibitors are a class of medicines, and you do not need to know the trials beforehand.",
-        "AI can speed up much of this project. At almost every stage it can also put a confident mistake into the paper."
+        "A systematic review answers a defined research question using explicit methods for finding, selecting and evaluating studies.",
+        "Alex uses AI to draft search terms, explain code and edit prose, and checks each output against a source."
       ]
     },
     {
@@ -3162,7 +3162,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex’s new placement is a rural family medicine clinic. On the first morning Dr. Chen, the supervising family physician, can hardly wait to show off what is new in the back room, a camera that screens for diabetic eye disease."
+                  "text": "Alex’s new placement is a rural family medicine clinic. On the first morning Dr. Chen, the supervising family physician, can hardly wait to show Alex the back room, where the clinic now takes retinal photographs for AI screening."
                 },
                 {
                   "type": "text",
@@ -3227,7 +3227,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Word about the camera gets around. Mrs. Bell, 66, who has type 2 diabetes, comes in asking to have her picture taken. Her vision has not changed. Settling into the chair, she mentions that an ophthalmologist examined her dilated eyes two months ago, found mild retinopathy and booked her to return in the spring."
+                  "text": "Word about the camera gets around. Mrs. Bell, 66, who has type 2 diabetes, comes in asking to have her picture taken. Her vision has not changed. Settling into the chair, she mentions that an ophthalmologist examined her eyes with dilating drops two months ago, found mild retinopathy and booked her to return in the spring."
                 }
               ]
             }
@@ -3774,7 +3774,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A few weeks in, the clinic looks back at how screening is going. Alex notices who keeps turning up in the failed pile. Older patients with cataracts get more ungradable results. The clinic also serves people from several communities and backgrounds."
+                  "text": "A few weeks in, the clinic looks back at how screening is going. Alex reviews the ungradable images and sees that many come from older patients with cataracts. The clinic also serves people from several communities and backgrounds."
                 },
                 {
                   "type": "text",
@@ -3867,8 +3867,8 @@ window.COURSE = {
           ],
           "reading": [],
           "teaching": {
-            "title": "Ask who benefits and who is missed",
-            "explanation": "A tool can score well overall and still fail the same people again and again. Ask who benefits and who is missed. Look at image quality, diagnostic performance, access to screening and completion of follow-up for each group.",
+            "title": "Compare the groups",
+            "explanation": "Look at image quality, diagnostic performance, access to screening and completion of follow-up for each group.",
             "application": ""
           }
         },
@@ -4134,7 +4134,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A week after sending Mr. Singh’s referral, Alex is going over the list with Dr. Chen and stops at a familiar name. Mr. Singh never went to his eye appointment. The camera worked, the system flagged him, the referral was sent, and nobody has examined his eyes. Did he forget, or not grasp that it mattered? Dr. Chen phones him to find out."
+                  "text": "A week after sending Mr. Singh’s referral, Alex is going over the list with Dr. Chen and stops at a familiar name. Mr. Singh never went to his eye appointment. The camera worked, the system flagged him, the referral was sent, and nobody has examined his eyes. Dr. Chen phones him to find out."
                 },
                 {
                   "type": "text",
