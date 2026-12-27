@@ -715,7 +715,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "When the tutor comes back around, Alex does not offer a single diagnosis. Alex offers a ranked list, the questions that would reorder it and the first tests. “Good,” the tutor says. “Now let’s go and ask him.” On Monday night Alex had a pile of causes. Now there is a way through them.",
+                  "text": "When the tutor comes back around, Alex does not offer a single diagnosis. Alex offers a ranked list, the questions that would reorder it and the first tests. “Good,” the tutor says. “Which of those would you ask him first?” On Monday night Alex had a pile of causes. Now there is a way through them.",
                   "heading": false
                 },
                 {
@@ -1332,7 +1332,7 @@ window.COURSE = {
           ],
           "teaching": {
             "title": "Review against what actually happened",
-            "explanation": "A fluent draft invites a quick skim. Read the encounter before you judge the note, and keep hold of the symptoms, the medication use, what was examined and what was agreed. Check encounter details against the visit, and the assessment and plan against your clinical judgment.",
+            "explanation": "Check symptoms, medication use and examination findings against the encounter, and the assessment and plan against your clinical judgment.",
             "application": "",
             "terms": [
               [
@@ -1866,7 +1866,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex takes the draft terms to a UBC medical librarian, who widens the search, adds controlled vocabulary and adapts it for MEDLINE, Embase and other sources. Alex checks for existing reviews and registered protocols, and writes down the strategy, databases, dates and results. Now someone else could run it and see how the papers were found."
+                  "text": "Alex takes the draft terms to a UBC medical librarian, who widens the search, adds controlled vocabulary and adapts it for MEDLINE, Embase and other sources. Alex checks for existing reviews and registered protocols, and saves the search for each source as it was run, with its date, filters and limits. Now someone else could run it again."
                 },
                 {
                   "type": "text",
@@ -2067,7 +2067,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "“Maximize sample size” sounds like something a good researcher would say. It would also answer a different question. A cut-off above 40% also takes in patients with mildly reduced ejection fraction, so whether they belong in the question has to be decided before anything is pooled. And cardiovascular death, hospitalization and eGFR change measure different things, so each is pooled on its own."
+                  "text": "“Maximize sample size” sounds like something a good researcher would say. It would also answer a different question. A cut-off above 40% also takes in patients with mildly reduced ejection fraction, so whether they belong in the question has to be decided before anything is pooled. And cardiovascular death, hospitalization and eGFR change measure different things, so they are analyzed separately and pooled only where the trials measured them comparably."
                 },
                 {
                   "type": "text",
@@ -2080,7 +2080,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Define what question the review answers",
-            "explanation": "Every later step depends on the question. PICO means population, intervention, comparator and outcomes. PRISMA-P [4] is a checklist for review protocols. Think about what should be settled before anyone sees a result.",
+            "explanation": "Every later step depends on the question. PICO means population, intervention, comparator and outcomes. PRISMA-P [4] is a checklist for review protocols. Think about what should be settled before screening begins.",
             "application": ""
           }
         },
@@ -2235,7 +2235,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% lower hazard (HR 0.79; 95% CI, 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
+                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% lower hazard (HR 0.79, 95% CI 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
                 },
                 {
                   "type": "text",
@@ -2449,7 +2449,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "One model, one plot, one number to show Dr. Lee. It would also mix unlike numbers. The trials report time-to-event outcomes as hazard ratios, eGFR slope is a continuous measure, and the kidney composites are not defined the same way in every trial."
+                  "text": "One model, one plot, one number to show Dr. Lee. It would also mix unlike numbers. The trials report time-to-event outcomes as hazard ratios, the eGFR results are differences in annual slope, and the kidney composites are not defined the same way in every trial."
                 },
                 {
                   "type": "text",
@@ -2800,7 +2800,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Use AI to edit clarity, grammar and structure. Do not let it change results, citations or conclusions.",
+                  "text": "Use AI to edit for clarity, grammar and structure. Do not let it change results, citations or conclusions.",
                   "heading": false
                 },
                 {
@@ -2850,7 +2850,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Both drugs did lower the main combined endpoint of cardiovascular death or worsening heart failure compared with placebo, mostly through fewer heart failure events. Neither result shows that cardiovascular death on its own fell. In DELIVER its hazard ratio was 0.88 (95% CI 0.74 to 1.05), and the EMPEROR-Preserved effect came mainly from fewer hospitalizations. The two trials also defined kidney outcomes differently. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Against placebo, empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization, and dapagliflozin that of cardiovascular death or worsening heart failure, which included urgent visits. Neither result shows that cardiovascular death on its own fell. In DELIVER its hazard ratio was 0.88 (95% CI 0.74 to 1.05), and the EMPEROR-Preserved effect came mainly from fewer hospitalizations. The two trials also defined kidney outcomes differently, and a slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -2858,7 +2858,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give writing help verified material",
-            "explanation": "A model that has not seen your results can still write a fluent Results section about them. Think about which parts of a paper only you can answer for.",
+            "explanation": "A model that has not seen your results can still write a fluent Results section about them. Every claim in your paper is yours to check.",
             "application": ""
           }
         },
@@ -4392,7 +4392,7 @@ window.COURSE = {
                       "27"
                     ],
                     [
-                      "Images ungradable",
+                      "Patients with ungradable images",
                       "30",
                       "40"
                     ]
