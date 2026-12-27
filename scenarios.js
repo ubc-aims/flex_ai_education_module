@@ -507,13 +507,7 @@ window.COURSE = {
                   "text": "Wednesday. Alex scrolls through the notes and everything looks familiar, which is comforting and proves nothing. Recognizing a diagnosis on a slide is easy. Pulling it out of your own head while a tutor waits is the part that counts. Alex decides to find out tonight, before the group does."
                 }
               ],
-              "after": [
-                {
-                  "type": "text",
-                  "text": "Alex sends the prompt, and the chatbot writes the first case.",
-                  "heading": false
-                }
-              ]
+              "after": []
             },
             {
               "id": "education-4-2",
@@ -715,7 +709,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "When the tutor comes back around, Alex does not offer a single diagnosis. Alex offers a ranked list, the questions that would reorder it and the first tests. “Good,” the tutor says. “Which of those would you ask him first?” On Monday night Alex had a pile of causes. Now there is a way through them.",
+                  "text": "When the tutor comes back around, Alex does not offer a single diagnosis. Alex offers a ranked list, the questions that would reorder it and the first tests. “Good,” the tutor says. “What would you ask him first?” On Monday night Alex had a pile of causes. Now there is a way through them.",
                   "heading": false
                 },
                 {
@@ -1471,7 +1465,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Look for additions, omissions and changed meaning",
-            "explanation": "A symptom goes missing, a missed dose becomes good adherence, an examination appears that nobody performed, or a plan turns up that nobody agreed to. Look for additions, omissions and changed meaning.",
+            "explanation": "A symptom goes missing, a missed dose becomes good adherence, an examination appears that nobody performed, or a plan turns up that nobody agreed to.",
             "application": ""
           }
         },
@@ -1535,7 +1529,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen fixes the draft against the visit and her own assessment, line by line, before she signs it. Her name goes at the bottom. Alex watches her type it and has one more question."
+                  "text": "Dr. Chen fixes the draft against the visit and her own assessment, line by line, before she signs it. Alex watches and has one more question."
                 },
                 {
                   "type": "text",
@@ -1612,7 +1606,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Correct omissions or fabricated information before authenticating the note.",
+                  "text": "Fix omissions and inaccuracies before signing.",
                   "li": true
                 }
               ]
@@ -2007,7 +2001,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off, name the outcomes before screening. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The kidney measures are annual eGFR slope and each trial’s composite with its definition. Heart and kidney outcomes are analyzed separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off. The outcomes are named before screening too. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The two composites differ only in whether urgent visits count, so they plan to pool them, say so, and check whether hospitalization alone changes the answer. The kidney measures are annual eGFR slope and each trial’s composite with its definition. Heart and kidney outcomes are analyzed separately. Alex and the librarian widen the search to match and rerun it before screening. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
                 },
                 {
                   "type": "text",
@@ -2235,7 +2229,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% lower hazard (HR 0.79, 95% CI 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
+                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% lower hazard (HR 0.79, 95% CI 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone. Next time Alex asks for the hazard ratio and its confidence interval, for a named outcome."
                 },
                 {
                   "type": "text",
@@ -2387,7 +2381,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The first round of data is in, and it is messier than any textbook example. Dr. Lee wants to plan the analysis together. Here is what Alex has to work with."
+                  "text": "The first round of data is in, and it is messier than any textbook example. Dr. Lee wants to go through the planned analysis with Alex before anything is pooled. Here is what Alex has to work with."
                 },
                 {
                   "type": "text",
@@ -2725,7 +2719,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). Other data could split them.",
+                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With other data the two estimators can give different results.",
                   "heading": false
                 }
               ]
@@ -2810,7 +2804,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "References: Anker et al., EMPEROR-Preserved, 2021 [7] and result slides [16]; Solomon et al., DELIVER, 2022 [8]; Sharma et al. on EMPEROR-Preserved kidneys [17]; Mc Causland et al. on DELIVER kidneys [18]; ICMJE Recommendations on AI Use in Publishing [9].",
+                  "text": "Reference: ICMJE Recommendations on AI Use in Publishing [9].",
                   "heading": false
                 }
               ],
@@ -2855,7 +2849,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Against placebo, empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization, and dapagliflozin that of cardiovascular death or worsening heart failure, which included urgent visits. Neither result shows that cardiovascular death on its own fell. Its hazard ratio was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved and 0.88 (95% CI 0.74 to 1.05) in DELIVER. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more, and DELIVER’s post hoc one a fall of 50% or more, among other kidney events. Neither trial established a reduction in its composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization versus placebo [7]. Dapagliflozin lowered the hazard of cardiovascular death or worsening heart failure, including urgent visits [8]. Neither result shows that cardiovascular death on its own fell. Its hazard ratio was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved [16] and 0.88 (95% CI 0.74 to 1.05) in DELIVER [8]. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more [17], and DELIVER’s post hoc one a fall of 50% or more, among other kidney events [18]. Neither trial established a reduction in its composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -2969,7 +2963,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Keep a record of AI assistance",
-            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nJournals set their own rules, so read yours before you submit. An AI tool cannot be an author, and you are responsible for everything it produced [9]. ICMJE asks you to describe AI use in the cover letter and in the paper [9]. For AI used to prepare the manuscript, Elsevier journals want a declaration just before the references, and AI used in the research itself is described in the Methods [14]. BMJ wants it in the contributor section, with more detail in the methods for research use [15]. Do not cite AI output as a primary source [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nStanford’s medical library says to keep protected health information out of AI tools, report the tool and version, and keep a person checking the work [11]. MIT Libraries says to cite AI use in the text, the references or the acknowledgements [10].",
+            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nJournals set their own rules, so read yours before you submit. AI tools cannot be authors. You are responsible for the AI-assisted material you submit [9]. ICMJE asks you to describe AI use in the cover letter and in the paper [9]. For AI used to prepare the manuscript, Elsevier journals want a declaration just before the references, and AI used in the research itself is described reproducibly in the Methods or another relevant section [14]. BMJ wants it in the contributor section, with more detail in the methods for research use [15]. Do not cite AI output as a primary source [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nStanford’s medical library says to keep protected health information out of AI tools, report the tool and version, and keep a person checking the work [11]. MIT Libraries says to cite AI use in the text, the references or the acknowledgements [10].",
             "application": ""
           }
         }
@@ -3660,7 +3654,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "The technician takes the left eye again while the patient waits.",
+                  "text": "The technician photographs the left eye again while the patient waits.",
                   "heading": false
                 }
               ],
@@ -4154,7 +4148,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A week after sending Mr. Singh’s referral, Alex is going over the list with Dr. Chen and stops at a familiar name. Mr. Singh never went to his eye appointment. The camera worked, the system flagged him, the referral was sent, and nobody has examined his eyes. Dr. Chen phones him to find out."
+                  "text": "A week after Dr. Chen sends the referral, Alex is going over the list with her and stops at a familiar name. Mr. Singh never went to his eye appointment. The camera worked, the system flagged him, the referral was sent, and nobody has examined his eyes. Dr. Chen phones him to find out."
                 },
                 {
                   "type": "text",
@@ -4239,7 +4233,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check whether a referral is reachable",
-            "explanation": "A referral is only the start of a visit that the patient still has to make. Listen for what stands in the way.",
+            "explanation": "A referral does not mean the patient will get to the appointment. Ask what would prevent them from attending.",
             "application": ""
           }
         },
