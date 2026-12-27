@@ -1386,7 +1386,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Think of the next doctor who opens this chart. They would read that Mr. Patel takes every dose, never feels dizzy, had a normal neurological examination and is now on 10 mg of ramipril. None of it is true, and all of it would look routine.",
+                  "text": "Think of the next doctor who opens this chart. They would read that Mr. Patel takes every dose, has no dizziness, had a normal neurological examination and is due to go up to 10 mg of ramipril. None of it is true, and all of it would look routine.",
                   "heading": false
                 }
               ],
@@ -4021,7 +4021,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "Dr. Chen books the Saturday list and reserves Mr. Singh’s seat on the patient bus. Three weeks later he rides in, and an ophthalmologist examines both eyes.",
+                  "text": "Dr. Chen books the Saturday list and reserves Mr. Singh’s seat on the patient bus. On the Saturday he rides in, and an ophthalmologist examines both eyes.",
                   "heading": false
                 }
               ],
