@@ -108,7 +108,7 @@ function textBlocks(blocks){
  }
  endList();flush();return html;
 }
-function policy(){return `<aside class="policy"><h2>UBC scribe rules in this scenario</h2><p><b>Years 1–3:</b> no independent ambient AI scribing. <b>Year 4 electives:</b> exceptional use requires educational-lead approval, preceptor agreement and informed patient consent.</p><p>In all years, students write their own clinical documentation.</p><a href="https://med-fom-mednet.sites.olt.ubc.ca/files/2026/04/MDUP-Use-of-Generative-Artificial-Intelligence-Gen-AI-Guideline-1.pdf" target="_blank" rel="noopener noreferrer">Ambient scribing guideline</a> · <a href="https://med-fom-mednet.sites.olt.ubc.ca/files/2026/04/MDUP-Use-of-Large-Language-Models-LLMs-in-Clinical-Documentation-Guideline-1.pdf" target="_blank" rel="noopener noreferrer">Clinical documentation guideline</a></aside>`;}
+function policy(){return `<aside class="policy"><h2>UBC rules for scribes and chatbots</h2><p>Scene 1 applies them to Alex’s placement. Read them before you use either on a real placement.</p><a href="https://med-fom-mednet.sites.olt.ubc.ca/files/2026/04/MDUP-Use-of-Generative-Artificial-Intelligence-Gen-AI-Guideline-1.pdf" target="_blank" rel="noopener noreferrer">Ambient scribing guideline</a> · <a href="https://med-fom-mednet.sites.olt.ubc.ca/files/2026/04/MDUP-Use-of-Large-Language-Models-LLMs-in-Clinical-Documentation-Guideline-1.pdf" target="_blank" rel="noopener noreferrer">Clinical documentation guideline</a></aside>`;}
 function courseIntro(){
  const courseObj=(window.COURSE.objectives||[]).map(v=>`<li>${esc(v)}</li>`).join('');
  const cards=modules.map((mod,i)=>`<button type="button" class="intro-module-card" data-action="tab" data-value="${mod.id}"><strong>${i+1}. ${esc(mod.label)}</strong><span>${esc(mod.title)}</span></button>`).join('');
@@ -206,14 +206,14 @@ function noteReview(q){
 function calgaryFlow(m,n){
  const maps={
   'education-0':{title:'Using AI as a study partner',steps:[
-   ['Start from your lecture notes','Identify concepts or mechanisms that feel fragmented.'],
-   ['Ask for what you are missing','Name the concept or link you still lack.'],
-   ['Verify against primary sources','Check numbers, thresholds and claims in clinical guidelines or textbooks [1][2].'],
-   ['Practise active recall','Test what you can produce without the page [4].']
+   ['Your notes','Which parts feel disconnected?'],
+   ['Your prompt','What exactly are you missing?'],
+   ['Your check','What would confirm a claim [1][2]?'],
+   ['Your memory','What can you produce without the page [4]?']
   ]},
   'scribes-0':{title:'Clinical AI scribe workflow',steps:[
    ['Confirm institutional and preceptor approval','Verify whether ambient AI scribing is permitted for your training level and clinical site [1][3].'],
-   ['Obtain informed patient consent','Explain how audio is processed and document patient consent before recording [1].'],
+   ['Patient consent','Settle what the patient hears and decides before anything is recorded [1].'],
    ['Audit the AI draft note','Read the draft note first, then compare every claim against the encounter [2].'],
    ['Author and sign off','Write or revise your own note and verify it with your preceptor [2][3].']
   ]},
@@ -224,10 +224,10 @@ function calgaryFlow(m,n){
    ['Follow up','The clinic communicates the result and arranges appropriate follow-up.']
   ]},
   'research-0':{title:'PRISMA-aligned AI research workflow',steps:[
-   ['Brainstorm search terms','Use AI to explore vocabulary. Report searches as PRISMA 2020 sets out [1][3].'],
-   ['Lock PICO and protocol','Pre-specify inclusion criteria and outcomes under PRISMA-P with supervisor review [4].'],
-   ['Verify extracted data','Check every trial endpoint and confidence interval against published primary tables [5].'],
-   ['Use established libraries & disclose','Prompt peer-reviewed R packages, verify with a supervisor, and disclose AI use [9].']
+   ['Search','What would let someone else repeat it [1][3]?'],
+   ['Protocol','What has to be settled before results are seen [4]?'],
+   ['Extraction','Where does each number come from [5]?'],
+   ['Analysis and reporting','Who can check the code, and what must be declared [9]?']
   ]}
  };
  const item=maps[`${m.id}-${n}`];

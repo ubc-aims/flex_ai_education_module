@@ -14,11 +14,11 @@ window.COURSE = {
       "duration": "Estimated 10–15 minutes",
       "sourceTab": "t.0",
       "objectives": [
-        "Turn scattered lecture notes into comparison tables that connect mechanisms, clinical clues, and initial tests.",
-        "Prompt for step-by-step cellular and physiological mechanisms when summary explanations skip causal links.",
-        "Spot confident false claims in chatbot answers and check them against primary reference texts.",
-        "Set up one-question-at-a-time case practice that withholds explanations until you attempt an answer.",
-        "Separate educational brainstorming from clinical authority when evaluating an individual patient."
+        "Use a chatbot to organize lecture material you find scattered.",
+        "Get an explanation of a mechanism that you can repeat in your own words.",
+        "Judge how far to trust a confident chatbot answer.",
+        "Use a chatbot to test what you can recall.",
+        "Recognize where study help ends and clinical authority begins."
       ],
       "scenes": [
         {
@@ -768,7 +768,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "“What’s your differential,” the tutor asks, “and what do you still need to know?” Six people look at their laptops. Alex types the case into the chatbot."
+                  "text": "“What’s your differential,” the tutor asks, “and what do you still need to know?” Six people look at their laptops. Alex jots down two possibilities, then types the case, a teaching case with no real patient, into the chatbot."
                 },
                 {
                   "type": "text",
@@ -864,7 +864,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "Alex has pages of slides, an AI chatbot and three days. The chatbot will answer anything Alex types. What comes back depends on what Alex asks for, and on whether Alex notices when it is wrong."
+        "Alex has pages of slides, an AI chatbot and three days. Alex can ask it anything. What comes back depends on what Alex asks for, and on whether Alex notices when it is wrong."
       ]
     },
     {
@@ -875,11 +875,11 @@ window.COURSE = {
       "duration": "Estimated 12–15 minutes",
       "sourceTab": "t.ldpzup5a7j34",
       "objectives": [
-        "Explain how ambient scribes turn spoken clinical conversations into draft encounter notes.",
-        "Apply UBC rules governing student use of ambient scribes and large language models in clinical documentation.",
-        "Obtain and document informed patient consent before recording an encounter, and respect refusals.",
-        "Audit draft notes against the encounter to catch fabricated findings, omissions, and unauthorized plans.",
-        "Fulfill student and preceptor sign-off duties while protecting clinical reasoning and the patient relationship."
+        "Explain how ambient scribes turn a conversation into a draft note.",
+        "Decide whether you may use a scribe in a given placement.",
+        "Handle a patient’s questions and decision about the scribe.",
+        "Review a draft note against the encounter it came from.",
+        "Know who answers for what goes into the record."
       ],
       "scenes": [
         {
@@ -1045,7 +1045,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen takes his questions one at a time, using the clinic’s approved information, and explains how the audio and data are handled and kept. It adds a few minutes to a busy morning. Mr. Patel agrees. She records his consent, turns the scribe on, and his shoulders drop an inch."
+                  "text": "Dr. Chen takes his questions one at a time, using the clinic’s approved information, and explains what is recorded, who can open it, how the data are handled and how long they are kept. It adds a few minutes to a busy morning. Mr. Patel agrees. She records his consent, turns the scribe on, and his shoulders drop an inch."
                 },
                 {
                   "type": "text",
@@ -1813,11 +1813,11 @@ window.COURSE = {
       "duration": "Estimated 15–20 minutes",
       "sourceTab": "t.furte4vj53l4",
       "objectives": [
-        "Draft initial search terms for unfamiliar topics while building reproducible database strategies with a librarian.",
-        "Structure PICO protocols and eligibility criteria with supervisor input.",
-        "Check extracted trial endpoints and effect sizes against published primary tables.",
-        "Match statistical models to outcome types, prompt AI to use established statistical libraries, and verify outputs with a supervisor.",
-        "Edit manuscript prose without altering verified results, and disclose tool usage under journal and institutional policies."
+        "Use a chatbot to start a literature search on an unfamiliar topic.",
+        "Turn a broad topic into a review question and protocol.",
+        "Judge AI help with screening and data extraction.",
+        "Plan an analysis and the code that runs it.",
+        "Use AI on a manuscript and report that use."
       ],
       "scenes": [
         {
@@ -1972,7 +1972,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Keep the broader EF range and separate outcomes during analysis, documenting the choice after extraction.",
-                  "feedback": "This changes the intended population and postpones design decisions that should be resolved in the research question and protocol."
+                  "feedback": "This leaves the population and outcomes to be settled after extraction, when the results can already steer them."
                 },
                 {
                   "text": "Define the population and outcomes with the supervisor, then record the planned methods in a review protocol.",
@@ -2007,7 +2007,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They agree that the protocol has to say which ejection fraction group the review is about, and that heart and kidney outcomes will be analyzed separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. The protocol will say so, define HFpEF that way and analyze heart and kidney outcomes separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
                 },
                 {
                   "type": "text",
@@ -2067,7 +2067,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "“Maximize sample size” sounds like something a good researcher would say. It would also answer a different question. A cut-off above 40% also takes in patients with mildly reduced ejection fraction, so whether they belong in the question has to be decided before anything is pooled. And cardiovascular death, hospitalization and eGFR change are different things that can’t be pooled into one number."
+                  "text": "“Maximize sample size” sounds like something a good researcher would say. It would also answer a different question. A cut-off above 40% also takes in patients with mildly reduced ejection fraction, so whether they belong in the question has to be decided before anything is pooled. And cardiovascular death, hospitalization and eGFR change measure different things, so each is pooled on its own."
                 },
                 {
                   "type": "text",
@@ -2850,7 +2850,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. EMPEROR-Preserved [7] and DELIVER [8] did meet their main combined endpoints, mostly through fewer heart failure hospitalizations. Cardiovascular death on its own was not significantly lower, and the kidney outcomes differed. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. EMPEROR-Preserved [7] and DELIVER [8] did lower their main combined endpoint of cardiovascular death or worsening heart failure, mostly through fewer heart failure events. Cardiovascular death on its own was not significantly lower, and the kidney outcomes differed. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -3098,10 +3098,10 @@ window.COURSE = {
       "sourceTab": "t.j42zwwf8yssh",
       "objectives": [
         "Describe how community retinal photography and automated screening fit into rural diabetic eye care.",
-        "Interpret screening sensitivity, false positives, false negatives, and ungradable images for patients.",
-        "Evaluate how training cohorts and cataract prevalence shape subgroup performance and algorithmic bias.",
-        "Protect patient data through authorized clinical systems and clear secondary-use governance.",
-        "Address travel, cost, and follow-up barriers so local screening translates into completed specialist care."
+        "Explain screening results and their limits to patients.",
+        "Judge whether a screening program serves all its patients.",
+        "Answer patients’ questions about their images and data.",
+        "Judge what happens to patients after a screening result."
       ],
       "scenes": [
         {
@@ -4404,7 +4404,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Judge the service by what happens next",
-            "explanation": "A count of people screened shows that the program was busy. To know whether it helped, look at whether follow-up happened, how quickly and who was held back. A percentage needs a clear numerator, denominator and reporting period.",
+            "explanation": "A count of people screened shows that the program was busy. To judge it, look at what happened to people after their result. A percentage needs a clear numerator, denominator and reporting period.",
             "application": ""
           }
         }
