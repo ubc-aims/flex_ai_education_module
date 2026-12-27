@@ -864,7 +864,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "Alex has pages of slides, an AI chatbot and three days. Alex can ask it anything. What comes back depends on what Alex asks for, and on whether Alex notices when it is wrong."
+        "Alex has pages of slides, an AI chatbot and three days. Alex can ask it anything. The prompt shapes the reply. Alex still has to check it before using it."
       ]
     },
     {
@@ -1332,7 +1332,7 @@ window.COURSE = {
           ],
           "teaching": {
             "title": "Review against what actually happened",
-            "explanation": "Check symptoms, medication use and examination findings against the encounter, and the assessment and plan against your clinical judgment.",
+            "explanation": "Check symptoms, medication use and examination findings against the encounter, and confirm the assessment and plan with the clinician who made them.",
             "application": "",
             "terms": [
               [
@@ -1576,7 +1576,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "Alex closes the chatbot window, reads the note aloud and fixes the clumsy sentences by hand.",
+                  "text": "Later, Alex writes an independent student note, closes the chatbot window, reads the note aloud and fixes the clumsy sentences by hand.",
                   "heading": false
                 }
               ],
@@ -1597,7 +1597,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Confirm that examination findings were performed and accurately documented.",
+                  "text": "Confirm which examinations were performed and check what the note says they found.",
                   "li": true
                 },
                 {
@@ -2007,7 +2007,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off, name the primary cardiovascular outcome and the kidney measures before screening, and analyze heart and kidney outcomes separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off, name the outcomes before screening. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The kidney measures are annual eGFR slope and each trial’s composite with its definition. Heart and kidney outcomes are analyzed separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
                 },
                 {
                   "type": "text",
@@ -2391,7 +2391,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Time to cardiovascular death or heart failure hospitalization",
+                  "text": "Time to cardiovascular death or heart failure hospitalization (DELIVER also counted urgent heart failure visits)",
                   "heading": false,
                   "li": true
                 },
@@ -2725,7 +2725,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan. Run side by side, both give a pooled HR of 0.80 (95% CI 0.73 to 0.89), because the estimated between-study variance is zero here. Other data could split them.",
+                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). Other data could split them.",
                   "heading": false
                 }
               ]
@@ -2810,7 +2810,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "References: Anker et al., EMPEROR-Preserved, 2021 [7] and result slides [16]; Solomon et al., DELIVER, 2022 [8]; kidney analyses [17][18]; ICMJE Recommendations on AI Use in Publishing [9].",
+                  "text": "References: Anker et al., EMPEROR-Preserved, 2021 [7] and result slides [16]; Solomon et al., DELIVER, 2022 [8]; Sharma et al. on EMPEROR-Preserved kidneys [17]; Mc Causland et al. on DELIVER kidneys [18]; ICMJE Recommendations on AI Use in Publishing [9].",
                   "heading": false
                 }
               ],
@@ -2855,7 +2855,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Against placebo, empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization, and dapagliflozin that of cardiovascular death or worsening heart failure, which included urgent visits. Neither result shows that cardiovascular death on its own fell. Its hazard ratio was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved and 0.88 (95% CI 0.74 to 1.05) in DELIVER. The kidney composites differed too. EMPEROR-Preserved counted a sustained eGFR fall of 40% or more, DELIVER’s post hoc composite needed 50% or more, and neither drug reduced its composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Against placebo, empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization, and dapagliflozin that of cardiovascular death or worsening heart failure, which included urgent visits. Neither result shows that cardiovascular death on its own fell. Its hazard ratio was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved and 0.88 (95% CI 0.74 to 1.05) in DELIVER. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more, and DELIVER’s post hoc one a fall of 50% or more, among other kidney events. Neither trial established a reduction in its composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -2863,7 +2863,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give writing help verified material",
-            "explanation": "A model that has not seen your results can still write a fluent Results section about them. Every claim in your paper is yours to check.",
+            "explanation": "A model can write a fluent Results section when you have given it no results. Every claim in your paper is yours to check.",
             "application": ""
           }
         },
@@ -2969,7 +2969,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Keep a record of AI assistance",
-            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nJournals set their own rules, so read yours before you submit. An AI tool cannot be an author, and you are responsible for everything it produced [9]. ICMJE asks you to describe AI use in the cover letter and in the paper [9]. Elsevier journals want a declaration just before the references [14]. BMJ wants it in the contributor section, with more detail in the methods for research use [15]. Do not cite AI output as a primary source [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nStanford’s medical library says to keep protected health information out of AI tools, report the tool and version, and keep a person checking the work [11]. MIT Libraries says to cite AI use in the text, the references or the acknowledgements [10].",
+            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nJournals set their own rules, so read yours before you submit. An AI tool cannot be an author, and you are responsible for everything it produced [9]. ICMJE asks you to describe AI use in the cover letter and in the paper [9]. For AI used to prepare the manuscript, Elsevier journals want a declaration just before the references, and AI used in the research itself is described in the Methods [14]. BMJ wants it in the contributor section, with more detail in the methods for research use [15]. Do not cite AI output as a primary source [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nStanford’s medical library says to keep protected health information out of AI tools, report the tool and version, and keep a person checking the work [11]. MIT Libraries says to cite AI use in the text, the references or the acknowledgements [10].",
             "application": ""
           }
         }
