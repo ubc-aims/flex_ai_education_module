@@ -762,7 +762,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "“What’s your differential,” the tutor asks, “and what do you still need to know?” Six people look at their laptops. Alex jots down two possibilities, then types the case, a teaching case with no real patient, into the chatbot."
+                  "text": "“What’s your differential and what do you still need to know?” the tutor asks. Six people look at their laptops. Alex jots down two possibilities, then types the case, a teaching case with no real patient, into the chatbot."
                 },
                 {
                   "type": "text",
@@ -858,7 +858,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "Alex has pages of slides, an AI chatbot and three days. Alex can ask it anything. The prompt shapes the reply. Alex still has to check it before using it."
+        "Alex has pages of slides, an AI chatbot and three days. Alex can ask it to organize them. The prompt shapes the reply. Alex still has to check it before using it."
       ]
     },
     {
@@ -941,7 +941,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen has good news. The educational lead has approved a supervised Year 4 exception for Alex, and the clinic has confirmed that its authorized scribe meets privacy and regulatory requirements. Today Alex will watch how she works and practise checking a note it drafts. The first name on the list is Mr. Patel."
+                  "text": "The educational lead has approved a supervised Year 4 exception for Alex, and the clinic has confirmed that its authorized scribe meets privacy and regulatory requirements. Today Alex will watch how she works and practise checking a note it drafts. The first name on the list is Mr. Patel."
                 },
                 {
                   "type": "text",
@@ -1570,7 +1570,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "Later, Alex writes an independent student note, closes the chatbot window, reads the note aloud and fixes the clumsy sentences by hand.",
+                  "text": "Later, Alex writes and revises a separate student note without the chatbot.",
                   "heading": false
                 }
               ],
@@ -1582,7 +1582,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen does not trust her memory on a busy day, so she runs the same routine on every draft."
+                  "text": "Dr. Chen uses the same checklist for every draft."
                 },
                 {
                   "type": "text",
@@ -1655,7 +1655,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen pushes the microphone aside and writes the visit up the usual way. She finishes late. Packing up, she asks whether Alex thinks every clinic should use AI scribes one day."
+                  "text": "The patient declined recording, so Dr. Chen leaves the scribe off and writes the visit up the usual way. She finishes late. Packing up, she asks whether Alex thinks every clinic should use AI scribes one day."
                 },
                 {
                   "type": "text",
@@ -1796,7 +1796,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "An ambient AI scribe processes a clinical conversation into a draft note. It can save a doctor typing. It can also change what a patient said, drop a symptom or record an examination that never happened, all in clean professional prose. Alex gets one clinic day to see both."
+        "An ambient AI scribe processes a clinical conversation into a draft note. It can save a doctor typing. It can also change what a patient said, drop a symptom or record an examination that never happened, all in clean professional prose. Alex gets one clinic day to see it for real."
       ]
     },
     {
@@ -2001,7 +2001,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off. The outcomes are named before screening too. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The two composites differ only in whether urgent visits count, so they plan to pool them, say so, and check whether hospitalization alone changes the answer. The kidney measures are annual eGFR slope and each trial’s composite with its definition. Heart and kidney outcomes are analyzed separately. Alex and the librarian widen the search to match and rerun it before screening. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did, with placebo as the comparator. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off. The outcomes are named before screening too. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The two composites differ only in whether urgent visits count, so they plan to pool them, say so, and repeat the analysis with cardiovascular death or first heart failure hospitalization in both trials. The kidney measures are the total annual eGFR slope from baseline, with a trial that reports only another window described and not pooled, and each trial’s composite with its definition. Heart and kidney outcomes are analyzed separately. Alex and the librarian widen the search to match and rerun it before screening. Alex records the planned analyses in the protocol before screening and registers it on PROSPERO if eligible."
                 },
                 {
                   "type": "text",
@@ -2719,7 +2719,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With other data the two estimators can give different results.",
+                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan, a random-effects model with REML, chosen before any pooling because the two trials studied different drugs and outcome definitions. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With other data the two estimators can give different results.",
                   "heading": false
                 }
               ]
@@ -2849,7 +2849,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization versus placebo [7]. Dapagliflozin lowered the hazard of cardiovascular death or worsening heart failure, including urgent visits [8]. Neither result shows that cardiovascular death on its own fell. Its hazard ratio was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved [16] and 0.88 (95% CI 0.74 to 1.05) in DELIVER [8]. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more [17], and DELIVER’s post hoc one a fall of 50% or more, among other kidney events [18]. Neither trial established a reduction in its composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then checks the trial reports and kidney analyses. Empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization versus placebo [7]. Dapagliflozin lowered the hazard of cardiovascular death or worsening heart failure, including urgent visits [8]. Neither result shows that cardiovascular death on its own fell. The cardiovascular death HR was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved [16] and 0.88 (95% CI 0.74 to 1.05) in DELIVER [8]. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more [17], and DELIVER’s post hoc one a fall of 50% or more, among other kidney events [18]. Neither trial established a reduction in its kidney composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -2943,7 +2943,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Creating Excel formulas",
+                  "text": "Creating Excel formulas, each checked on rows worked out by hand",
                   "heading": false,
                   "li": true
                 },
