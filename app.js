@@ -182,7 +182,7 @@ function noteSentenceHtml(segs,q){
  }).join(' ')}</p>`;
 }
 function noteHead(q){
- return `<div class="note-task decision" tabindex="-1"><h2>${esc(q.question)}</h2><p>Tap or drag over a sentence in the draft to highlight it. Do it again to remove it.</p></div>`;
+ return `<div class="note-task decision" tabindex="-1"><h2>${esc(q.question)}</h2><p>Tap or drag over a sentence in the draft to highlight it. Do it again to remove it. There are ${q.correct.length} problems to find.</p></div>`;
 }
 function noteResult(q){
  const ans=answers[q.id];
@@ -207,9 +207,9 @@ function calgaryFlow(m,n){
  const maps={
   'education-0':{title:'Using AI as a study partner',steps:[
    ['Start from your lecture notes','Identify concepts or mechanisms that feel fragmented.'],
-   ['Prompt for structure or causality','Ask for comparison tables or step-by-step pathophysiology.'],
+   ['Ask for what you are missing','Name the concept or link you still lack.'],
    ['Verify against primary sources','Check numbers, thresholds and claims in clinical guidelines or textbooks [1][2].'],
-   ['Practise active recall','Test yourself one question at a time before reading explanations [4].']
+   ['Practise active recall','Test what you can produce without the page [4].']
   ]},
   'scribes-0':{title:'Clinical AI scribe workflow',steps:[
    ['Confirm institutional and preceptor approval','Verify whether ambient AI scribing is permitted for your training level and clinical site [1][3].'],
@@ -224,7 +224,7 @@ function calgaryFlow(m,n){
    ['Follow up','The clinic communicates the result and arranges appropriate follow-up.']
   ]},
   'research-0':{title:'PRISMA-aligned AI research workflow',steps:[
-   ['Brainstorm search terms','Use AI to explore vocabulary. Build reproducible PRISMA 2020 searches with a librarian [1][3].'],
+   ['Brainstorm search terms','Use AI to explore vocabulary. Report searches as PRISMA 2020 sets out [1][3].'],
    ['Lock PICO and protocol','Pre-specify inclusion criteria and outcomes under PRISMA-P with supervisor review [4].'],
    ['Verify extracted data','Check every trial endpoint and confidence interval against published primary tables [5].'],
    ['Use established libraries & disclose','Prompt peer-reviewed R packages, verify with a supervisor, and disclose AI use [9].']
@@ -401,7 +401,7 @@ function lesson(m,sceneIndex,qIndex){
  const qNav=s.questions.length>1?`<nav class="question-nav" aria-label="Question navigation"><button type="button" class="secondary question-nav-btn" data-action="prev-q" aria-label="Previous question"${qIndex===0?' disabled':''}>&lt;</button><span class="question-counter" aria-live="polite">${qIndex+1} / ${s.questions.length}</span><button type="button" class="secondary question-nav-btn" data-action="next-q" aria-label="Next question"${qIndex===s.questions.length-1?' disabled':''}>&gt;</button></nav>`:'';
  const answered=q&&answers[q.id]!==undefined;
  const learn=s.teaching;
- const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2>${learn.explanation.split('\n\n').map(p=>`<p>${referenceText(p)}</p>`).join('')}${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}</section>`;
+ const teaching=`<section class="teaching" aria-label="Learn before applying"><p class="eyebrow">Learn</p><h2>${esc(learn.title)}</h2>${learn.explanation.split('\n\n').map(p=>`<p>${referenceText(p)}</p>`).join('')}${learn.terms?`<details class="terms"><summary>Terms used here</summary><dl>${learn.terms.map(([t,d])=>`<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join('')}</dl></details>`:''}${calgaryFlow(m,sceneIndex)}${videoDropdown(m,sceneIndex)}</section>`;
  const note=m.id==='scribes'&&[2,3].includes(sceneIndex);
  const visual=m.id==='ethics'&&[3,5].includes(sceneIndex)&&qIndex===0?evidence(m,s,sceneIndex,q):'';
  const story=note?`${q?fullScene(q.before):textBlocks(s.reading.slice(0,s.reading.findIndex(b=>b.text==='Patient consultation'))) }${noteReview(q)}`:storyHtml(q?q.before:s.reading);
@@ -425,11 +425,28 @@ function render(focusFeedback=false,from='.question-nav',to=from){
  if(isIntro)main.setAttribute('aria-labelledby','tab-intro');else main.setAttribute('aria-labelledby','tab-'+m.id);
  main.innerHTML=html;
  main.querySelectorAll('details').forEach((d,i)=>{if(opened[i])d.open=true;});
+ foldLong();
  main.querySelectorAll('.chat-history').forEach(updateChatScrollButton);
  document.title=(isIntro?'Introduction':m.label)+' | Learning with AI';const target=pendingTabFocus?document.querySelector('#tab-'+pendingTabFocus):focusFeedback?document.querySelector('#feedback'):main;pendingTabFocus=null;target?.focus({preventScroll:true});
  window.scrollTo(0,same?y:0);
  const now=top===undefined?null:main.querySelector(to);if(now)window.scrollBy(0,now.getBoundingClientRect().top-top);
 }
+// Long chat turns and replies start folded; See more opens them.
+const expanded=new Set();
+function foldLong(){
+ main.querySelectorAll('.conversation-turn,.chat-example,.prompt-reply').forEach((el,i)=>{
+  if(el.querySelector(':scope > .fold')||(el.matches('details')&&!el.open))return;
+  if(el.scrollHeight<=460)return;
+  const key=`${location.hash}|${el.className}|${i}`,body=document.createElement('div'),btn=document.createElement('button');
+  body.className='fold';
+  body.append(...[...el.children].filter(c=>!c.matches('summary,.speaker,.chat-label')));
+  btn.type='button';btn.className='see-more';
+  const set=open=>{body.classList.toggle('folded',!open);btn.textContent=open?'See less':'See more';btn.setAttribute('aria-expanded',String(open));};
+  btn.addEventListener('click',()=>{const open=body.classList.contains('folded');open?expanded.add(key):expanded.delete(key);set(open);if(!open&&el.getBoundingClientRect().top<0)el.scrollIntoView({block:'start'});});
+  el.append(body,btn);set(expanded.has(key));
+ });
+}
+document.addEventListener('toggle',e=>{if(e.target.matches?.('.prompt-reply'))foldLong();},true);
 function toggleNoteIndices(idxs){
  if(!current?.q?.multi||answers[current.q.id]!==undefined)return;
  const before=selections[current.q.id]||[];

@@ -136,7 +136,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give the model a useful task",
-            "explanation": "A chatbot answers the question you typed, even when it is not the one you meant. Before you type, decide what you are missing. Is it the facts organized, a mechanism explained or a chance to practise? Then name the topic, your level and the shape of the answer. If you want to compare, say which columns would help you connect the ideas.",
+            "explanation": "A chatbot works from what you type. Before you type, work out what you are missing, because a list of facts, an explanation and a practice question solve different problems. Tell the model your topic and level.",
             "application": ""
           }
         },
@@ -240,7 +240,7 @@ window.COURSE = {
                 {
                   "type": "md",
                   "text": "Both findings come from aldosterone's action on the distal nephron, mainly the collecting duct. Aldosterone binds mineralocorticoid receptors in principal cells and increases sodium reabsorption and potassium excretion.\n\n## Why it causes hypertension\n\n1. **Sodium retention:** Aldosterone increases expression and activity of the epithelial sodium channel (ENaC) on the luminal membrane and the basolateral Na⁺/K⁺-ATPase. More sodium is reabsorbed from the tubular fluid into the blood.\n2. **Water follows:** Osmotic water reabsorption increases, so extracellular fluid volume expands.\n3. **Higher blood pressure:** Expanded volume raises venous return and cardiac output, and it increases peripheral resistance over time.\n4. **Renin suppression:** The volume expansion suppresses renin, so patients typically have a high aldosterone level with a low renin level. This pattern is the basis for the aldosterone-to-renin ratio screen. Unlike renin-driven hypertension, this combination does not respond to the usual renin-angiotensin cues, which is why it is \"autonomous.\"\n5. **Direct vascular effects:** Aldosterone also promotes vascular inflammation, fibrosis, endothelial dysfunction, and increased sympathetic activity. These effects add to the pressure elevation and contribute to target-organ damage such as left ventricular hypertrophy and arterial stiffness, which can occur even when the blood pressure is only moderately elevated.\n\n## Why it causes hypokalemia\n\n1. **Potassium secretion:** In the same principal cells, aldosterone increases the apical ROMK potassium channel and the basolateral Na⁺/K⁺-ATPase. Potassium moves into the tubular lumen as sodium moves out of it, so the sodium gain comes with a potassium loss.\n2. **Higher distal flow:** Sodium retention in the proximal tubule and loop shifts the balance toward the distal segment, where the exchange happens, which increases the potassium loss.\n3. **Intracellular shift:** Increased Na⁺/K⁺-ATPase activity pumps potassium into cells, which can lower serum potassium further.\n\nThe result is potassium wasting in the urine, which is why serum potassium falls.\n\n## Consequences of the hypokalemia\n\n- Muscle weakness, cramps, fatigue, and in severe cases paralysis\n- Arrhythmias, especially when combined with cardiac hypertrophy\n- Polyuria and nocturia, because hypokalemia impairs urinary concentrating ability\n- Metabolic alkalosis, because aldosterone also stimulates H⁺ secretion in intercalated cells\n\n## Important caveat\n\nHypokalemia is **not universal**. Many patients with primary aldosteronism are normokalemic, and some have a normal potassium level even while on potassium-wasting drugs. The absence of hypokalemia does not rule out the disease. This is why the screening test is based on the aldosterone-to-renin ratio and not on potassium alone.",
-                  "note": "Checked: the “higher distal flow” point is muddled. Skip it."
+                  "note": "Module authors’ note: more flow through the distal nephron does increase potassium loss. The reply’s link from sodium retention upstream to that extra flow is wrong."
                 },
                 {
                   "type": "text",
@@ -261,9 +261,35 @@ window.COURSE = {
           ],
           "reading": [],
           "teaching": {
-            "title": "Ask about the missing link",
-            "explanation": "You can follow every sentence of an explanation and still be unable to repeat it. The gap is usually one missing step. Find the step you cannot explain, name it, and ask the model to connect cause, mechanism and effect at your level.",
-            "application": ""
+            "title": "When an explanation does not stick",
+            "explanation": "You can follow every sentence of an explanation and still be unable to repeat it. Say the explanation back in your own words and notice where you stop. That is what your next message should be about.",
+            "application": "",
+            "terms": [
+              [
+                "Principal cell",
+                "collecting duct cell that takes up sodium and secretes potassium"
+              ],
+              [
+                "ENaC",
+                "epithelial sodium channel, the way sodium enters that cell from the tubule"
+              ],
+              [
+                "Na⁺/K⁺-ATPase",
+                "pump that moves sodium out of the cell and potassium in"
+              ],
+              [
+                "ROMK",
+                "renal outer medullary potassium channel, a route for potassium into the urine"
+              ],
+              [
+                "SGK1",
+                "serum- and glucocorticoid-regulated kinase 1, an enzyme that the cell makes more of under aldosterone"
+              ],
+              [
+                "Nedd4-2",
+                "protein that tags ENaC for removal from the cell surface"
+              ]
+            ]
           }
         },
         {
@@ -336,7 +362,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Although aldosterone increases potassium secretion in the distal nephron, most patients with primary aldosteronism are actually normokalemic at presentation. Hypokalemia tends to appear in more severe or longstanding disease, so it is a helpful clinical clue when present, but it is neither necessary nor sufficient to establish or rule out the diagnosis.",
+                  "text": "Although aldosterone increases potassium secretion in the distal nephron, many patients with primary aldosteronism have normal potassium at presentation. Hypokalemia tends to appear in more severe or longstanding disease, so it is a helpful clinical clue when present, but it is neither necessary nor sufficient to establish or rule out the diagnosis.",
                   "heading": false
                 },
                 {
@@ -425,7 +451,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check a claim that sounds certain",
-            "explanation": "A wrong answer from a chatbot reads like a right one, with the same fluency and the same confidence. When a claim clashes with what you know, isolate that claim, check it against a reliable source and ask the model to explain the correction. Then check the correction too.",
+            "explanation": "A chatbot can sound just as confident when it is wrong. Think about what would count as evidence for a claim you plan to rely on, and where you would find it.",
             "application": ""
           }
         },
@@ -481,7 +507,13 @@ window.COURSE = {
                   "text": "Wednesday. Alex scrolls through the notes and everything looks familiar, which is comforting and proves nothing. Recognizing a diagnosis on a slide is easy. Pulling it out of your own head while a tutor waits is the part that counts. Alex decides to find out tonight, before the group does."
                 }
               ],
-              "after": []
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Alex sends the prompt, and the chatbot writes the first case.",
+                  "heading": false
+                }
+              ]
             },
             {
               "id": "education-4-2",
@@ -612,8 +644,8 @@ window.COURSE = {
           ],
           "reading": [],
           "teaching": {
-            "title": "Ask for retrieval before explanation",
-            "explanation": "Rereading feels like learning because the page looks familiar. Retrieval is harder and shows you what you know. Ask for one question at a time, commit to an answer before you see the explanation, and ask for feedback on your reasoning.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. Choose it when practice should stay tied to your lecture notes. Choose a general chatbot when you want cases that go beyond your uploads, and check them against a reference.",
+            "title": "Test yourself",
+            "explanation": "Rereading feels like learning because the page looks familiar. Recalling something yourself is harder and shows you what you know. Think about when the model should speak and when it should wait.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. A general chatbot can write cases that go beyond your notes. Check those against a reference.",
             "application": ""
           }
         },
@@ -765,7 +797,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It names one diagnosis and sends him to the CT scanner. Alex nearly reads it out. But nobody has asked whether his pressure is also high at home, whether it runs in his family, whether he snores, or what else he takes. The tutor is going to ask all four."
+                  "text": "It asks for an aldosterone-to-renin ratio and, in the same breath, sends him to the CT scanner. Alex nearly reads it out. But nobody has asked whether his pressure is also high at home, whether it runs in his family, whether he snores, or what else he uses. The tutor is going to ask all four."
                 },
                 {
                   "type": "text",
@@ -778,7 +810,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Separate a possibility from a conclusion",
-            "explanation": "A chatbot will hand you a diagnosis from three numbers. Good reasoning stays open longer. Ask which findings matter, what is still missing and what else could explain the picture. Then ask what evidence would change the answer.",
+            "explanation": "A short list of findings rarely points to only one diagnosis. Before you settle, consider what you have not asked or examined yet.",
             "application": ""
           }
         }
@@ -960,7 +992,21 @@ window.COURSE = {
           "teaching": {
             "title": "Understand the tool before using it",
             "explanation": "An ambient scribe listens to an encounter and produces a draft. Liking the idea does not mean you may use it. First find out whether this particular system and your role are permitted in this setting, who supervises you and how consent will be obtained.\n\nHeidi, Tali and Empathia are examples. All three were in a BC trial of AI scribes [7]. The Canadian Medical Protective Association advises getting consent before recording and reviewing every note the scribe writes [6].",
-            "application": ""
+            "application": "",
+            "terms": [
+              [
+                "Ambient scribe",
+                "a tool that listens to a visit and drafts the note"
+              ],
+              [
+                "LLM",
+                "large language model, the kind of AI behind ChatGPT"
+              ],
+              [
+                "Preceptor",
+                "the doctor supervising you"
+              ]
+            ]
           }
         },
         {
@@ -1086,7 +1132,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Explain consent in concrete terms",
-            "explanation": "To the clinician the scribe is a time saver. To the patient it is a microphone in a room where private things get said. Before they decide, they need to hear what the tool does, how the information is processed, who may access it and whether the audio is kept.",
+            "explanation": "To the clinician the scribe is a time saver. To the patient it is a microphone in a room where private things get said. Put yourself in the patient’s chair and ask what you would want to know.",
             "application": ""
           }
         },
@@ -1287,7 +1333,21 @@ window.COURSE = {
           "teaching": {
             "title": "Review against what actually happened",
             "explanation": "A fluent draft invites a quick skim. Read the encounter before you judge the note, and keep hold of the symptoms, the medication use, what was examined and what was agreed. A statement belongs in the note only if it accurately reflects the encounter.",
-            "application": ""
+            "application": "",
+            "terms": [
+              [
+                "SOAP note",
+                "Subjective, Objective, Assessment and Plan"
+              ],
+              [
+                "Syncope",
+                "fainting"
+              ],
+              [
+                "Dyspnea",
+                "shortness of breath"
+              ]
+            ]
           }
         },
         {
@@ -1482,7 +1542,13 @@ window.COURSE = {
                   "text": "Alex: \"If the AI makes a mistake that nobody catches, who is responsible?\""
                 }
               ],
-              "after": []
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Dr. Chen signs. That note is now hers to answer for.",
+                  "heading": false
+                }
+              ]
             },
             {
               "id": "scribes-5-2",
@@ -1507,7 +1573,13 @@ window.COURSE = {
               ],
               "correct": 2,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Alex closes the chatbot window, reads the note aloud and fixes the clumsy sentences by hand.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -1549,7 +1621,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Review before authenticating",
-            "explanation": "Once a note is authenticated, other people act on it. Correct the errors before you authenticate.",
+            "explanation": "Once a note is authenticated, other people act on it. Think about whose name is on it, and what that person has checked.",
             "application": ""
           }
         },
@@ -1627,7 +1699,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Respect a patient’s decision",
-            "explanation": "Consent only means something if a patient can say no and still be seen. When someone declines the tool, the team documents the encounter another way.",
+            "explanation": "Consent only means something if a patient can say no and still be seen. Think about what that asks of the team when someone declines.",
             "application": ""
           }
         }
@@ -1730,7 +1802,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "An ambient AI scribe processes a clinical conversation into a draft note. It can save a doctor an evening of typing. It can also change what a patient said, drop a symptom or record an examination that never happened, all in clean professional prose. Alex gets one clinic day to see both."
+        "An ambient AI scribe processes a clinical conversation into a draft note. It can save a doctor typing. It can also change what a patient said, drop a symptom or record an examination that never happened, all in clean professional prose. Alex gets one clinic day to see both."
       ]
     },
     {
@@ -1849,7 +1921,7 @@ window.COURSE = {
                 {
                   "type": "md",
                   "text": "SGLT2 inhibitors are now a standard part of HFpEF care, supported mainly by two large randomized trials and their pooled analysis.\n\n## Major outcome trials\n\n**EMPEROR-Preserved (empagliflozin)**\n- Anker et al., *NEJM* 2021; about 5,900 patients with LVEF >40% and symptomatic HF.\n- Reduced the composite of cardiovascular death or HF hospitalization (HR ~0.79), driven mainly by fewer HF hospitalizations.\n- Slowed eGFR decline. Cardiovascular death alone was not significantly reduced.\n\n**DELIVER (dapagliflozin)**\n- Solomon et al., *NEJM* 2022; about 6,200 patients with LVEF >40%.\n- Reduced the same composite (HR ~0.82), with a similar pattern of benefit.\n- Benefit was consistent across LVEF subgroups, diabetes status, and other characteristics.\n\n**Pooled analysis**\n- Vaduganathan et al., *Lancet* 2022, combined the two trials.\n- Showed a consistent ~20% reduction in total (recurrent) HF hospitalizations and cardiovascular death, with no significant heterogeneity by EF, diabetes, or kidney function.\n\n## Smaller and mechanistic studies\n- **PRESERVED-HF** (dapagliflozin) showed improvements in symptoms and functional status, and some reductions in biomarkers and cardiac structure.\n- **EMPA-TROPISM** and other imaging studies reported reductions in left ventricular mass and improvements in diastolic function or myocardial energetics.\n- Proposed mechanisms include natriuresis and volume reduction, improved myocardial energetics and metabolism, reduced inflammation and fibrosis, and effects on cardiac remodeling. Some of these mechanisms remain debated.\n\n## Guidelines\n- The 2022 AHA/ACC/HFSA guideline gave SGLT2 inhibitors a class 2a recommendation in HFpEF.\n- The 2023 ESC focused update gave a class I recommendation for HFmrEF and HFpEF.\n\n## Limitations and open questions\n- Effects on all-cause and cardiovascular mortality were not significant in the individual trials.\n- Changes in symptoms and quality of life (e.g., KCCQ) were modest, and their clinical importance is debated.\n- Trials excluded patients with very low eGFR, so evidence there is limited.\n- Ongoing work covers acute decompensated HF, combinations with GLP-1 receptor agonists and tirzepatide (which have their own HFpEF data, such as STEP-HFpEF and SUMMIT), and phenotype-specific responses, including in obesity-related HFpEF.\n\nMy knowledge has a cutoff, so newer trials, subgroup analyses, or guideline updates from 2025–2026 may not be included here. For a literature review, I'd recommend checking PubMed or the ESC and ACC/AHA sites for the latest updates. I can also help summarize a specific trial or paper in more detail if you have one in mind.",
-                  "note": "Checked: this reply lists EMPA-TROPISM as an HFpEF study. It enrolled patients with reduced ejection fraction (https://doi.org/10.1016/j.jacc.2020.11.008)."
+                  "note": "Module authors’ note: this reply lists EMPA-TROPISM as an HFpEF study. It enrolled patients with reduced ejection fraction (https://doi.org/10.1016/j.jacc.2020.11.008)."
                 },
                 {
                   "type": "text",
@@ -1871,8 +1943,22 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Use an overview as a starting point",
-            "explanation": "A chatbot’s overview is a good place to learn the vocabulary and draft search concepts. It is not a search. Under PRISMA 2020 [3], a systematic review needs a transparent, reproducible search record across databases, so that another researcher can repeat it.",
-            "application": ""
+            "explanation": "A chatbot’s overview is a good place to learn the vocabulary of a topic. A systematic review is held to another standard. PRISMA 2020 [3] asks authors to report every source searched, the date each was last searched and the full search strategies with their limits and filters.",
+            "application": "",
+            "terms": [
+              [
+                "Boolean operators",
+                "AND, OR and NOT, used to combine search terms"
+              ],
+              [
+                "MeSH",
+                "Medical Subject Headings, the controlled vocabulary used in PubMed"
+              ],
+              [
+                "[tiab]",
+                "PubMed tag that searches titles and abstracts"
+              ]
+            ]
           }
         },
         {
@@ -1952,7 +2038,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A few weeks of reading later, the tidy question has come apart. It is too broad. Some trials enrolled patients with an ejection fraction above 40%, others only 50% or higher, and they report different heart and kidney outcomes. Alex asks the chatbot how to put it back together."
+                  "text": "A few weeks of reading later, the tidy question has come apart. It is too broad. The two large trials enrolled patients with an ejection fraction above 40%, many definitions of HFpEF start at 50%, and the trials report heart and kidney outcomes differently. Alex asks the chatbot how to put it back together."
                 },
                 {
                   "type": "text",
@@ -1981,7 +2067,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "“Maximize sample size” sounds like something a good researcher would say. It would also answer a different question. A cut-off above 40% lets in patients with mildly reduced ejection fraction, who are outside the HFpEF question. And cardiovascular death, hospitalization and eGFR change are different things that can’t be pooled into one number."
+                  "text": "“Maximize sample size” sounds like something a good researcher would say. It would also answer a different question. A cut-off above 40% also takes in patients with mildly reduced ejection fraction, so whether they belong in the question has to be decided before anything is pooled. And cardiovascular death, hospitalization and eGFR change are different things that can’t be pooled into one number."
                 },
                 {
                   "type": "text",
@@ -1994,7 +2080,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Define what question the review answers",
-            "explanation": "Every later step depends on the question. PICO means population, intervention, comparator and outcomes. PRISMA-P [4] guides review protocols written before screening begins, so that eligibility and outcomes are locked in before any result can tempt you to move them.",
+            "explanation": "Every later step depends on the question. PICO means population, intervention, comparator and outcomes. PRISMA-P [4] is a checklist for review protocols. Think about what should be settled before anyone sees a result.",
             "application": ""
           }
         },
@@ -2072,7 +2158,13 @@ window.COURSE = {
                   "heading": false
                 }
               ],
-              "after": []
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Alex and the classmate write down where AI may help, and keep the eligibility and extraction checks for themselves.",
+                  "heading": false
+                }
+              ]
             },
             {
               "id": "research-3-2",
@@ -2143,7 +2235,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% reduction (HR 0.79; 95% CI, 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
+                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% lower hazard (HR 0.79; 95% CI, 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
                 },
                 {
                   "type": "text",
@@ -2155,9 +2247,15 @@ window.COURSE = {
           ],
           "reading": [],
           "teaching": {
-            "title": "Trace every extracted result to its source",
-            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what that study reports. One wrong cell can change what a reader concludes, so check the population, outcome definition, estimate and uncertainty against the original paper. Watch composite outcomes, which combine more than one type of event.",
-            "application": ""
+            "title": "Screening and extraction",
+            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what that study reports. One wrong cell can change what a reader concludes.",
+            "application": "",
+            "terms": [
+              [
+                "Composite outcome",
+                "a single endpoint that combines two or more event types"
+              ]
+            ]
           }
         },
         {
@@ -2364,8 +2462,26 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Match the analysis to the outcome",
-            "explanation": "Software will pool the numbers you give it, whether or not they belong together. Time-to-event outcomes describe when events happen, and continuous outcomes describe measured quantities. Before combining estimates, check that the outcome definitions, effect measures and study populations answer a compatible question.",
-            "application": ""
+            "explanation": "Software will pool the numbers you give it, whether or not they belong together. Look at what kind of quantity each outcome is before deciding what can be combined.",
+            "application": "",
+            "terms": [
+              [
+                "Hazard ratio",
+                "compares the event rate in two groups among people who have not yet had the event"
+              ],
+              [
+                "eGFR slope",
+                "how fast estimated kidney filtration changes over time"
+              ],
+              [
+                "Random-effects model",
+                "a pooling model that lets the true effect differ between studies"
+              ],
+              [
+                "Forest plot",
+                "a plot of each study’s estimate and interval, often with a pooled estimate"
+              ]
+            ]
           }
         },
         {
@@ -2441,7 +2557,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The plan is agreed, which means someone now has to run it in R. Alex has never written statistical code and has no wish to debug formulas by hand. To see what difference the prompt makes, Alex asks for the same analysis twice, first without naming an R library and then with one [12]."
+                  "text": "The plan is agreed, which means someone now has to run it in R. Alex has never written statistical code and has no wish to debug formulas by hand. To see what difference the prompt makes, Alex compares two prompts for a random-effects meta-analysis of two example hazard ratios. The second names an R package [12], sets the input scale and asks for each argument to be explained."
                 },
                 {
                   "type": "text",
@@ -2612,9 +2728,15 @@ window.COURSE = {
           ],
           "reading": [],
           "teaching": {
-            "title": "Prompt for established libraries and verify inputs",
-            "explanation": "Established statistical libraries such as R's meta package [12] implement peer-reviewed methods and standard defaults. Compare an unguided prompt against a guided prompt that names the library, documents every input and scale, and asks for argument explanations so you and your supervisor can verify them.",
-            "application": ""
+            "title": "Code you can check",
+            "explanation": "Analysis code can run without error and still be wrong. R packages such as meta [12] implement published methods and have documentation you can read. Think about who has to be able to check this analysis, and how.",
+            "application": "",
+            "terms": [
+              [
+                "Inverse-variance weighting",
+                "gives more precise studies more weight"
+              ]
+            ]
           }
         },
         {
@@ -2678,7 +2800,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Use AI to edit clarity, grammar and structure. Keep it away from results, citations and conclusions.",
+                  "text": "Use AI to edit clarity, grammar and structure. Do not let it change results, citations or conclusions.",
                   "heading": false
                 },
                 {
@@ -2736,7 +2858,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give writing help verified material",
-            "explanation": "A model that has not seen your results can still write a fluent Results section about them. Give it your own verified findings and say what to change, such as wording, organization or grammar. Ask it to keep the results and their uncertainty, then compare the revision with your original.",
+            "explanation": "A model that has not seen your results can still write a fluent Results section about them. Think about which parts of a paper only you can answer for.",
             "application": ""
           }
         },
@@ -3090,7 +3212,13 @@ window.COURSE = {
               ],
               "correct": 1,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Mrs. Bell goes home without a photograph and with her spring visit still booked.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -3351,7 +3479,7 @@ window.COURSE = {
             },
             {
               "id": "ethics-2-4",
-              "question": "About what chance should Mr. Singh be given that he has referable retinopathy?",
+              "question": "Roughly what is the chance that Mr. Singh has referable retinopathy?",
               "choices": [
                 {
                   "text": "About 2 in 10.",
@@ -3372,7 +3500,13 @@ window.COURSE = {
               ],
               "correct": 1,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Mr. Singh thinks it over. “So more likely than not,” he says, and puts his keys back in his pocket.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -3393,7 +3527,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Interpret a screening result carefully",
-            "explanation": "A patient who hears “referral recommended” wants to know what it means for them. The answer depends on which of these numbers you use.\n\nSensitivity is the proportion of people with the condition who test positive. Specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
+            "explanation": "Sensitivity is the proportion of people with the condition who test positive. Specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
             "application": ""
           }
         },
@@ -3486,7 +3620,7 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Take another photograph of the left eye today.",
-                  "feedback": "The cause of the blur was found and fixed. If the eye still cannot be graded, it goes to an examination."
+                  "feedback": "The cause of the blur was found and fixed. If the eye still cannot be graded, the clinic’s rule on drops and referral applies."
                 },
                 {
                   "text": "Arrange an eye examination of the left eye without more photographs.",
@@ -3503,7 +3637,13 @@ window.COURSE = {
               ],
               "correct": 0,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "The technician takes the left eye again while the patient waits.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -3520,8 +3660,14 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Distinguish no result from a negative result",
-            "explanation": "“No result” is easy to hear as “nothing wrong”. An ungradable image supports neither a positive nor a negative screen, and the patient still needs a next step in the care pathway.",
-            "application": ""
+            "explanation": "A screening system needs a readable photograph. Think about what a patient has learned about their eyes when there is none.",
+            "application": "",
+            "terms": [
+              [
+                "Ungradable",
+                "the image is too poor for the system to give a result"
+              ]
+            ]
           }
         },
         {
@@ -3652,24 +3798,30 @@ window.COURSE = {
               "choices": [
                 {
                   "text": "Town patients under 65.",
-                  "feedback": "98% got a result and 80% of those referred attended."
+                  "feedback": "99% got a result or exam and 60% of those referred attended."
                 },
                 {
                   "text": "Town patients aged 65 and over.",
-                  "feedback": "25 of 100 got neither a result nor an exam, which matters. 70% of those referred attended."
+                  "feedback": "20 of 100 got neither a result nor an exam, which matters. 53% of those referred attended."
                 },
                 {
                   "text": "Village patients under 65.",
-                  "feedback": "Only 5 of 20 referred patients attended, so 15 people with a flagged result have not been examined."
+                  "feedback": "Only 2 of 15 referred patients attended, so 13 people with a flagged result did not attend."
                 },
                 {
                   "text": "Village patients aged 65 and over.",
-                  "feedback": "95% got a result or exam and 65% of those referred attended."
+                  "feedback": "97% got a result or exam and 33% of those referred attended."
                 }
               ],
               "correct": 2,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "The transport money goes to the villages first, for patients under 65.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -3678,7 +3830,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "At six months, the clinic stops looking at one big total and splits the screening by age and home. It can only help one group first."
+                  "text": "At six months, the clinic stops looking at one big total and splits the screening by age and home. There is transport money to get one group’s referred patients to the eye clinic first."
                 },
                 {
                   "type": "table",
@@ -3690,23 +3842,23 @@ window.COURSE = {
                     ],
                     [
                       "Town, under 65",
-                      "98 of 100",
-                      "16 of 20"
+                      "99 of 100",
+                      "9 of 15"
                     ],
                     [
                       "Town, 65 and over",
-                      "75 of 100",
-                      "14 of 20"
+                      "80 of 100",
+                      "8 of 15"
                     ],
                     [
                       "Villages, under 65",
-                      "96 of 100",
-                      "5 of 20"
+                      "98 of 100",
+                      "2 of 15"
                     ],
                     [
                       "Villages, 65 and over",
-                      "95 of 100",
-                      "13 of 20"
+                      "97 of 100",
+                      "5 of 15"
                     ]
                   ]
                 }
@@ -3869,7 +4021,13 @@ window.COURSE = {
               ],
               "correct": 0,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Ms. Williams reads the box twice, leaves it blank and has her photographs taken.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -3976,7 +4134,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Two weeks later, going over the program with Dr. Chen, Alex stops at a familiar name. Mr. Singh never went to his eye appointment. The camera worked, the system flagged him, the referral was sent, and nobody has examined his eyes. Did he forget, or not grasp that it mattered? Dr. Chen phones him to find out."
+                  "text": "A week after sending Mr. Singh’s referral, Alex is going over the list with Dr. Chen and stops at a familiar name. Mr. Singh never went to his eye appointment. The camera worked, the system flagged him, the referral was sent, and nobody has examined his eyes. Did he forget, or not grasp that it mattered? Dr. Chen phones him to find out."
                 },
                 {
                   "type": "text",
@@ -4042,17 +4200,17 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A volunteer driver can take him to the eye clinic on a Tuesday in two weeks.",
+                  "text": "A volunteer driver can take him to the eye clinic next Tuesday.",
                   "li": true
                 },
                 {
                   "type": "text",
-                  "text": "The eye clinic has a Saturday list in three weeks, and a patient bus runs that day.",
+                  "text": "The eye clinic has a Saturday list in two weeks, and a patient bus runs that day.",
                   "li": true
                 },
                 {
                   "type": "text",
-                  "text": "An ophthalmologist can see him by video next week, without retinal examination.",
+                  "text": "An ophthalmologist can see him by video this week, without retinal examination.",
                   "li": true
                 }
               ]
@@ -4061,7 +4219,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check whether a referral is reachable",
-            "explanation": "A referral can be clinically right and still be hard to complete. Travel time, transport and lost wages decide whether someone arrives. Ask what support connects the screening result to care.",
+            "explanation": "A referral is only the start of a visit that the patient still has to make. Listen for what stands in the way.",
             "application": ""
           }
         },
@@ -4166,7 +4324,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The administrator is delighted, and 400 people screened without travelling to an eye clinic is worth reporting. Alex keeps reading down the table, to the people who were told they needed a specialist. Any one of them could be Mr. Singh, with a shift to cover and a long road. Some of them may not be due yet."
+                  "text": "The administrator is delighted, and 400 people screened close to home is worth reporting. Alex keeps reading down the table, to the people who were told they needed a specialist. Any one of them could be Mr. Singh, with a shift to cover and a long road. Some of them may not be due yet."
                 }
               ]
             },
@@ -4193,7 +4351,13 @@ window.COURSE = {
               ],
               "correct": 0,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Dr. Chen puts both changes in the report, more follow-ups completed by the reporting date and more patients with unreadable images.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -4329,7 +4493,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "The clinic takes retinal photographs, and an AI system picks out the patients who need follow-up. The photograph is only the first step. One of the patients is Mr. Singh, and this module follows what happens to him after the result."
+        "The clinic takes retinal photographs, and an AI system flags patients for further assessment. The photograph is only the first step. One of the patients is Mr. Singh, and this module follows what happens to him after the result."
       ]
     }
   ]

@@ -812,3 +812,8 @@ th,td { vertical-align:top; }
 
 .inline-icon { vertical-align:-3px; margin-left:2px; }
 .text-button.is-done { visibility:hidden; }
+
+/* See more on long chat turns and replies */
+.fold.folded{max-height:18rem;overflow:clip;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}
+.see-more{background:none;border:0;padding:10px 0;min-height:44px;color:var(--link);font:inherit;font-weight:700;cursor:pointer}
+.terms{margin-top:12px}.terms summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px}.terms dt{font-weight:700}.terms dd{margin:0 0 8px}
