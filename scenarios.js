@@ -2229,7 +2229,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% lower hazard (HR 0.79, 95% CI 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone. Next time Alex asks for the hazard ratio and its confidence interval, for a named outcome."
+                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% lower hazard versus placebo (HR 0.79, 95% CI 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone. Next time Alex asks for the hazard ratio and its confidence interval, for a named outcome."
                 },
                 {
                   "type": "text",
@@ -2719,7 +2719,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. Before any pooling, Dr. Lee planned a random-effects model because the two trials studied different drugs and outcome definitions, so their effects could differ. The plan estimates between-study variance by REML, and the hand-written code used DerSimonian–Laird. Alex sets method.tau = \"REML\" and method.random.ci = \"classic\" in the metagen() call. The first matches the plan, and the second gives the same normal interval as the hand-written code. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With two studies, a zero estimate says little about the true heterogeneity. With other data the two estimators can give different results.",
+                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt, and the model receives their logs, with standard errors calculated from the log confidence limits. Before any pooling, Dr. Lee planned a random-effects model because the two trials studied different drugs and outcome definitions, so their effects could differ. The plan estimates between-study variance by REML, and the hand-written code used DerSimonian–Laird. Alex sets method.tau = \"REML\" and method.random.ci = \"classic\" in the metagen() call. The first matches the plan, and the second gives the same normal interval as the hand-written code. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With two studies, a zero estimate says little about the true heterogeneity. With other data the two estimators can give different results.",
                   "heading": false
                 }
               ]
@@ -3664,7 +3664,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "The technician photographs the left eye again while the patient waits.",
+                  "text": "The technician photographs the left eye again while the patient waits. If the left eye remains ungradable, the clinic’s rule for dilation and referral applies.",
                   "heading": false
                 }
               ],
