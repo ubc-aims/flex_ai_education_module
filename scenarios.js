@@ -10,7 +10,7 @@ window.COURSE = {
       "id": "education",
       "label": "AI in Education",
       "title": "From lecture notes to clinical reasoning",
-      "description": "Alex has just finished a hypertension lecture.",
+      "description": "It is Monday night, the hypertension lecture is over, and Alex’s case-based learning group meets on Thursday.",
       "duration": "Estimated 10–15 minutes",
       "sourceTab": "t.0",
       "objectives": [
@@ -101,7 +101,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex leaves a lecture on secondary hypertension with slides full of causes: kidney, endocrine, vascular and medication-related. They are spread across so many pages that Alex can’t see how they fit together, so Alex opens an AI chatbot."
+                  "text": "Monday, 9 p.m. The slides from the secondary hypertension lecture are still open. Kidney, endocrine, vascular, medication-related. Alex can name a dozen causes and could not say how to tell any two of them apart. Case-based learning is on Thursday. Alex opens an AI chatbot and types the first thing that comes to mind."
                 },
                 {
                   "type": "text",
@@ -123,7 +123,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Most of the terms in the reply are familiar. What Alex still can’t do is link each cause to how it raises blood pressure, how it shows up and which test finds it."
+                  "text": "The answer arrives in seconds, neat and complete. Alex reads to the bottom, nods, and realizes it is the lecture again in a different order. If a patient walked in tomorrow, Alex still would not know which of these to think of first or what to order."
                 },
                 {
                   "type": "text",
@@ -136,7 +136,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give the model a useful task",
-            "explanation": "Start with the learning problem: do you need to organize facts, understand a mechanism or practise applying it? Specify the topic, your level and the output you need. For a comparison, name the columns that would help you connect ideas.",
+            "explanation": "A chatbot answers the question you typed, even when it is not the one you meant. Before you type, decide what you are missing. Is it the facts organized, a mechanism explained or a chance to practise? Then name the topic, your level and the shape of the answer. If you want to compare, say which columns would help you connect the ideas.",
             "application": ""
           }
         },
@@ -225,7 +225,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The table helps, but one row still puzzles Alex: primary aldosteronism. Alex knows that too much aldosterone raises blood pressure, yet can’t say why it also lowers potassium."
+                  "text": "The table works. For the first time the causes sit side by side. Then Alex reaches the row for primary aldosteronism and stops. Too much aldosterone, high blood pressure, low potassium. Alex has memorized all three and cannot explain how the first produces the other two. On Thursday, someone will ask why."
                 },
                 {
                   "type": "text",
@@ -249,7 +249,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Each fact in the reply makes sense on its own. Alex still can’t follow the chain from one to the next."
+                  "text": "Every sentence in the reply is clear. Alex closes the window, tries to say the mechanism out loud and gets stuck after sodium."
                 },
                 {
                   "type": "text",
@@ -262,7 +262,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask about the missing link",
-            "explanation": "When an explanation skips a step, name the step you cannot explain. Ask the model to connect cause, mechanism and effect at your level.",
+            "explanation": "You can follow every sentence of an explanation and still be unable to repeat it. The gap is usually one missing step. Find the step you cannot explain, name it, and ask the model to connect cause, mechanism and effect at your level.",
             "application": ""
           }
         },
@@ -317,7 +317,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex takes this back to the chatbot."
+                  "text": "The professor was right. Alex takes the guideline back to the chatbot."
                 },
                 {
                   "type": "text",
@@ -383,7 +383,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Later, while revising primary aldosteronism, Alex goes back to the chatbot."
+                  "text": "Tuesday. The mechanism finally holds together, and Alex has started to trust the chatbot. While revising, Alex asks it one more thing."
                 },
                 {
                   "type": "text",
@@ -412,7 +412,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Something is off. In the lecture, the professor said that many patients with primary aldosteronism have normal potassium."
+                  "text": "Alex has already copied the second paragraph into the study notes when something nags. In the lecture, the professor said that many patients with primary aldosteronism have normal potassium. One of them is wrong, and the chatbot did not sound the least bit unsure."
                 },
                 {
                   "type": "text",
@@ -425,7 +425,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check a claim that sounds certain",
-            "explanation": "A fluent answer can contain an incorrect conclusion. Identify the exact claim, compare it with a reliable source and ask for a correction that explains what changed. Verify the revised answer too.",
+            "explanation": "A wrong answer from a chatbot reads like a right one, with the same fluency and the same confidence. When a claim clashes with what you know, isolate that claim, check it against a reliable source and ask the model to explain the correction. Then check the correction too.",
             "application": ""
           }
         },
@@ -478,7 +478,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "By now the material looks familiar. Alex knows that recognizing it on a slide is different from recalling it with a patient in front of you, and decides to find out which of the two this is."
+                  "text": "Wednesday. Alex scrolls through the notes and everything looks familiar, which is comforting and proves nothing. Recognizing a diagnosis on a slide is easy. Pulling it out of your own head while a tutor waits is the part that counts. Alex decides to find out tonight, before the group does."
                 }
               ],
               "after": []
@@ -613,7 +613,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask for retrieval before explanation",
-            "explanation": "To practise recall, ask for one question at a time, answer before seeing the explanation and request feedback on your attempt.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. Choose it when practice should stay tied to your lecture notes. Choose a general chatbot when you want cases that go beyond your uploads, and check them against a reference.",
+            "explanation": "Rereading feels like learning because the page looks familiar. Retrieval is harder and shows you what you know. Ask for one question at a time, commit to an answer before you see the explanation, and ask for feedback on your reasoning.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. Choose it when practice should stay tied to your lecture notes. Choose a general chatbot when you want cases that go beyond your uploads, and check them against a reference.",
             "application": ""
           }
         },
@@ -678,6 +678,16 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "When the tutor comes back around, Alex does not offer a single diagnosis. Alex offers a ranked list, the questions that would reorder it and the first tests. “Good,” the tutor says. “Now let’s go and ask him.” On Monday night Alex had a pile of causes. Now there is a way through them.",
+                  "heading": false
+                },
+                {
+                  "type": "text",
                   "text": "Key takeaway",
                   "heading": true
                 },
@@ -705,7 +715,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A few days later, in a case-based learning session, the group meets a 32-year-old man whose high blood pressure was found at a routine visit. He feels well and takes no medication."
+                  "text": "Thursday. The case is a 32-year-old man who came in for a routine visit and left with a problem. He feels well. He takes no medication. His blood pressure is high every time it is measured in clinic."
                 },
                 {
                   "type": "text",
@@ -726,7 +736,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The tutor asks for a differential diagnosis, plus the history, examination and tests the group still needs. Alex turns to AI to organize the thinking."
+                  "text": "“What’s your differential,” the tutor asks, “and what do you still need to know?” Six people look at their laptops. Alex types the case into the chatbot."
                 },
                 {
                   "type": "text",
@@ -755,7 +765,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The reply jumps ahead. Nobody has asked yet whether his pressure is also high outside the clinic, whether it runs in his family, whether he snores, or what else he takes."
+                  "text": "It names one diagnosis and sends him to the CT scanner. Alex nearly reads it out. But nobody has asked whether his pressure is also high at home, whether it runs in his family, whether he snores, or what else he takes. The tutor is going to ask all four."
                 },
                 {
                   "type": "text",
@@ -768,7 +778,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Separate a possibility from a conclusion",
-            "explanation": "A reasoning conversation should identify relevant findings, missing information and alternatives. Ask what supports a possibility and what evidence would change it.",
+            "explanation": "A chatbot will hand you a diagnosis from three numbers. Good reasoning stays open longer. Ask which findings matter, what is still missing and what else could explain the picture. Then ask what evidence would change the answer.",
             "application": ""
           }
         }
@@ -822,14 +832,14 @@ window.COURSE = {
         }
       ],
       "background": [
-        "A useful learning request says what you already understand, where you are stuck and what you want to do next."
+        "Alex has pages of slides, an AI chatbot and three days. The chatbot will answer anything Alex types. What comes back depends on what Alex asks for, and on whether Alex notices when it is wrong."
       ]
     },
     {
       "id": "scribes",
       "label": "AI Scribes",
       "title": "From patient encounter to clinical note",
-      "description": "Alex is on a fourth-year rural elective.",
+      "description": "Alex is on a fourth-year rural elective, and the clinic has a new tool that drafts the note while the doctor talks.",
       "duration": "Estimated 12–15 minutes",
       "sourceTab": "t.ldpzup5a7j34",
       "objectives": [
@@ -905,7 +915,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen has good news: the educational lead has approved a supervised Year 4 exception for the clinic’s authorized scribe, and the clinic has confirmed that it meets privacy and regulatory requirements. Today Alex will watch how she works and practise checking a note it drafts."
+                  "text": "Dr. Chen has good news. The educational lead has approved a supervised Year 4 exception for the clinic’s authorized scribe, and the clinic has confirmed that it meets privacy and regulatory requirements. Today Alex will watch how she works and practise checking a note it drafts. The first name on the list is Mr. Patel."
                 },
                 {
                   "type": "text",
@@ -931,7 +941,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is 8:30 in the morning, and Dr. Chen is getting ready for her first patient."
+                  "text": "8:30 a.m. The waiting room is already half full, and Dr. Chen, who would rather not finish her notes after supper, is in a noticeably good mood."
                 },
                 {
                   "type": "text",
@@ -949,7 +959,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Understand the tool before using it",
-            "explanation": "An ambient scribe listens to an encounter and produces a draft. Before use, establish whether that particular system and your role are permitted in the setting, who supervises it and how consent will be obtained.\n\nHeidi, Tali and Empathia are examples. All three were in a BC trial of AI scribes [7]. The Canadian Medical Protective Association advises getting consent before recording and reviewing every note the scribe writes [6].",
+            "explanation": "An ambient scribe listens to an encounter and produces a draft. Liking the idea does not mean you may use it. First find out whether this particular system and your role are permitted in this setting, who supervises you and how consent will be obtained.\n\nHeidi, Tali and Empathia are examples. All three were in a BC trial of AI scribes [7]. The Canadian Medical Protective Association advises getting consent before recording and reviewing every note the scribe writes [6].",
             "application": ""
           }
         },
@@ -989,11 +999,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen takes his questions one at a time, using the clinic’s approved information, and explains how the audio and data are handled and kept. Mr. Patel agrees. She records his consent and turns the scribe on."
+                  "text": "Dr. Chen takes his questions one at a time, using the clinic’s approved information, and explains how the audio and data are handled and kept. It adds a few minutes to a busy morning. Mr. Patel agrees. She records his consent, turns the scribe on, and his shoulders drop an inch."
                 },
                 {
                   "type": "text",
-                  "text": "Important teaching point",
+                  "text": "What the scribe does with the conversation",
                   "heading": true
                 },
                 {
@@ -1003,7 +1013,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Students should understand the distinction between:",
+                  "text": "It helps to keep four steps apart.",
                   "heading": false
                 },
                 {
@@ -1054,7 +1064,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "First in is Mr. Patel, 58, here to follow up on his blood pressure and type 2 diabetes. Before they start, Dr. Chen tells him about the scribe."
+                  "text": "Mr. Patel, 58, has come about his blood pressure and his type 2 diabetes. He sits down, sets his cap on his knee and notices the small microphone on the desk. Dr. Chen gets to it before he can ask."
                 },
                 {
                   "type": "text",
@@ -1063,7 +1073,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Mr. Patel hesitates."
+                  "text": "Mr. Patel looks at the microphone for a long moment."
                 },
                 {
                   "type": "text",
@@ -1076,7 +1086,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Explain consent in concrete terms",
-            "explanation": "A patient needs to understand what the tool does, how information is processed, who may access it and whether audio is retained.",
+            "explanation": "To the clinician the scribe is a time saver. To the patient it is a microphone in a room where private things get said. Before they decide, they need to hear what the tool does, how the information is processed, who may access it and whether the audio is kept.",
             "application": ""
           }
         },
@@ -1098,7 +1108,7 @@ window.COURSE = {
             },
             {
               "type": "text",
-              "text": "Alex sits in while Dr. Chen starts the visit."
+              "text": "Alex takes the chair by the window and listens. Keep track of what Mr. Patel says, because the note will be judged against it."
             },
             {
               "type": "text",
@@ -1177,7 +1187,7 @@ window.COURSE = {
             },
             {
               "type": "text",
-              "text": "When Mr. Patel has left, the scribe’s draft is waiting. Dr. Chen turns the screen toward Alex."
+              "text": "The door closes behind Mr. Patel, and the draft is already there. Dr. Chen turns the screen toward Alex."
             },
             {
               "type": "text",
@@ -1276,7 +1286,7 @@ window.COURSE = {
           ],
           "teaching": {
             "title": "Review against what actually happened",
-            "explanation": "Read the encounter before judging the draft. Track symptoms, medication use, examinations and the agreed plan. A statement belongs in the note only if it accurately reflects the encounter.",
+            "explanation": "A fluent draft invites a quick skim. Read the encounter before you judge the note, and keep hold of the symptoms, the medication use, what was examined and what was agreed. A statement belongs in the note only if it accurately reflects the encounter.",
             "application": ""
           }
         },
@@ -1368,6 +1378,16 @@ window.COURSE = {
                   "type": "text",
                   "text": "Students should prioritize errors according to their potential impact on patient safety and continuity of care.",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Story continues",
+                  "heading": true
+                },
+                {
+                  "type": "text",
+                  "text": "Think of the next doctor who opens this chart. They would read that Mr. Patel takes every dose, never feels dizzy, had a normal neurological examination and is now on 10 mg of ramipril. None of it is true, and all of it would look routine.",
+                  "heading": false
                 }
               ],
               "before": [
@@ -1383,7 +1403,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "At first glance the draft looks excellent, with tidy SOAP headings and the right medical words. Alex reads it again, line by line, against what was actually said."
+                  "text": "At first glance it is a better note than Alex could have written, with tidy SOAP headings and all the right words. Alex nearly says so. Then Alex starts again from the first line and reads it against what was actually said."
                 }
               ]
             }
@@ -1391,7 +1411,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Look for additions, omissions and changed meaning",
-            "explanation": "A documentation error can be a missing symptom, a softened description of missed doses, an examination that was not performed or a plan that was not agreed.",
+            "explanation": "The errors that matter rarely look like errors. A symptom goes missing, a missed dose becomes good adherence, an examination appears that nobody performed, or a plan turns up that nobody agreed to. Look for additions, omissions and changed meaning.",
             "application": ""
           }
         },
@@ -1436,7 +1456,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex starts with what stood out."
+                  "text": "Alex puts a finger on the screen and starts with what stood out."
                 },
                 {
                   "type": "text",
@@ -1455,7 +1475,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen fixes the draft against the visit and her own assessment before she signs it. Alex has one more question."
+                  "text": "Dr. Chen fixes the draft against the visit and her own assessment, line by line, before she signs it. Her name goes at the bottom. Alex watches her type it and has one more question."
                 },
                 {
                   "type": "text",
@@ -1496,7 +1516,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen walks Alex through the routine she uses on every draft:"
+                  "text": "Dr. Chen does not trust her memory on a busy day, so she runs the same routine on every draft."
                 },
                 {
                   "type": "text",
@@ -1529,7 +1549,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Review before authenticating",
-            "explanation": "Correct errors before authenticating the note.",
+            "explanation": "Once a note is authenticated, other people act on it. Correct the errors before you authenticate.",
             "application": ""
           }
         },
@@ -1569,11 +1589,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen writes the visit up the usual way. Afterwards she asks whether Alex thinks every clinic should use AI scribes one day."
+                  "text": "Dr. Chen pushes the microphone aside and writes the visit up the usual way. She finishes late. Packing up, she asks whether Alex thinks every clinic should use AI scribes one day."
                 },
                 {
                   "type": "text",
-                  "text": "Alex can see the appeal: less typing and more time looking at the patient. Alex can also see the costs, from wrong notes and privacy and consent problems to money, unequal access and students who never learn to write a good note."
+                  "text": "Alex thinks of Dr. Chen watching Mr. Patel while the scribe did the typing, and of the 10 mg that nobody prescribed. Less typing and more attention for the patient are real gains. The costs are real too, from wrong notes and privacy and consent problems to money, unequal access and students who never learn to write a good note."
                 },
                 {
                   "type": "text",
@@ -1599,7 +1619,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "That afternoon another patient says no to the scribe, worried about who will see their health information. The clinic is busy and Dr. Chen is already behind. Alex wonders: could the scribe still run if the note left out the patient’s name?"
+                  "text": "3:40 p.m. Dr. Chen is forty minutes behind when the next patient shakes their head at the microphone. They do not want to be recorded, and they are worried about who will see their health information. Dr. Chen glances at the clock. Alex wonders whether the scribe could still run if the note left out the patient’s name."
                 }
               ]
             }
@@ -1607,7 +1627,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Respect a patient’s decision",
-            "explanation": "Consent includes the option to decline. If the patient does not want the tool used, the team needs another way to document the encounter.",
+            "explanation": "Consent only means something if a patient can say no and still be seen. When someone declines the tool, the team documents the encounter another way.",
             "application": ""
           }
         }
@@ -1710,14 +1730,14 @@ window.COURSE = {
         }
       ],
       "background": [
-        "An ambient AI scribe processes a clinical conversation into a draft note. A draft can sound fluent while changing what was said, omitting important details or documenting an examination that never happened."
+        "An ambient AI scribe processes a clinical conversation into a draft note. It can save a doctor an evening of typing. It can also change what a patient said, drop a symptom or record an examination that never happened, all in clean professional prose. Alex gets one clinic day to see both."
       ]
     },
     {
       "id": "research",
       "label": "AI for Research",
       "title": "From research question to manuscript",
-      "description": "Alex is starting a FLEX systematic review of SGLT2 inhibitors in heart failure with preserved ejection fraction (HFpEF).",
+      "description": "Alex has a FLEX project, a supervisor named Dr. Lee and a question about SGLT2 inhibitors in heart failure with preserved ejection fraction (HFpEF).",
       "duration": "Estimated 15–20 minutes",
       "sourceTab": "t.furte4vj53l4",
       "objectives": [
@@ -1774,7 +1794,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex takes the draft terms to a UBC medical librarian, who widens the search, adds controlled vocabulary and adapts it for MEDLINE, Embase and other sources. Alex checks for existing reviews and registered protocols, and writes down the strategy, databases, dates and results."
+                  "text": "Alex takes the draft terms to a UBC medical librarian, who widens the search, adds controlled vocabulary and adapts it for MEDLINE, Embase and other sources. Alex checks for existing reviews and registered protocols, and writes down the strategy, databases, dates and results. Now someone else could run it and see how the papers were found."
                 },
                 {
                   "type": "text",
@@ -1805,7 +1825,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex’s FLEX project starts with a meeting with Dr. Lee."
+                  "text": "The first meeting with Dr. Lee is short. Alex leaves it with one job and the uneasy sense that there may be hundreds of papers."
                 },
                 {
                   "type": "text",
@@ -1814,7 +1834,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Back at a desk, Alex opens an AI chatbot."
+                  "text": "That evening, Alex hands the job to an AI chatbot."
                 },
                 {
                   "type": "text",
@@ -1838,7 +1858,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The reply reads well, but nobody could repeat it: there is no database, search string or date."
+                  "text": "It reads like the opening of a finished review, and for a moment the job seems done. Then Alex imagines Dr. Lee asking, “How did you find these?” There is no database, no search string and no date. Nobody could repeat it, including Alex."
                 },
                 {
                   "type": "text",
@@ -1851,7 +1871,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Use an overview as a starting point",
-            "explanation": "A chatbot’s summary can help you learn vocabulary and draft search concepts. Under PRISMA 2020 [3], a systematic review requires a transparent, reproducible search record across databases so another researcher can repeat it.",
+            "explanation": "A chatbot’s overview is a good place to learn the vocabulary and draft search concepts. It is not a search. Under PRISMA 2020 [3], a systematic review needs a transparent, reproducible search record across databases, so that another researcher can repeat it.",
             "application": ""
           }
         },
@@ -1932,7 +1952,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The reading shows Alex that the question is too broad. Some trials enrolled patients with an ejection fraction above 40%, others only 50% or higher, and they report different heart and kidney outcomes."
+                  "text": "A few weeks of reading later, the tidy question has come apart. It is too broad. Some trials enrolled patients with an ejection fraction above 40%, others only 50% or higher, and they report different heart and kidney outcomes. Alex asks the chatbot how to put it back together."
                 },
                 {
                   "type": "text",
@@ -1961,7 +1981,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The advice has two problems. A cut-off above 40% lets in patients with mildly reduced ejection fraction, who are outside the HFpEF question. And cardiovascular death, hospitalization and eGFR change are different things that can’t be pooled into one number."
+                  "text": "“Maximize sample size” sounds like something a good researcher would say. It would also answer a different question. A cut-off above 40% lets in patients with mildly reduced ejection fraction, who are outside the HFpEF question. And cardiovascular death, hospitalization and eGFR change are different things that can’t be pooled into one number."
                 },
                 {
                   "type": "text",
@@ -1974,7 +1994,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Define what question the review answers",
-            "explanation": "PICO means population, intervention, comparator and outcomes. PRISMA-P [4] guides pre-specified review protocols before screening begins so eligibility and outcomes are locked in early.",
+            "explanation": "Every later step depends on the question. PICO means population, intervention, comparator and outcomes. PRISMA-P [4] guides review protocols written before screening begins, so that eligibility and outcomes are locked in before any result can tempt you to move them.",
             "application": ""
           }
         },
@@ -2015,7 +2035,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex and a classmate start screening titles and abstracts and pull the full texts of the trials that might qualify. It is slow work, and Alex wonders whether AI could just do all of it."
+                  "text": "Screening starts. Alex and a classmate work through titles and abstracts, then pull the full texts of the trials that might qualify. Late one night, with a stack of PDFs still unopened, Alex has an idea."
                 },
                 {
                   "type": "text",
@@ -2044,7 +2064,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It sounds easy. But a chatbot can take a subgroup result for the whole trial, pick the wrong follow-up period, or report a combined outcome as if it were a single one."
+                  "text": "It is exactly what Alex wanted to hear. But a chatbot can take a subgroup result for the whole trial, pick the wrong follow-up period, or report a combined outcome as if it were a single one. Each of those would sit in a spreadsheet cell looking like every other number."
                 },
                 {
                   "type": "text",
@@ -2098,7 +2118,7 @@ window.COURSE = {
               "before": [
                 {
                   "type": "text",
-                  "text": "Example: A subtle extraction error",
+                  "text": "One cell in the spreadsheet",
                   "heading": true
                 },
                 {
@@ -2123,11 +2143,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex opens the original paper [7]. The 21% reduction (HR 0.79; 95% CI, 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
+                  "text": "The number looks right. It is the one Alex remembers. Alex opens the original paper [7] anyway. The 21% reduction (HR 0.79; 95% CI, 0.69 to 0.90) is for the primary composite outcome, cardiovascular death or hospitalization for heart failure. It is not the figure for cardiovascular death alone."
                 },
                 {
                   "type": "text",
-                  "text": "This distinction matters because the composite benefit was driven mainly by fewer heart failure hospitalizations [7].",
+                  "text": "Copied into the review, that sentence would have told readers that the drug cuts cardiovascular deaths by 21%, when the composite benefit was driven mainly by fewer heart failure hospitalizations [7].",
                   "heading": false
                 }
               ]
@@ -2136,7 +2156,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Trace every extracted result to its source",
-            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what the included study reports. A composite outcome combines more than one type of event. Check the population, outcome definition, estimate and uncertainty against the original paper.",
+            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what that study reports. One wrong cell can change what a reader concludes, so check the population, outcome definition, estimate and uncertainty against the original paper. Watch composite outcomes, which combine more than one type of event.",
             "application": ""
           }
         },
@@ -2269,7 +2289,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "With the first round of data extracted, Alex has to plan the analysis with Dr. Lee. The outcomes are a mixed set:"
+                  "text": "The first round of data is in, and it is messier than any textbook example. Dr. Lee wants to plan the analysis together. Here is what Alex has to work with."
                 },
                 {
                   "type": "text",
@@ -2303,7 +2323,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before the meeting, Alex asks the chatbot."
+                  "text": "The night before the meeting, Alex asks the chatbot."
                 },
                 {
                   "type": "text",
@@ -2331,7 +2351,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "That would mix unlike numbers. The trials report time-to-event outcomes as hazard ratios, eGFR slope is a continuous measure, and the kidney composites are not defined the same way in every trial."
+                  "text": "One model, one plot, one number to show Dr. Lee. It would also mix unlike numbers. The trials report time-to-event outcomes as hazard ratios, eGFR slope is a continuous measure, and the kidney composites are not defined the same way in every trial."
                 },
                 {
                   "type": "text",
@@ -2344,7 +2364,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Match the analysis to the outcome",
-            "explanation": "Time-to-event outcomes describe when events happen. Continuous outcomes describe measured quantities. Before combining estimates, check that the outcome definitions, effect measures and study populations answer a compatible question.",
+            "explanation": "Software will pool the numbers you give it, whether or not they belong together. Time-to-event outcomes describe when events happen, and continuous outcomes describe measured quantities. Before combining estimates, check that the outcome definitions, effect measures and study populations answer a compatible question.",
             "application": ""
           }
         },
@@ -2421,7 +2441,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex has never written statistical code and has no wish to debug formulas by hand. To see what difference the prompt makes, Alex asks for the same analysis twice, first without naming an R library and then with one [12]."
+                  "text": "The plan is agreed, which means someone now has to run it in R. Alex has never written statistical code and has no wish to debug formulas by hand. To see what difference the prompt makes, Alex asks for the same analysis twice, first without naming an R library and then with one [12]."
                 },
                 {
                   "type": "text",
@@ -2455,7 +2475,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "With no package named, the chatbot wrote the statistics and the plot from scratch. Alex would have to check every formula by hand."
+                  "text": "With no package named, the chatbot wrote the statistics and the plot from scratch. It may well run. Alex cannot tell whether every line is right, and would have to check each formula by hand."
                 },
                 {
                   "type": "text",
@@ -2680,7 +2700,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The analysis is done and the writing begins. The methods won’t come together and the discussion keeps repeating itself, so Alex asks the chatbot."
+                  "text": "The analysis is done. What is left is the writing, and the writing will not come. The methods won’t come together, the discussion says the same thing three times, and Dr. Lee is waiting for a draft. Alex gives in."
                 },
                 {
                   "type": "text",
@@ -2708,7 +2728,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It sounds convincing, so Alex opens the two trial abstracts [7] [8]. EMPEROR-Preserved [7] and DELIVER [8] did meet their main combined endpoints, mostly through fewer heart failure hospitalizations. Cardiovascular death on its own was not significantly lower, and the kidney outcomes differed. The chatbot had also never seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. EMPEROR-Preserved [7] and DELIVER [8] did meet their main combined endpoints, mostly through fewer heart failure hospitalizations. Cardiovascular death on its own was not significantly lower, and the kidney outcomes differed. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -2716,7 +2736,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give writing help verified material",
-            "explanation": "For editing, supply your own findings and specify the changes you want: clearer wording, organization or grammar. Ask the model to preserve the results and their uncertainty, then compare the revision with the original.",
+            "explanation": "A model that has not seen your results can still write a fluent Results section about them. Give it your own verified findings and say what to change, such as wording, organization or grammar. Ask it to keep the results and their uncertainty, then compare the revision with your original.",
             "application": ""
           }
         },
@@ -2774,7 +2794,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The FLEX project is finished, and AI had a hand in several stages of it:"
+                  "text": "The manuscript is finished. The cursor sits over the submit button, and AI has had a hand in several stages of the work."
                 },
                 {
                   "type": "text",
@@ -2943,15 +2963,15 @@ window.COURSE = {
         }
       ],
       "background": [
-        "A systematic review answers a defined research question using explicit methods for finding, selecting and evaluating studies.",
-        "SGLT2 inhibitors are a class of medicines. You do not need to know the trials beforehand."
+        "A systematic review answers a defined research question using explicit methods for finding, selecting and evaluating studies. SGLT2 inhibitors are a class of medicines, and you do not need to know the trials beforehand.",
+        "AI can speed up much of this project. At almost every stage it can also put a confident mistake into the paper."
       ]
     },
     {
       "id": "ethics",
       "label": "AI Ethics, Privacy, and Health Equity",
       "title": "When detection does not mean access",
-      "description": "Alex joins a rural BC eye-screening program.",
+      "description": "Alex joins a rural BC clinic that has started screening for diabetic eye disease, hours from the nearest eye specialist.",
       "duration": "Estimated 15–20 minutes",
       "sourceTab": "t.j42zwwf8yssh",
       "objectives": [
@@ -3020,7 +3040,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex’s new placement is a rural family medicine clinic. On the first morning Dr. Chen, the supervising family physician, shows off something new: screening for diabetic eye disease."
+                  "text": "Alex’s new placement is a rural family medicine clinic. On the first morning Dr. Chen, the supervising family physician, can hardly wait to show off what is new in the back room, a camera that screens for diabetic eye disease."
                 },
                 {
                   "type": "text",
@@ -3079,7 +3099,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Mrs. Bell, 66, who has type 2 diabetes, asks to be photographed. Her vision has not changed. She mentions that an ophthalmologist examined her dilated eyes two months ago, found mild retinopathy and booked her to return in the spring."
+                  "text": "Word about the camera gets around. Mrs. Bell, 66, who has type 2 diabetes, comes in asking to have her picture taken. Her vision has not changed. Settling into the chair, she mentions that an ophthalmologist examined her dilated eyes two months ago, found mild retinopathy and booked her to return in the spring."
                 }
               ]
             }
@@ -3087,7 +3107,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Follow the whole screening pathway",
-            "explanation": "A screening service needs image capture, a result, communication with the patient and a route to further assessment. Bringing a camera closer to home addresses one part of that pathway.",
+            "explanation": "A photograph taken close to home helps only if something happens next. A screening service needs an image, a result, a way to tell the patient and a route to further assessment. A nearby camera solves one part of that.",
             "application": ""
           }
         },
@@ -3127,11 +3147,11 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The first patient Alex books into the new program is Mr. Singh, 63, who has type 2 diabetes and has not had retinal screening in several years."
+                  "text": "The first patient Alex books into the new program is Mr. Singh, 63. He has type 2 diabetes and has not had retinal screening in several years."
                 },
                 {
                   "type": "text",
-                  "text": "Mr. Singh works at a local lumber mill and lives outside town."
+                  "text": "He works at a local lumber mill, lives outside town and has come in still wearing his work boots."
                 },
                 {
                   "type": "text",
@@ -3139,7 +3159,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The photographs take a few minutes. Then the AI produces its result:"
+                  "text": "The photographs take a few minutes. He is already looking for his keys when the screen changes."
                 },
                 {
                   "type": "text",
@@ -3361,7 +3381,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before leaving, Mr. Singh asks what the chances are that he really has it."
+                  "text": "At the door, keys in hand, Mr. Singh turns around. He does not want a lecture. He wants to know the chances that he really has it."
                 },
                 {
                   "type": "text",
@@ -3373,7 +3393,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Interpret a screening result carefully",
-            "explanation": "Sensitivity is the proportion of people with the condition who test positive. Specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
+            "explanation": "A patient who hears “referral recommended” wants to know what it means for them. The answer depends on which of these numbers you use.\n\nSensitivity is the proportion of people with the condition who test positive. Specificity is the proportion without the condition who test negative.\n\nPositive predictive value (PPV) and negative predictive value (NPV) depend on disease prevalence and give the probability that a positive or negative result is true.\n\nNumber needed to treat (NNT) and number needed to harm (NNH) summarize how many patients must receive an intervention to achieve one benefit or cause one harm.",
             "application": ""
           }
         },
@@ -3443,7 +3463,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Later that morning it is Mr. Dhillon’s turn. His first photographs come out blurry. The technician takes them again and the screen shows:"
+                  "text": "Later that morning it is Mr. Dhillon’s turn. His first photographs come out blurry. The technician takes them again. This time the screen offers no verdict at all."
                 },
                 {
                   "type": "text",
@@ -3492,7 +3512,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "For the next patient, the system grades the right eye as referral not indicated, but both photographs of the left eye are too blurred to grade. The technician then finds a fingerprint on the lens and cleans it. The patient is still in the chair."
+                  "text": "With the next patient, the right eye comes back as referral not indicated, but both photographs of the left eye are too blurred to grade. Then the technician tilts the camera to the light, finds a fingerprint on the lens and cleans it. The patient is still in the chair."
                 }
               ]
             }
@@ -3500,7 +3520,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Distinguish no result from a negative result",
-            "explanation": "An ungradable image cannot support a reliable screening interpretation. The patient still needs an appropriate next step in the care pathway.",
+            "explanation": "“No result” is easy to hear as “nothing wrong”. An ungradable image supports neither a positive nor a negative screen, and the patient still needs a next step in the care pathway.",
             "application": ""
           }
         },
@@ -3608,7 +3628,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A few weeks in, the clinic looks back at how screening is going. Alex notices a pattern: older patients with cataracts get more ungradable results. The clinic also serves people from several communities and backgrounds."
+                  "text": "A few weeks in, the clinic looks back at how screening is going. Alex notices who keeps turning up in the failed pile. Older patients with cataracts get more ungradable results. The clinic also serves people from several communities and backgrounds."
                 },
                 {
                   "type": "text",
@@ -3658,7 +3678,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The clinic splits six months of screening by age and home."
+                  "text": "At six months, the clinic stops looking at one big total and splits the screening by age and home. It can only help one group first."
                 },
                 {
                   "type": "table",
@@ -3696,7 +3716,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Ask who benefits and who is missed",
-            "explanation": "An overall performance number can conceal differences between groups. Consider image quality, diagnostic performance, access to screening and completion of follow-up.",
+            "explanation": "A tool can score well overall and still fail the same people again and again. Ask who benefits and who is missed. Look at image quality, diagnostic performance, access to screening and completion of follow-up for each group.",
             "application": ""
           }
         },
@@ -3813,7 +3833,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Ms. Williams is happy to have her eyes photographed until she hears that AI will read the pictures."
+                  "text": "Ms. Williams has her chin almost on the camera rest when she hears that AI will read the pictures. She sits back."
                 },
                 {
                   "type": "text",
@@ -3822,7 +3842,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex nearly tells her not to worry, the pictures are anonymous. Dr. Chen stops that: retinal images are health information and can stay linked to the person."
+                  "text": "“Don’t worry, they’re anonymous,” Alex almost says. Dr. Chen catches Alex’s eye and shakes her head. Retinal images are health information and can stay linked to the person."
                 }
               ]
             },
@@ -3858,7 +3878,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The approved information sheet says:"
+                  "text": "Dr. Chen hands Ms. Williams the approved information sheet. It says three things about her pictures."
                 },
                 {
                   "type": "text",
@@ -3885,7 +3905,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check how information will be used",
-            "explanation": "Explain where images and other information go, who can access them, how long they are kept and whether secondary use is permitted.",
+            "explanation": "A retinal photograph is health information, and patients are right to ask where it goes. Be able to say where images and other information are sent, who can access them, how long they are kept and whether secondary use is permitted.",
             "application": ""
           }
         },
@@ -3956,7 +3976,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Two weeks later, going over the program with Dr. Chen, Alex finds that Mr. Singh never went to his eye appointment. Did he forget, or not grasp that it mattered? Dr. Chen phones him to find out."
+                  "text": "Two weeks later, going over the program with Dr. Chen, Alex stops at a familiar name. Mr. Singh never went to his eye appointment. The camera worked, the system flagged him, the referral was sent, and nobody has examined his eyes. Did he forget, or not grasp that it mattered? Dr. Chen phones him to find out."
                 },
                 {
                   "type": "text",
@@ -3998,7 +4018,13 @@ window.COURSE = {
               ],
               "correct": 2,
               "multi": false,
-              "after": [],
+              "after": [
+                {
+                  "type": "text",
+                  "text": "Dr. Chen books the Saturday list and reserves Mr. Singh’s seat on the patient bus. Three weeks later he rides in, and an ophthalmologist examines both eyes.",
+                  "heading": false
+                }
+              ],
               "before": [
                 {
                   "type": "text",
@@ -4007,7 +4033,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The referral asks for Mr. Singh to be examined within four weeks. He cannot miss a weekday of work this month. The coordinator finds these options:"
+                  "text": "The referral asks for Mr. Singh to be examined within four weeks, and the clock is running. He cannot miss a weekday of work this month. The coordinator comes back with four options."
                 },
                 {
                   "type": "text",
@@ -4035,7 +4061,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check whether a referral is reachable",
-            "explanation": "A referral can be clinically appropriate and still be difficult to complete. Travel time, transport and lost wages affect whether someone can attend. Ask what support connects the screening result to care.",
+            "explanation": "A referral can be clinically right and still be hard to complete. Travel time, transport and lost wages decide whether someone arrives. Ask what support connects the screening result to care.",
             "application": ""
           }
         },
@@ -4101,7 +4127,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Six months in, the clinic has to report to its regional health authority, and the first numbers look good."
+                  "text": "Six months in, the clinic has to report to its regional health authority. The administrator’s draft opens with one big number, 400."
                 },
                 {
                   "type": "text",
@@ -4140,7 +4166,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "The administrator is delighted: 400 people were screened without travelling to an eye clinic. Alex looks further down the table, at what happened to the people who were told they needed a specialist. Some of them may not be due yet."
+                  "text": "The administrator is delighted, and 400 people screened without travelling to an eye clinic is worth reporting. Alex keeps reading down the table, to the people who were told they needed a specialist. Any one of them could be Mr. Singh, with a shift to cover and a long road. Some of them may not be due yet."
                 }
               ]
             },
@@ -4176,7 +4202,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "In the next six months the clinic adds transport support and, after a staff vacancy, screens fewer people."
+                  "text": "Over the next six months the clinic adds transport support. A staff vacancy also means it screens fewer people, so the administrator’s big number is going to be smaller this time."
                 },
                 {
                   "type": "table",
@@ -4214,7 +4240,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Judge the service by what happens next",
-            "explanation": "Counts of people screened describe activity. To assess benefit, also examine whether indicated follow-up happens, how promptly it happens and who encounters barriers. A percentage needs a clear numerator, denominator and reporting period.",
+            "explanation": "A count of people screened shows that the program was busy. To know whether it helped, look at whether follow-up happened, how quickly and who was held back. A percentage needs a clear numerator, denominator and reporting period.",
             "application": ""
           }
         }
@@ -4303,7 +4329,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "A clinic takes retinal photographs and uses an AI system to identify patients who need follow-up for diabetic eye disease."
+        "The clinic takes retinal photographs, and an AI system picks out the patients who need follow-up. The photograph is only the first step. One of the patients is Mr. Singh, and this module follows what happens to him after the result."
       ]
     }
   ]
