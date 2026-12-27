@@ -2007,7 +2007,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off and analyze heart and kidney outcomes separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off, name the primary cardiovascular outcome and the kidney measures before screening, and analyze heart and kidney outcomes separately. Alex also learns to register the protocol, on PROSPERO where eligible, and to write down the planned analyses before screening starts."
                 },
                 {
                   "type": "text",
@@ -2038,7 +2038,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A few weeks of reading later, the tidy question has come apart. It is too broad. The two large trials enrolled patients with an ejection fraction above 40%, many definitions of HFpEF start at 50%, and the trials report heart and kidney outcomes differently. Alex asks the chatbot how to put it back together."
+                  "text": "A few weeks of reading later, the tidy question has come apart. The two large trials enrolled patients with an ejection fraction above 40%, many definitions of HFpEF start at 50%, and the trials report heart and kidney outcomes differently. Alex asks the chatbot how to put it back together."
                 },
                 {
                   "type": "text",
