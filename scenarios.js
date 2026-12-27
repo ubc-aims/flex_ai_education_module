@@ -249,7 +249,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Every sentence in the reply is clear. Alex closes the window, tries to say the mechanism out loud and gets stuck after sodium."
+                  "text": "Every sentence in the reply is clear. Alex closes the window, tries to say the mechanism out loud and gets stuck at how potassium falls."
                 },
                 {
                   "type": "text",
@@ -947,7 +947,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Dr. Chen has good news. The educational lead has approved a supervised Year 4 exception for the clinic’s authorized scribe, and the clinic has confirmed that it meets privacy and regulatory requirements. Today Alex will watch how she works and practise checking a note it drafts. The first name on the list is Mr. Patel."
+                  "text": "Dr. Chen has good news. The educational lead has approved a supervised Year 4 exception for Alex, and the clinic has confirmed that its authorized scribe meets privacy and regulatory requirements. Today Alex will watch how she works and practise checking a note it drafts. The first name on the list is Mr. Patel."
                 },
                 {
                   "type": "text",
@@ -1809,7 +1809,7 @@ window.COURSE = {
       "id": "research",
       "label": "AI for Research",
       "title": "From research question to manuscript",
-      "description": "Alex has a FLEX project and a supervisor named Dr. Lee. The question is how SGLT2 inhibitors affect heart and kidney outcomes in heart failure with preserved ejection fraction (HFpEF).",
+      "description": "Alex has a FLEX project and a supervisor named Dr. Lee. The question is how sodium-glucose cotransporter 2 (SGLT2) inhibitors affect cardiovascular and kidney outcomes in heart failure with preserved ejection fraction (HFpEF).",
       "duration": "Estimated 15–20 minutes",
       "sourceTab": "t.furte4vj53l4",
       "objectives": [
@@ -2722,6 +2722,11 @@ window.COURSE = {
                   "type": "text",
                   "text": "Alex gets a clean forest plot from the meta package [12].",
                   "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan. Run side by side, both give a pooled HR of 0.80 (95% CI 0.73 to 0.89), because the estimated between-study variance is zero here. Other data could split them.",
+                  "heading": false
                 }
               ]
             }
@@ -2805,7 +2810,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "References: Anker et al., EMPEROR-Preserved, 2021 [7]; Solomon et al., DELIVER, 2022 [8]; ICMJE Recommendations on AI Use in Publishing [9].",
+                  "text": "References: Anker et al., EMPEROR-Preserved, 2021 [7] and result slides [16]; Solomon et al., DELIVER, 2022 [8]; kidney analyses [17][18]; ICMJE Recommendations on AI Use in Publishing [9].",
                   "heading": false
                 }
               ],
@@ -2850,7 +2855,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Against placebo, empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization, and dapagliflozin that of cardiovascular death or worsening heart failure, which included urgent visits. Neither result shows that cardiovascular death on its own fell. In DELIVER its hazard ratio was 0.88 (95% CI 0.74 to 1.05), and the EMPEROR-Preserved effect came mainly from fewer hospitalizations. The two trials also defined kidney outcomes differently, and a slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then opens the two trial abstracts [7] [8]. Against placebo, empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization, and dapagliflozin that of cardiovascular death or worsening heart failure, which included urgent visits. Neither result shows that cardiovascular death on its own fell. Its hazard ratio was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved and 0.88 (95% CI 0.74 to 1.05) in DELIVER. The kidney composites differed too. EMPEROR-Preserved counted a sustained eGFR fall of 40% or more, DELIVER’s post hoc composite needed 50% or more, and neither drug reduced its composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
                 }
               ]
             }
@@ -3081,6 +3086,21 @@ window.COURSE = {
         {
           "title": "BMJ. AI use: policy for authors.",
           "url": "https://authors.bmj.com/policies/ai-use/",
+          "abstract": ""
+        },
+        {
+          "title": "Anker S. EMPEROR-Preserved: main results (conference slides). 2021.",
+          "url": "https://clinicaltrialresults.org/wp-content/uploads/2021/08/Anker_Emperor-Preserved.pdf",
+          "abstract": ""
+        },
+        {
+          "title": "Sharma A, Ferreira JP, Zannad F, et al. Cardiac and kidney benefits of empagliflozin in heart failure across the spectrum of kidney function: Insights from the EMPEROR-Preserved trial. European Journal of Heart Failure. 2023;25(8):1337–1348.",
+          "url": "https://doi.org/10.1002/ejhf.2857",
+          "abstract": ""
+        },
+        {
+          "title": "Mc Causland FR, Claggett BL, Vaduganathan M, et al. Dapagliflozin and Kidney Outcomes in Patients With Heart Failure With Mildly Reduced or Preserved Ejection Fraction: A Prespecified Analysis of the DELIVER Randomized Clinical Trial. JAMA Cardiology. 2023;8(1):56–65.",
+          "url": "https://doi.org/10.1001/jamacardio.2022.4210",
           "abstract": ""
         }
       ],
@@ -3597,7 +3617,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Later that morning it is Mr. Dhillon’s turn. His first photographs come out blurry. The technician takes them again. This time the screen offers no verdict at all."
+                  "text": "Later that morning it is Mr. Dhillon’s turn. His first photographs come out blurry. The technician takes them again. The screen still cannot grade them."
                 },
                 {
                   "type": "text",
@@ -3652,7 +3672,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "With the next patient, the right eye comes back as referral not indicated, but both photographs of the left eye are too blurred to grade. Then the technician tilts the camera to the light, finds a fingerprint on the lens and cleans it. The patient is still in the chair."
+                  "text": "With the next patient, the right-eye result is referral not indicated, but both photographs of the left eye are too blurred to grade. Then the technician tilts the camera to the light, finds a fingerprint on the lens and cleans it. The patient is still in the chair."
                 }
               ]
             }
@@ -3774,7 +3794,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "A few weeks in, the clinic looks back at how screening is going. Alex reviews the ungradable images and sees that many come from older patients with cataracts. The clinic also serves people from several communities and backgrounds."
+                  "text": "A few weeks in, the clinic looks back at how screening is going. Alex reviews the ungradable images and sees that many come from older patients with cataracts."
                 },
                 {
                   "type": "text",
@@ -4404,7 +4424,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Judge the service by what happens next",
-            "explanation": "A count of people screened shows that the program was busy. To judge it, look at what happened to people after their result. A percentage needs a clear numerator, denominator and reporting period.",
+            "explanation": "A count of people screened shows how many people the program reached. To judge it, look at what happened to people after their result. A percentage needs a clear numerator, denominator and reporting period.",
             "application": ""
           }
         }
