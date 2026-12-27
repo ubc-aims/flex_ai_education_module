@@ -1860,7 +1860,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex takes the draft terms to a UBC medical librarian, who widens the search, adds controlled vocabulary and adapts it for MEDLINE, Embase and other sources. Alex checks for existing reviews and registered protocols, and saves the search for each source as it was run, with its date, filters and limits. Now someone else could run it again."
+                  "text": "Alex takes the draft terms to a UBC medical librarian, who widens the search, adds controlled vocabulary and adapts it for MEDLINE, Embase and other sources. Alex checks for existing reviews and registered protocols, and saves the search for each source as it was run, with its date, filters and limits. Vaduganathan and colleagues have already pooled these two trials on heart failure and death outcomes [19]. Alex and Dr. Lee decide that their review will add the kidney measures. Now someone else could run it again."
                 },
                 {
                   "type": "text",
@@ -2001,7 +2001,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in randomized trials with ejection fractions above 40%, as in EMPEROR-Preserved and DELIVER, with placebo as the comparator. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off. The outcomes are named before screening too. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The two composites differ only in whether urgent visits count, so they plan to pool them, say so, and repeat the analysis with cardiovascular death or first heart failure hospitalization in both trials. They will extract the total annual eGFR slope from baseline and each trial’s kidney composite with its definition. Where a trial reports both a prespecified and a post hoc kidney composite, they record both and label each. A slope reported only for another window is described and not pooled. Heart and kidney outcomes are analyzed separately. Alex and the librarian widen the search to match and rerun it before screening. Alex records the planned analyses in the protocol before screening and registers it on PROSPERO if eligible. The protocol specifies that Alex and a classmate each assess every trial with RoB 2 before synthesis [6]."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in randomized trials with ejection fractions above 40%, as in EMPEROR-Preserved and DELIVER, with placebo as the comparator. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off. The outcomes are named before screening too. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The two composites differ only in whether urgent visits count, so they plan to pool them, which keeps each trial’s own primary outcome, say so, and repeat the analysis with cardiovascular death or first heart failure hospitalization in both trials. They will extract the total annual eGFR slope from baseline and each trial’s kidney composite with its definition. Where a trial reports both a prespecified and a post hoc kidney composite, they record both and label each. A slope reported only for another window is described and not pooled. Heart and kidney outcomes are analyzed separately. Alex and the librarian widen the search to match and rerun it before screening. Alex records the planned analyses in the protocol before screening and registers it on PROSPERO if eligible. The protocol specifies that Alex and a classmate independently apply RoB 2 to each result to be synthesized: the cardiovascular outcome, the eGFR slope and the kidney composite [6]."
                 },
                 {
                   "type": "text",
@@ -2155,7 +2155,7 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "Alex and the classmate write down where AI may help, and keep the eligibility and extraction checks for themselves.",
+                  "text": "Alex and the classmate write down where AI may help, and keep the eligibility and extraction checks for themselves. Before any pooling, each of them rates every result with RoB 2, and they settle their disagreements together.",
                   "heading": false
                 }
               ]
@@ -2719,7 +2719,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. Before any pooling, Dr. Lee planned a random-effects model because the two trials studied different drugs and outcome definitions, so their effects could differ. The plan estimates between-study variance by REML, and the hand-written code used DerSimonian–Laird. Alex sets method.tau = \"REML\" and method.random.ci = \"classic\" in the metagen() call to match the plan. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With two studies, a zero estimate says little about the true heterogeneity. With other data the two estimators can give different results.",
+                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. Before any pooling, Dr. Lee planned a random-effects model because the two trials studied different drugs and outcome definitions, so their effects could differ. The plan estimates between-study variance by REML, and the hand-written code used DerSimonian–Laird. Alex sets method.tau = \"REML\" and method.random.ci = \"classic\" in the metagen() call. The first matches the plan, and the second gives the same normal interval as the hand-written code. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With two studies, a zero estimate says little about the true heterogeneity. With other data the two estimators can give different results.",
                   "heading": false
                 }
               ]
@@ -2849,7 +2849,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then checks the trial reports and kidney analyses. Empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization versus placebo [7]. Dapagliflozin lowered the hazard of cardiovascular death or worsening heart failure, including urgent visits [8]. Neither result shows that cardiovascular death on its own fell. The cardiovascular death HR was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved [16] and 0.88 (95% CI 0.74 to 1.05) in DELIVER [8]. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more [17], and DELIVER’s post hoc one a fall of 50% or more, among other kidney events [18]. The kidney composite HR was 0.95 (95% CI 0.73 to 1.24) in EMPEROR-Preserved [7] and 1.08 (95% CI 0.79 to 1.49) in DELIVER [18], so neither trial established a reduction. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results. Alex discards the paragraph and writes the Results from the verified extraction and analysis outputs."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then checks the trial reports and kidney analyses. Empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization versus placebo [7]. Versus placebo, dapagliflozin lowered the hazard of cardiovascular death or worsening heart failure, including urgent visits [8]. Neither result shows that cardiovascular death on its own fell. The cardiovascular death HR was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved [16] and 0.88 (95% CI 0.74 to 1.05) in DELIVER [8]. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more [17], and DELIVER’s post hoc one a fall of 50% or more that did not need to be sustained, among other kidney events [18]. The kidney composite HR was 0.95 (95% CI 0.73 to 1.24) in EMPEROR-Preserved [7] and 1.08 (95% CI 0.79 to 1.49) in DELIVER’s post hoc composite [18], so neither trial established a reduction. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results. Alex discards the paragraph and writes the Results from the verified extraction and analysis outputs."
                 }
               ]
             }
@@ -2888,12 +2888,17 @@ window.COURSE = {
               "after": [
                 {
                   "type": "text",
-                  "text": "Example AI disclosure statement",
+                  "text": "Example AI disclosure statement for the writing",
                   "heading": true
                 },
                 {
                   "type": "text",
                   "text": "\"Generative AI tools were used to assist with preliminary search-term brainstorming, explanation of review methodology, comparison of statistical approaches, explanation and drafting of statistical code, spreadsheet formulas, and language editing. The tools were [tool name, version and developer for each task]. All search strategies, study selection decisions, extracted data, statistical analyses, and manuscript content were reviewed and verified by the authors.\"",
+                  "heading": false
+                },
+                {
+                  "type": "text",
+                  "text": "Example Methods sentence for research use: \"[Tool name, version, developer] drafted R code for the random-effects meta-analysis from each trial’s hazard ratio and 95% CI. The authors checked the inputs, settings and output against the source reports.\"",
                   "heading": false
                 },
                 {
@@ -3096,6 +3101,11 @@ window.COURSE = {
           "title": "Mc Causland FR, Claggett BL, Vaduganathan M, et al. Dapagliflozin and Kidney Outcomes in Patients With Heart Failure With Mildly Reduced or Preserved Ejection Fraction: A Prespecified Analysis of the DELIVER Randomized Clinical Trial. JAMA Cardiology. 2023;8(1):56–65.",
           "url": "https://doi.org/10.1001/jamacardio.2022.4210",
           "abstract": ""
+        },
+        {
+          "title": "Vaduganathan M, Docherty KF, Claggett BL, et al. SGLT-2 inhibitors in patients with heart failure: a comprehensive meta-analysis of five randomised controlled trials. Lancet. 2022;400:757-767.",
+          "url": "https://doi.org/10.1016/S0140-6736(22)01429-5",
+          "abstract": "BACKGROUND: SGLT2 inhibitors are strongly recommended in guidelines to treat patients with heart failure with reduced ejection fraction, but their clinical benefits at higher ejection fractions are less well established. Two large-scale trials, DELIVER and EMPEROR-Preserved, in heart failure with mildly reduced or preserved ejection fraction have been done, providing power to examine therapeutic effects on cardiovascular mortality and in patient subgroups when combined with the earlier trials in reduced ejection fraction.\n\nMETHODS: We did a prespecified meta-analysis of DELIVER and EMPEROR-Preserved, and subsequently included trials that enrolled patients with reduced ejection fraction (DAPA-HF and EMPEROR-Reduced) and those admitted to hospital with worsening heart failure, irrespective of ejection fraction (SOLOIST-WHF). Using trial-level data with harmonised endpoint definitions, we did a fixed-effects meta-analysis to estimate the effect of SGLT2 inhibitors on various clinical endpoints in heart failure The primary endpoint for this meta-analysis was time from randomisation to the occurrence of the composite of cardiovascular death or hospitalisation for heart failure. We assessed heterogeneity in treatment effects for the primary endpoint across subgroups of interest. This study is registered with PROSPERO, CRD42022327527.\n\nFINDINGS: Among 12 251 participants from DELIVER and EMPEROR-Preserved, SGLT2 inhibitors reduced composite cardiovascular death or first hospitalisation for heart failure (hazard ratio 0·80 [95% CI 0·73-0·87]) with consistent reductions in both components: cardiovascular death (0·88 [0·77-1·00]) and first hospitalisation for heart failure (0·74 [0·67-0·83]). In the broader context of the five trials of 21 947 participants, SGLT2 inhibitors reduced the risk of composite cardiovascular death or hospitalisation for heart failure (0·77 [0·72-0·82]), cardiovascular death (0·87 [0·79-0·95]), first hospitalisation for heart failure (0·72 [0·67-0·78]), and all-cause mortality (0·92 [0·86-0·99]). These treatment effects for each of the studied endpoints were consistently observed in both the trials of heart failure with mildly reduced or preserved ejection fraction and across all five trials. Treatment effects on the primary endpoint were generally consistent across the 14 subgroups examined, including ejection fraction.\n\nINTERPRETATION: SGLT2 inhibitors reduced the risk of cardiovascular death and hospitalisations for heart failure in a broad range of patients with heart failure, supporting their role as a foundational therapy for heart failure, irrespective of ejection fraction or care setting.\n\nFUNDING: None."
         }
       ],
       "background": [
@@ -3737,7 +3747,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Different disease prevalence or patient characteristics",
+                  "text": "Differences in disease prevalence, which change predictive values, or in patient characteristics",
                   "heading": false,
                   "li": true
                 },
