@@ -858,7 +858,7 @@ window.COURSE = {
         }
       ],
       "background": [
-        "Alex has pages of slides, an AI chatbot and three days. Alex can ask it to organize them. The prompt shapes the reply. Alex still has to check it before using it."
+        "Alex has pages of slides, an AI chatbot and three days. Alex can ask the chatbot to organize the slides. The prompt shapes the reply. Alex still has to check it before using it."
       ]
     },
     {
@@ -1601,7 +1601,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Verify that the assessment and plan reflect her own decisions.",
+                  "text": "Verify that the assessment and plan reflect Alex’s own decisions.",
                   "li": true
                 },
                 {
@@ -2001,7 +2001,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in ejection fractions above 40%, as EMPEROR-Preserved and DELIVER did, with placebo as the comparator. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off. The outcomes are named before screening too. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The two composites differ only in whether urgent visits count, so they plan to pool them, say so, and repeat the analysis with cardiovascular death or first heart failure hospitalization in both trials. The kidney measures are the total annual eGFR slope from baseline, with a trial that reports only another window described and not pooled, and each trial’s composite with its definition. Heart and kidney outcomes are analyzed separately. Alex and the librarian widen the search to match and rerun it before screening. Alex records the planned analyses in the protocol before screening and registers it on PROSPERO if eligible."
+                  "text": "Alex brings the design to Dr. Lee. They decide, before any screening, that the review takes in randomized trials with ejection fractions above 40%, as in EMPEROR-Preserved and DELIVER, with placebo as the comparator. DELIVER calls that group mildly reduced or preserved ejection fraction, so the protocol will state the cut-off. The outcomes are named before screening too. The primary cardiovascular outcome is time to cardiovascular death or worsening heart failure as each trial defined it. The two composites differ only in whether urgent visits count, so they plan to pool them, say so, and repeat the analysis with cardiovascular death or first heart failure hospitalization in both trials. They will extract the total annual eGFR slope from baseline and each trial’s kidney composite with its definition. A slope reported only for another window is described and not pooled. Heart and kidney outcomes are analyzed separately. Alex and the librarian widen the search to match and rerun it before screening. Alex records the planned analyses in the protocol before screening and registers it on PROSPERO if eligible."
                 },
                 {
                   "type": "text",
@@ -2719,7 +2719,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird, so the call has to name the method in Dr. Lee’s plan, a random-effects model with REML, chosen before any pooling because the two trials studied different drugs and outcome definitions. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With other data the two estimators can give different results.",
+                  "text": "Before trusting either version, Alex checks three things. The hazard ratios and intervals in the code match the ones in the prompt. Before any pooling, Dr. Lee planned a random-effects model with REML, because the two trials studied different drugs and outcome definitions and their effects could differ. The meta documentation and output show that metagen() estimates between-study variance by REML unless told otherwise, while the hand-written code used DerSimonian–Laird. So the call has to name the method in the plan. Run side by side, both estimate zero between-study variance and use normal confidence intervals here, so both give a pooled HR of 0.80 (95% CI 0.73 to 0.89). With two studies, a zero estimate says little about the true heterogeneity. With other data the two estimators can give different results.",
                   "heading": false
                 }
               ]
@@ -2849,7 +2849,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then checks the trial reports and kidney analyses. Empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization versus placebo [7]. Dapagliflozin lowered the hazard of cardiovascular death or worsening heart failure, including urgent visits [8]. Neither result shows that cardiovascular death on its own fell. The cardiovascular death HR was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved [16] and 0.88 (95% CI 0.74 to 1.05) in DELIVER [8]. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more [17], and DELIVER’s post hoc one a fall of 50% or more, among other kidney events [18]. Neither trial established a reduction in its kidney composite. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results."
+                  "text": "It is the best-sounding paragraph in the whole draft. Alex almost pastes it in, then checks the trial reports and kidney analyses. Empagliflozin lowered the hazard of cardiovascular death or heart failure hospitalization versus placebo [7]. Dapagliflozin lowered the hazard of cardiovascular death or worsening heart failure, including urgent visits [8]. Neither result shows that cardiovascular death on its own fell. The cardiovascular death HR was 0.91 (95% CI 0.76 to 1.09) in EMPEROR-Preserved [16] and 0.88 (95% CI 0.74 to 1.05) in DELIVER [8]. The kidney composites differed too. EMPEROR-Preserved’s composite included a sustained eGFR fall of 40% or more [17], and DELIVER’s post hoc one a fall of 50% or more, among other kidney events [18]. The kidney composite HR was 0.95 (95% CI 0.73 to 1.24) in EMPEROR-Preserved [7] and 1.08 (95% CI 0.79 to 1.49) in DELIVER [18], so neither trial established a reduction. A slower fall in eGFR does not by itself show fewer cases of kidney failure. The chatbot had never even seen the review’s results. Alex discards the paragraph and writes the Results from the verified extraction and analysis outputs."
                 }
               ]
             }
@@ -2893,7 +2893,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "\"Generative AI tools were used to assist with preliminary search-term brainstorming, explanation and drafting of statistical code, and language editing. All search strategies, study selection decisions, extracted data, statistical analyses, and manuscript content were reviewed and verified by the authors.\"",
+                  "text": "\"Generative AI tools were used to assist with preliminary search-term brainstorming, explanation of review methodology, comparison of statistical approaches, explanation and drafting of statistical code, spreadsheet formulas, and language editing. All search strategies, study selection decisions, extracted data, statistical analyses, and manuscript content were reviewed and verified by the authors.\"",
                   "heading": false
                 },
                 {
@@ -2963,7 +2963,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Keep a record of AI assistance",
-            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nJournals set their own rules, so read yours before you submit. AI tools cannot be authors. You are responsible for the AI-assisted material you submit [9]. ICMJE asks you to describe AI use in the cover letter and in the paper [9]. For AI used to prepare the manuscript, Elsevier journals want a declaration just before the references, and AI used in the research itself is described reproducibly in the Methods or another relevant section [14]. BMJ wants it in the contributor section, with more detail in the methods for research use [15]. Do not cite AI output as a primary source [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nStanford’s medical library says to keep protected health information out of AI tools, report the tool and version, and keep a person checking the work [11]. MIT Libraries says to cite AI use in the text, the references or the acknowledgements [10].",
+            "explanation": "Record which tasks used AI and what the researcher checked. Disclosure should describe the actual use and follow ICMJE recommendations [9].\n\nJournals set their own rules, so read yours before you submit. In FLEX coursework, disclose whether, when and how you used AI [1]. AI tools cannot be authors. You are responsible for the AI-assisted material you submit [9]. ICMJE asks you to describe AI use in the cover letter and in the paper [9]. For AI used to prepare the manuscript, Elsevier journals want a declaration just before the references, and AI used in the research itself is described reproducibly in the Methods or another relevant section [14]. BMJ wants it in the contributor section, with more detail in the methods for research use [15]. Do not cite AI output as a primary source [9].\n\nFor evidence synthesis, Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence state that authors remain responsible, use AI with human oversight and report any AI that makes or suggests judgements [13].\n\nStanford’s medical library says to keep protected health information out of AI tools, report the tool and version, and keep a person checking the work [11]. MIT Libraries says to cite AI use in the text, the references or the acknowledgements [10].",
             "application": ""
           }
         }
@@ -3720,7 +3720,7 @@ window.COURSE = {
                 },
                 {
                   "type": "text",
-                  "text": "Algorithmic bias can arise from several sources:",
+                  "text": "These are possible reasons groups differ in test performance or access:",
                   "heading": false
                 },
                 {
