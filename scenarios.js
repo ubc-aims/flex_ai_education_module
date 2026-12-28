@@ -136,7 +136,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give the model a useful task",
-            "explanation": "A chatbot works from what you type. Before you type, work out what you are missing, because a list of facts, an explanation and a practice question solve different problems. Tell the model your topic and level.",
+            "explanation": "#### Why the first prompt disappoints\n\nA chatbot is a program you type to. What you type is the prompt, what comes back is the reply, and anything you send after that is a follow-up. A topic alone leaves the chatbot to guess your level and your problem, so it can give an overview that misses your question.\n\n#### Diagnose your own gap\n\nBefore writing, name what you need to learn. If you do not know the facts, ask for an overview. If you know the facts and confuse similar conditions, ask for them side by side on the same features. If you know that something happens but not why, ask for the chain of cause and effect. If you want to know what you remember, ask for questions. Give the chatbot any context it still needs and say what you want back.\n\n#### A first exchange\n\nYou type “Explain anemia.” The reply gives a definition, then lists types by cell size with a few causes of each. You read it and still confuse iron deficiency with thalassemia. Your follow-up is “I am a second-year student. Compare iron deficiency and thalassemia trait side by side, using cell size, iron studies and one typical patient.” The second reply answers the question you have.\n\nFor secondary hypertension, ask for the same three fields for every cause, namely the mechanism, the clue and the first test. Two examples show the idea. In kidney disease, the kidneys retain salt and water. The clue is protein in the urine or a low filtration rate, and the first tests are creatinine and urinalysis. In primary aldosteronism, excess aldosterone retains sodium. The clue can be low potassium, and the first tests are aldosterone, renin, their ratio and potassium [1][2].\n\nMost hypertension is primary, with no single cause. Secondary hypertension has an identifiable cause, and finding it can change the treatment [1]. Suspect it when high blood pressure starts unusually early, rises suddenly, stays high despite several drugs or is accompanied by findings that warrant testing for a secondary cause. Examples are protein in the urine (possible kidney disease), low potassium (aldosterone excess), loud snoring with daytime sleepiness (sleep apnea) and episodes of headache, sweating and palpitations (pheochromocytoma) [1]. Drugs such as nonsteroidal anti-inflammatory drugs (NSAIDs) and decongestants also raise blood pressure.",
             "application": ""
           }
         },
@@ -262,7 +262,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "When an explanation does not stick",
-            "explanation": "You can follow every sentence of an explanation and still be unable to repeat it. Say the explanation back in your own words and notice where you stop. That is what your next message should be about.",
+            "explanation": "#### Recognition is different from understanding\n\nAn explanation can feel clear while you read it and disappear when you try to give it yourself. Test this by closing the reply and saying it aloud. Ask about the first step you cannot explain.\n\n#### Ask for the whole chain\n\nPhysiology connects a signal to a finding in a patient. Ask which receptor the signal activates, how the cell changes what it transports and what you would measure in blood or urine.\n\n#### Worked example with aldosterone\n\nAldosterone is released by the adrenal cortex, mainly in response to angiotensin II and to a high potassium level. In principal cells of the collecting duct it binds the mineralocorticoid receptor, which changes which genes the cell expresses. One result is that more sodium channels (ENaC) sit on the cell surface. More sodium therefore enters the cell from the tubule, and the sodium-potassium pump on the other side moves it into the tissue fluid around the cell. When aldosterone is in excess, the body keeps more sodium, which can expand extracellular volume and raise blood pressure. Sodium uptake also makes the fluid in the tubule more negative. This draws potassium into the tubule through potassium channels such as ROMK [6]. The patient can therefore have high blood pressure with low potassium.\n\n#### Check yourself\n\nIn aldosterone excess, predict how spironolactone, which blocks the mineralocorticoid receptor, changes blood pressure and potassium. Check your prediction against the guideline [2].",
             "application": "",
             "terms": [
               [
@@ -451,7 +451,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check a claim that sounds certain",
-            "explanation": "A chatbot can sound just as confident when it is wrong. Think about what would count as evidence for a claim you plan to rely on, and where you would find it.",
+            "explanation": "#### Why errors look convincing\n\nA fluent reply can contain claims the tool has not verified. It can also invent a reference, a dose or a guideline sentence that looks real.\n\n#### When to stop and check\n\nCheck any claim that you will act on or memorize. Be especially careful when a claim contradicts physiology you already know, gives an exact figure without a source, uses “always” or “never”, or cites a paper you cannot find in an index such as PubMed. A reply with none of these signs can still be wrong.\n\n#### How to check\n\nIsolate the single claim. Then look it up somewhere that does not depend on the chatbot, such as a current guideline, a textbook or your course material. For a cited paper, confirm that the paper exists and that it says what the reply says. Asking the same chatbot whether it is sure does not count as a check, because it can repeat the error or abandon a correct statement to agree with you.\n\n#### Work through the correction\n\nOnce you have the right fact, tell the model what your source says and ask it to explain the mechanism again. Check the new explanation against your source before you update your notes.",
             "application": ""
           }
         },
@@ -639,7 +639,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Test yourself",
-            "explanation": "Rereading feels like learning because the page looks familiar. Recalling something yourself is harder and shows you what you know. Think about when the model should speak and when it should wait.\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. A general chatbot can write cases that go beyond your notes. Check those against a reference.",
+            "explanation": "#### Recall and spaced practice\n\nRereading makes a page familiar, and familiarity feels like knowing. Try answering from memory before you check the source, and come back to the same questions on later days. Retrieving an answer and revisiting it later both help students remember it, as the US Institute of Education Sciences guide Organizing Instruction and Study to Improve Student Learning recommends [5].\n\n#### Set up the exercise\n\nAsk for one question at a time and tell the model to wait. Write your answer and your reason before you see any explanation. Then ask for feedback on the reasoning as well as the answer, and ask for the next question to be harder if you were right or to revisit the idea if you were wrong.\n\n#### Read your mistakes\n\nCompare your written reasoning with the worked answer. Ask the model to explain the first step where they differ, and then check that explanation.\n\n#### Choose the tool\n\nNotebookLM makes flashcards and quizzes from the documents you upload, and its Learning Guide asks probing questions about them [4]. It suits practice that should stay close to your lectures. A general chatbot can invent cases that go beyond your notes, which is useful for applying ideas, but you should check the clinical details against a reference. Do not upload patient information to either one.",
             "application": ""
           }
         },
@@ -804,7 +804,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Separate a possibility from a conclusion",
-            "explanation": "A short list of findings rarely points to only one diagnosis. Before you settle, consider what you have not asked or examined yet.",
+            "explanation": "#### Keep more than one diagnosis open\n\nA few findings fit several conditions. A differential diagnosis lists them and ranks them by how probable each is in this patient and by how much harm a miss would cause. Write your own list first. Then ask the chatbot for alternatives and for the findings that would separate them.\n\n#### High blood pressure that stays high\n\nWork from the common to the rare. First ask whether the pressure was measured correctly, with a suitable cuff, after rest and on more than one occasion, and whether readings at home agree. Next ask whether the patient takes the medication. Then look for substances that raise pressure, including anti-inflammatory drugs, decongestants, some hormones and alcohol, and for untreated sleep apnea. Resistant hypertension means pressure above target despite three drug classes at maximum or maximally tolerated doses, usually a long-acting calcium channel blocker, an ACE inhibitor or angiotensin receptor blocker and a diuretic, or control that requires four or more antihypertensive drugs [3]. Apply the label only after confirming adherence and excluding a white-coat effect with readings outside the clinic.\n\n#### Testing for aldosterone excess\n\nWhere local resources permit, the Endocrine Society suggests screening people with hypertension for primary aldosteronism by measuring aldosterone and renin and their ratio [2]. In this condition aldosterone is high for the level of renin, which is suppressed. Review the patient’s medications, since several blood pressure drugs change the results, and measure potassium along with aldosterone and renin. A normal potassium does not exclude primary aldosteronism. If potassium is low and the screen is negative, correct the potassium and repeat the screen [2].\n\n#### Where the chatbot stops\n\nUse it to widen your list and to ask what result would change your mind. Practice with invented cases. For a real patient, discuss any proposed test or treatment with your supervising clinician and follow the rules for student orders.",
             "application": ""
           }
         }
@@ -855,6 +855,14 @@ window.COURSE = {
           "title": "Google. 6 ways to use NotebookLM to master any subject. September 8, 2025.",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features/",
           "abstract": "NotebookLM creates flashcards and quizzes from your documents, grounded in your sources. A Learning Guide option asks probing, open-ended questions and helps break problems down step by step."
+        },
+        {
+          "title": "Pashler H (chair). Organizing Instruction and Study to Improve Student Learning. IES practice guide. September 2007.",
+          "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/1/Published"
+        },
+        {
+          "title": "Pearce D et al. Collecting duct principal cell transport processes and their regulation. Clin J Am Soc Nephrol. 2015;10:135-146.",
+          "url": "https://doi.org/10.2215/CJN.05760513"
         }
       ],
       "background": [
@@ -985,7 +993,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Understand the tool before using it",
-            "explanation": "UBC limits who may use an ambient scribe, when and with whose agreement. Read its guidelines [1][2] before you decide what is allowed here.\n\nHeidi, Tali and Empathia are examples. All three were in a BC trial of AI scribes [7]. The Canadian Medical Protective Association advises getting consent before recording and reviewing every note the scribe writes [6].",
+            "explanation": "#### What the tool does\n\nAn ambient scribe records a clinical visit, turns the speech into a transcript and uses a language model to write a draft note. It can reduce typing during the visit. It can also mishear a word, leave something out or write something that was never said.\n\n#### Having it is different from being allowed to use it\n\nA tool can be on your phone, or used every day by your preceptor, and still be off limits to you. Permission depends on your training stage, the clinic, the product and the patient. UBC publishes a guideline on generative AI, a guideline on language models in clinical documentation and a policy on what students do in supervised settings [1][2][3].\n\n#### Five questions to settle\n\nAsk whether someone at your stage is permitted to use a scribe at all. Ask whose approval is needed. Ask whether this product has been cleared by the clinic to handle patient information. Ask who will get the patient’s consent. Ask who reviews and authenticates the note.\n\n#### Products and trials\n\nHeidi, Tali and Empathia are examples of scribes, and all three were offered in the BC SCRIBE pilot [7]. Check your clinic’s approval separately from a product’s participation in a pilot. The Canadian Medical Protective Association advises getting consent before recording and reviewing what the scribe writes [6].",
             "application": "",
             "terms": [
               [
@@ -1126,7 +1134,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Explain consent in concrete terms",
-            "explanation": "To the clinician the scribe is a time saver. To the patient it is a microphone in a room where private things get said. Put yourself in the patient’s chair and ask what you would want to know.",
+            "explanation": "#### What consent requires\n\nConsent is a choice made by someone who has enough information and is free to refuse. A quick “we use AI for notes, all right?” on the way to the chair gives too little information and makes refusal harder.\n\n#### What to tell the patient\n\nSay that the tool records the conversation and writes a draft, that it can make mistakes and that a clinician checks and corrects it. Explain whether audio is kept, where it and the text are processed and stored, who can see them and when they are deleted. Say that the patient can refuse, or ask you to stop partway, and that their care stays the same.\n\n#### How to say it\n\nUse everyday words. A clinician could say, “This program records our conversation and drafts my note, and I check it. You are free to say no. What would you like to know?” Answer the questions, ask for a clear decision and record the discussion in the chart [6].\n\n#### When you do not know\n\nAnswer from the facts about this product in this clinic. If you do not know whether recordings are stored, say so and find out before you record.\n\n#### Common mistake\n\nA signed form from months ago does not stand for today. Confirm consent at this visit before you record.",
             "application": ""
           }
         },
@@ -1326,7 +1334,7 @@ window.COURSE = {
           ],
           "teaching": {
             "title": "Review against what actually happened",
-            "explanation": "Check symptoms, medication use and examination findings against the encounter, and confirm the assessment and plan with the clinician who made them.",
+            "explanation": "#### The parts of a note\n\nMany notes follow the SOAP format. Subjective records the reported history, such as symptoms and how medication is taken, and should show who provided the history. Objective records what was measured and examined. Assessment is the clinician’s judgment about each problem. Plan is what was agreed, including tests, drugs and follow-up.\n\n#### How each part fails in a draft\n\nIn Subjective, a symptom can vanish or a denial can appear for a question nobody asked. In Objective, a routine normal examination can be filled in although nobody performed it. In Assessment, a possibility under discussion can be written as a diagnosis. In Plan, an option that was mentioned can become a decision.\n\n#### Listen with the note in mind\n\nWhen you take notes on a visit, pay particular attention to symptoms the patient denies, measurements, drug names, doses and frequency, medication changes and adherence, laterality, examination findings and agreed plans.\n\n#### Judge the draft against the visit\n\nCompare each statement with what you heard and saw, and ask the clinician about the assessment and plan, since those reflect their judgment.",
             "application": "",
             "terms": [
               [
@@ -1465,7 +1473,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Look for additions, omissions and changed meaning",
-            "explanation": "A symptom goes missing, a missed dose becomes good adherence, an examination appears that nobody performed, or a plan turns up that nobody agreed to.",
+            "explanation": "#### Four kinds of error\n\nAn omission leaves something out, and an addition puts in something that never happened. A changed meaning keeps the topic and alters it, as when “I miss it a couple of times a week” becomes “adherent”. A misattribution gives one person’s statement to another, such as a relative’s history to the patient.\n\n#### Search in two directions\n\nTo find omissions, use your visit notes or an approved transcript and check that each clinically important point appears in the draft. To find additions and changes, read the note sentence by sentence and ask where each one came from.\n\n#### Rank by consequence\n\nAsk what the next clinician would do if they believed the sentence. Put first the wording that can change a clinical decision. A false record of good adherence can lead someone to raise the dose of a drug the patient is not taking. An examination that never happened can reassure someone who should have looked.\n\n#### Fix the record\n\nFlag each error to your preceptor so that it is corrected before the note is signed.",
             "application": ""
           }
         },
@@ -1615,7 +1623,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Review before authenticating",
-            "explanation": "Once a note is authenticated, other people act on it. Think about whose name is on it, and what that person has checked.",
+            "explanation": "#### What a signature means\n\nAuthenticating a note states that it is an accurate record of the encounter. Other clinicians then prescribe, refer and follow up on the strength of it. The patient, an insurer or a court can also read it.\n\n#### Responsibility stays with people\n\nThe person who authenticates the note is accountable for what it says, so the whole draft has to be read and corrected first. When an error is found afterwards, it is corrected through the record’s amendment process, which keeps both the original and the change visible.\n\n#### The student’s share\n\nStudents are responsible for the clinical work they are permitted to do, including reporting errors they notice. Using an ambient scribe and using a chatbot on a note you wrote yourself are different tasks, and UBC addresses each one [1][2]. Check the rule for the task in front of you, and do not carry permission for one over to the other.\n\n#### Before you paste anything\n\nAsk whether this tool is allowed for this task, for someone in your role, with this information. Removing a name does not make a note anonymous, since age, dates, place and an unusual history can still identify a person.",
             "application": ""
           }
         },
@@ -1693,7 +1701,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Respect a patient’s decision",
-            "explanation": "Consent only means something if a patient can say no and still be seen. Think about what that asks of the team when someone declines.",
+            "explanation": "#### A real choice\n\nPatients can decline the scribe without affecting their care. No reason is needed, and the patient should not have to defend the decision.\n\n#### What to do in the room\n\nTurn the tool off or leave it off, confirm aloud that nothing is being recorded and carry on with the visit. Leave the subject closed for the rest of the visit and avoid describing the patient as difficult. “That is completely fine. It is off, and I will write the note myself” is enough.\n\n#### If they change their mind partway\n\nA patient who agreed at the start can ask you to stop. Know the clinic’s withdrawal procedure before recording. Stop immediately and explain what happens to the audio already captured.\n\n#### Be ready to work without it\n\nKnow how your clinic documents visits without a scribe, and allow time to do it.\n\n#### Next time\n\nRecord the choice as the clinic requires. Ask again at later visits, without assuming the answer in either direction.",
             "application": ""
           }
         }
@@ -1937,7 +1945,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Use an overview as a starting point",
-            "explanation": "A chatbot’s overview is a good place to learn the vocabulary of a topic. A systematic review is held to another standard. PRISMA 2020 [3] asks authors to report every source searched, the date each was last searched and the full search strategies with their limits and filters.",
+            "explanation": "#### Overview and search are different jobs\n\nA chatbot’s overview helps you learn the vocabulary of a topic and draft search terms. An overview cannot show which records a reproducible database search would retrieve. It can also cite papers that do not exist.\n\n#### Build the search from concepts\n\nTake the main concepts from your question, usually the population and the intervention. Within a concept, join synonyms with OR. Between concepts, join with AND. Where a database has subject headings, such as MeSH in PubMed, search them together with words in titles and abstracts, since free-text words also retrieve records that have no headings. A starter query, to be expanded and tested before it becomes the review strategy, is (\"heart failure\"[MeSH] OR \"heart failure\"[tiab]) AND (\"Sodium-Glucose Transporter 2 Inhibitors\"[MeSH] OR empagliflozin[tiab] OR dapagliflozin[tiab] OR \"SGLT2 inhibitor*\"[tiab]).\n\n#### Make it reproducible\n\nA systematic review searches several databases and adapts the syntax for each. PRISMA 2020 asks authors to report every source searched, the date each was last searched and the full search strategies with their limits and filters [3]. Save each strategy and the number of records it returned on the day you run it.\n\n#### Test and get help\n\nCheck that your search finds a few studies you already know belong. If one is missed, check database coverage, terms, syntax and filters. A health sciences librarian can find such gaps before you screen thousands of records.",
             "application": "",
             "terms": [
               [
@@ -2074,7 +2082,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Define what question the review answers",
-            "explanation": "Every later step depends on the question. PICO means population, intervention, comparator and outcomes. PRISMA-P [4] is a checklist for review protocols. Think about what should be settled before screening begins.",
+            "explanation": "#### Turn a topic into a question\n\n“Do these drugs help in heart failure?” is a topic. PICO turns it into a question by naming the population, intervention, comparator and outcomes. An example reads, “In adults with heart failure and an ejection fraction above 40%, does an SGLT2 inhibitor, compared with placebo, change heart failure hospitalization, cardiovascular death and the rate of decline in kidney filtration?”\n\n#### Define each part precisely\n\nUse these parts to state which studies are eligible and, separately, which outcomes you will extract. For the population, state the ejection fraction range and what you will do with a trial that only partly fits. For outcomes, name the primary one and its exact definition, because trials build combined outcomes in different ways. State which study designs you accept.\n\n#### Write the protocol first\n\nRecord the question, eligibility rules, search, data to extract, the way you will judge risk of bias and the way you will combine results before screening begins. Use PRISMA-P to report the protocol [4]. Registering it before the review starts gives readers a dated record of the plan.\n\n#### Why the order matters\n\nOnce you have seen the results, it is easy to promote the outcome that looks best without noticing that you are doing it. A dated protocol makes any later change visible. Plans do change for good reasons. Record what changed, when and why, and report it in the paper.",
             "application": ""
           }
         },
@@ -2242,7 +2250,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Screening and extraction",
-            "explanation": "Screening decides whether a study meets the review criteria. Extraction records what that study reports. One wrong cell can change what a reader concludes.",
+            "explanation": "#### Screening in two stages\n\nFirst remove duplicate records. Then read titles and abstracts and remove only what clearly does not fit. Then read the full text of the rest against every eligibility rule, and record why each one was excluded. Link several reports of the same trial, so that it is counted once and none of its outcomes is lost. Two people make the full-text decisions independently and settle disagreements against the protocol and the report.\n\n#### Extraction\n\nRecord the population, intervention and comparator of each study once. For each estimate, record the outcome definition, time window, analysis population, group denominators, effect measure, estimate, confidence interval and whether it was planned in advance. Two people extract the outcome data independently. Note the page or table beside every value so that anyone can trace it.\n\n#### Judge risk of bias\n\nFor randomized trials, the RoB 2 tool looks at the randomization process, departures from the intended intervention, missing outcome data, outcome measurement and selection of the reported result [6]. It is applied to a specific result, so one trial can rate differently for two outcomes.\n\n#### Composite outcomes\n\nA composite combines several event types, such as cardiovascular death and heart failure admission, and a time-to-first-event analysis counts whichever comes first. Report the composite estimate for the combined outcome only. To write about one component, use that component’s own estimate and interval.\n\n#### Where a model fits\n\nDescribe any AI assistance in the protocol. A model can help organize records or set up a blank table, while the human reviewers keep the eligibility decisions and the independent extraction.",
             "application": "",
             "terms": [
               [
@@ -2456,7 +2464,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Match the analysis to the outcome",
-            "explanation": "Software will pool the numbers you give it, whether or not they belong together. Look at what kind of quantity each outcome is before deciding what can be combined.",
+            "explanation": "#### Identify the kind of outcome\n\nCommon choices are a risk ratio or odds ratio for a yes-or-no outcome and a difference in means or rates of change for a measurement such as kidney function. Time-to-event analysis follows each person until the event or until censoring, which happens when observation ends before any event. A hazard ratio compares the two groups’ hazards.\n\n#### Read a hazard ratio\n\nWhen the hazards are proportional, a hazard ratio of 0.80 means a 20% lower instantaneous event rate among those still at risk. It does not mean that 20% fewer people have the event.\n\n#### Combine comparable results\n\nPool estimates only when outcomes, time windows and patients are comparable and the estimates share a scale you can defend. Describe the rest separately.\n\n#### Choose the model\n\nA fixed-effect model assumes that every trial estimates one shared effect. A random-effects model lets the true effect differ between trials and estimates the variance between them [5]. With few trials this estimate is imprecise, so name the estimator in your protocol and review it with your supervisor. The I² statistic estimates the share of the observed variation that comes from real differences between studies, and it is imprecise with few trials.",
             "application": "",
             "terms": [
               [
@@ -2728,7 +2736,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Code you can check",
-            "explanation": "Analysis code can run without error and still be wrong. R packages such as meta [12] implement published methods and have documentation you can read. Think about who has to be able to check this analysis, and how.",
+            "explanation": "#### Running is different from being right\n\nAnalysis code can finish without any error message and give a wrong answer. Check both the inputs and the model settings. A wrong scale, a confidence limit entered as a standard error or swapped groups will change the result.\n\n#### What the pooling needs\n\nThis inverse-variance meta-analysis uses the logarithm of each hazard ratio. From a hazard ratio and its 95% confidence interval, take the natural logarithm of the hazard ratio. For a normal-based 95% interval, the standard error is the natural logarithm of the upper limit minus the natural logarithm of the lower limit, divided by 3.92. Inverse-variance weighting then gives more precise trials more weight, and the pooled value is converted back to a ratio.\n\n#### Use a documented package\n\nIn R, the `metagen()` function in the `meta` package takes each log estimate and its standard error, and the setting `sm = \"HR\"` tells it to present hazard ratios [12]. Its documentation describes the arguments, so another person can check your work.\n\n#### Ask in a way you can verify\n\nTell the model the package, the scale of each input and the model in your protocol. For a practice outcome such as stroke, a message could read, “Using `meta::metagen()`, pool these log hazard ratios and their standard errors with a random-effects model and the REML estimator named in my practice protocol.” Check every argument against the package documentation. Then recalculate one trial input by hand, compare each plotted trial with its report, verify the pooled estimate independently with the planned settings and have your supervisor review the script.",
             "application": "",
             "terms": [
               [
@@ -2857,7 +2865,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Give writing help verified material",
-            "explanation": "A model can write a fluent Results section when you have given it no results. Every claim in your paper is yours to check.",
+            "explanation": "#### The risk in fluent text\n\nA model can write a convincing Results section when it has no results, filling the space with plausible numbers and claims. It can do the same with references.\n\n#### Give it something verified\n\nWrite the findings yourself from your analysis output. Then ask for one kind of change, such as shorter sentences, a clearer order or corrected grammar, and tell it to keep every number, interval and level of certainty.\n\n#### Compare the versions\n\nRead the original and the revision side by side. Editing can turn “was associated with” into “caused”, drop “in this subgroup” or turn an uncertain result into “no effect”.\n\n#### Interpretation is yours\n\nThe Discussion says what the result means, how sure you are, how it compares with other studies and what limits it. You have to be able to defend each of those statements. Open every paper you cite and confirm that it supports the sentence.\n\n#### Protect the data\n\nKeep identifiable patient information out of general-purpose AI tools [11]. Before pasting unpublished results, confirm that your project and institution permit it for that tool.",
             "application": ""
           }
         },
@@ -3259,7 +3267,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Follow the whole screening pathway",
-            "explanation": "A photograph taken close to home helps only if something happens next. A screening service needs an image, a result, a way to tell the patient and a route to further assessment. A nearby camera solves one part of that.",
+            "explanation": "#### Why screen\n\nDiabetic retinopathy damages the small blood vessels of the retina. Vision can stay normal while the damage advances, so people with diabetes are examined on a schedule, and screening can find it before symptoms and identify who needs assessment or treatment [6].\n\n#### What tele-screening is\n\nA camera in a community clinic photographs the retina. In tele-screening, a clinician elsewhere grades the image [1]. In autonomous screening, the system gives a result without specialist grading [2], and the program uses it to decide the next step. This brings the first step closer to people who live far from eye care.\n\n#### A pathway with several steps\n\nThe photograph is only one step. A working service also needs a result, a way to tell the patient, a referral that is actually booked, a way for the patient to get there and someone who notices a missed visit.\n\n#### Screening has limits\n\nThis program screens for diabetic retinopathy in people without new symptoms. It is not a full eye examination. A person with blurred vision, pain or sudden change needs an examination whatever the screen shows, and a person already followed by an eye specialist does not need screening to find a known disease.",
             "application": ""
           }
         },
@@ -3684,7 +3692,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Distinguish no result from a negative result",
-            "explanation": "A screening system needs a readable photograph. Think about what a patient has learned about their eyes when there is none.",
+            "explanation": "#### Three possible outcomes\n\nA screening system can report that referral is needed, report that no referable disease was found or give no result because the image is ungradable. An ungradable result leaves it unknown whether the disease is present.\n\n#### Why images fail\n\nSmall pupils, cataract, glare, blinking, a dirty lens, poor focus and an off-center picture can all hide the retina. A smudged lens or poor alignment can be corrected before a retake. A persistent cataract can need an eye assessment.\n\n#### When to retake or refer\n\nFollow the clinic’s protocol. Fix what can be fixed and retake the image. If the image remains ungradable, dilate if the protocol allows it. Refer if dilation is unavailable or the dilated image still cannot be graded. The patient should leave knowing that there is no result yet and what will happen.\n\n#### Imageability and accuracy\n\nIn the pivotal trial of one autonomous system (IDx-DR), 819 of 852 participants with a reference diagnosis received an AI result, which is 96.1%. Among those results, sensitivity was 87.2% and specificity 90.7% for more-than-mild retinopathy or diabetic macular edema [2]. A program that reports accuracy only on readable images leaves out everyone who got no answer, so report the ungradable share too.",
             "application": "",
             "terms": [
               [
@@ -3892,7 +3900,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Compare the groups",
-            "explanation": "Look at image quality, diagnostic performance, access to screening and completion of follow-up for each group.",
+            "explanation": "#### Averages hide groups\n\nA tool can score well across everyone and still fail one group often. Cataract and the conditions of image capture can leave more images ungradable. Whether accuracy differs by age or retinal pigmentation is a question to test with data for that device.\n\n#### Ask where the evidence came from\n\nFind out who was studied, in what setting and with which equipment, and compare that with your patients. Beede and colleagues studied one system deployed in clinics in Thailand and how local conditions affected screening work and patients’ experience [9].\n\n#### Compare at every step\n\nFor each group, track who was offered screening, who attended, who received a result, who was referred and who was seen [3]. Where reference assessments exist, compare the screening results with them. Judge any gap against clinical need, the numbers involved and their uncertainty before concluding that a group benefits less.\n\n#### Handle the numbers with care\n\nState the denominator for every percentage. Report counts with percentages. In a group of 10, a second event doubles the rate from 10% to 20%.\n\n#### Match the fix to the gap\n\nFind the cause of a gap first. Better image capture helps with correctable failures, and transport helps when travel is what stops people.",
             "application": ""
           }
         },
@@ -4087,7 +4095,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check how information will be used",
-            "explanation": "A retinal photograph is health information, and patients are right to ask where it goes. Be able to say where images and other information are sent, who can access them, how long they are kept and whether secondary use is permitted.",
+            "explanation": "#### The image is personal\n\nA retinal photograph is health information. Removing the name can still leave the image linkable to the patient through other data [4].\n\n#### Know the path of the data\n\nBefore asking a patient to agree, find out where the image is sent, whether it leaves the clinic, the province or the country, who can open it, how long it is kept and whether a company can use it.\n\n#### Separate the choices\n\nAgreeing to be screened is one decision. Use for research or to improve a product is another. The clinic first confirms that such use is permitted and then seeks separate consent where required [4]. A patient should be able to say yes to the first and no to the second without any change in care.\n\n#### Talk about it honestly\n\nUse everyday words and leave time for questions. Before the patient consents, explain how to stop future use, whether stored copies can be deleted and what can be done once images have trained a model. If you do not know an answer, say so and get it before going ahead.",
             "application": ""
           }
         },
@@ -4243,7 +4251,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Check whether a referral is reachable",
-            "explanation": "A referral does not mean the patient will get to the appointment. Ask what would prevent them from attending.",
+            "explanation": "#### A referral is a request\n\nBetween a positive screen and a specialist visit, a patient has to receive the message, understand it, get a booking and arrive. Each step can fail.\n\n#### Barriers\n\nA visit can cost a day’s pay. Dilating drops can temporarily blur vision, so confirm a safe way home. The clinic can be hours away. Childcare, language, cost and past experiences of poor treatment also matter. Distance and income are recognized barriers to eye care in Canada [5].\n\n#### Ask before you solve\n\nAsk the patient what would make the visit hard. “The specialist is in town on a weekday. What would stop you from going?” gets further than “Can you make it?”\n\n#### Match the help to the barrier\n\nCheck whether the offer solves every problem the patient named. Confirm that the support is available, the appointment meets the referral deadline and the patient agrees.\n\n#### Close the loop\n\nName the person who confirms the booking, sends a reminder and calls if the patient does not arrive.",
             "application": ""
           }
         },
@@ -4428,7 +4436,7 @@ window.COURSE = {
           "reading": [],
           "teaching": {
             "title": "Judge the service by what happens next",
-            "explanation": "A count of people screened shows how many people the program reached. To judge it, look at what happened to people after their result. A percentage needs a clear numerator, denominator and reporting period.",
+            "explanation": "#### Reach is only the start\n\nThe number of people screened shows how many the program reached. It does not show that anyone’s sight was protected.\n\n#### Follow the chain\n\nCount how many were eligible, how many were screened, how many had a gradable image, how many were referred, how many of those were seen and how soon, and how many received the treatment they needed. Missed disease and unnecessary referrals show up only through independent assessment or linked follow-up, so plan for one of these, and track vision loss over a defined period. Then break the same figures down by group.\n\n#### Define every percentage\n\nGive each one a numerator, a denominator and a period. “75% were followed up” leaves the reader guessing. Say whether you mean the share of referred patients seen by the reporting date or the share seen within the referral window. The second needs the date of each referral and visit.\n\n#### Compare fairly\n\nUse the same definitions in both periods and report what got worse along with what improved. Report each period’s share seen to date, and claim better completion only when patients had the same time to attend. A new camera, new staff or a different mix of patients can move the numbers. A before-and-after comparison shows that something changed without proving that your intervention caused it.\n\n#### Decide what to do next\n\nFind an avoidable loss, rank it by its effect on patients and on equity, and test one change that addresses its cause. Then measure the same figures again.",
             "application": ""
           }
         }
